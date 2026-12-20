@@ -418,3 +418,25 @@ Re-check of what genuinely needs Reese:
 - D25 counterparty. Decided in D33 (`sys`). No longer needs Reese.
 
 Reverse: record only, no code change.
+## D35: D25 open check traced; net_worth vs wealth gap is an identity, not a leak (decided 2026-12-20, branch fix/inheritance-leaks-20261220)
+
+Question: at money 1000, why does `net_worth` move by more than `wealth` (open item from D25)?
+
+Method: instrumented scratch copy of `simulation/` (not the repo), recording balances by group where `nw_map` is built (`comparison_phase8.py:~1089`). Pure_Georgist, seed 42, money 0 and 1000. Probe: `S:/Temp/opencode/d25trace2/probe.py`; output `trace.json`.
+
+Results (post-D32 tree, flags: LOAN_CAPITAL_LEGACY False, NET_WORTH_NETS_LOANS True, SHADOW_LEDGER True):
+- Identity 1: wealth = private balances + non-private balances (sys, bank, trust, harberger_escrow). Holds at both money levels.
+- Identity 2: net_worth = private balances + land + capital - loan principal. Holds to the cent: money 0 gives 138,560,559.22; money 1000 gives 140,792,207.90.
+- Declared external credit at money 1000 = 2,652,337.74 = Δwealth exactly.
+
+Decomposition of the gap, money 1000 minus money 0:
+- Δwealth = 2,652,337.74
+- Δnet_worth = 2,231,648.68
+- Gap = 420,689.06 = Δnon-private balances (51,042.17: sys 15,591.57, bank 35,450.60) + Δloan principal (2,616,887.14) - Δcapital (2,247,240.25)
+- Residual: 0.00
+
+Correction to the earlier figures: "+3.50%" (D25 branch, net_worth 138.56M to 143.41M) is without the D26 principal subtraction, so it is not the current number. On the current chain net_worth rises 1.61% (138.56M to 140.79M), against wealth 0.52%. The percentages use different bases, so compare the absolute deltas: 2.23M net_worth, 2.65M wealth.
+
+Reading: the gap is accounting, not a double count. Bank reserves and sys cash sit in wealth and outside net_worth by definition (D22). The principal term is larger than the capital credit because only half of each loan is converted to capital (`_loan_to_capital(b, loan*0.5)`, `:919`), and capital also grows from retained profit and investment. No loan repayment is modelled, so principal never runs off (already recorded).
+
+Status: open check CLOSED, no code change. Reverse: none needed (record only).
