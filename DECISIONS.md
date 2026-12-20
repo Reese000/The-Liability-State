@@ -276,3 +276,17 @@ Economic caveat: the converted cash is paid to `sys` as capex. In the real econo
 Open check: the money-injection effect on `net_worth` is still +3.50% against +0.51% on `wealth`. The removal probe gave +1.89%, so the fix and the removal do not agree on the same counterfactual (see the Measured note above). The residual is not traced in this audit.
 
 Reverse: set `LOAN_CAPITAL_LEGACY = True`, or revert the commit on `fix/capital-double-count-20261220`.
+## D33: D25 counterparty for converted loan cash is `sys` (decided 2026-12-20, branch fix/capital-double-count-20261220)
+
+Context: D25 pays the business cash that became capital to a counterparty as capex (`_loan_to_capital`, `comparison_phase8.py:414`). D25 left the choice of counterparty open.
+
+Options:
+- (a) `sys` as capex. Chosen. It is the only zero-sum counterparty that needs no new account type. `sys` already pays out every step: wages, welfare, child benefit, CPF and housing gains all run `xf('sys', ...)` (for example `:602`, `:889`, `:898`). So the cash re-enters private accounts with a lag.
+- (b) A private supplier account (capital-goods sector). Would keep the cash in the private sector, so the conversion would not reduce `net_worth`. Rejected for now: the model has no such entity, and adding one changes every reported number. It belongs with the account model that D29 needs for blocker 5.
+- (c) Remove the capital credit. Rejected in D25.
+
+Why (a): D25 measured the cost of choosing `sys`. At money 1000 `net_worth` falls by 1,570,132.28 (Pure_Georgist) and 221,790.01 (US), and `wealth` does not move. That is a timing effect while the cash sits in `sys`, not a permanent loss, since `sys` spends it back out.
+
+Known bias, not fixed: while converted cash sits in `sys`, `net_worth` (which excludes `sys`) is understated. Option (b) would remove that bias and is the first item in the D29 account model.
+
+Reverse: set `LOAN_CAPITAL_LEGACY = True` (`comparison_phase8.py:154`) to restore the old path, or change the counterparty argument at `:414` to a new account. Option (b) needs the entity added first.
