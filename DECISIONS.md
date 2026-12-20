@@ -74,7 +74,7 @@ Round 3 (partial fix, D11 status PARTIAL):
 - Boundary flows that enter or leave the dict through set_cash (Phase 8 wages, loans, bank money creation) are counted as external_flow_in and external_flow_out and reported by name.
 - Each step is opened and closed with ledger.begin_step() and close_step().
 - Still open: the bridge keeps its own cash dict and mirrors it with set_cash each step. The mirror still moves the cash basis, so check_cash_conservation() cannot see drift that goes through it. The structural fix (the ledger as the only cash truth for the bridge) changes simulation behaviour and is its own task.
-- Probe on the Phase 8 Pure Georgist run with Harberger on (seed 42, 480 steps): external_flow_in 126,878,201.24 and external_flow_out 126,878,201.24, net 0; market_checks 960; market_unbalanced_steps 0; sale_failures accept 9, refuse 0, bid 0. This is one saved run (probe_r3.out). The "net 0" value is the bridge counter, not an independent check; the rerun is in D15. The -15.1M reading is the 401-transfer adapter run above. Its candidate cause is in D14 (forced_reinvestment, a cash-to-capital conversion). That cause is not established, and the flow is not a boundary flow.
+- Probe on the Phase 8 Pure Georgist run with Harberger on (seed 42, 480 steps): external_flow_in 126,878,201.24 and external_flow_out 126,878,201.24, net 0; market_checks 960; market_unbalanced_steps 0; sale_failures accept 9, refuse 0, bid 0. This is one saved run (probe_r3.out). The "net 0" value is the bridge counter, not an independent check; the rerun is in D15. The -15.1M reading is the 401-transfer adapter run above. Its candidate cause is in D14 (forced_reinvestment, a cash-to-capital conversion). That cause is not established, and the flow is not shown to be a boundary flow (the 401-transfer adapter was not classified by flow type).
 
 ### D12 Test results after round 2
 
@@ -97,7 +97,7 @@ Round 3 (final tree, run after the round 3 edits):
 - Blocker 1 (drift laundered through set_cash): partly fixed. The market's own conservation is checked without set_cash, and boundary flows are named. See D11.
 - Blocker 2 (bridge never closes a step): fixed. advance_step and collect_lvt call begin_step, the market check, and close_step.
 - Blocker 3 (false comment about sale_failures being visible): fixed. The counts are in summary()['bridge'] and in the Phase 8 result under 'harberger'.
-- Blocker 4 (no tests for the new paths): fixed. test_cash_conservation.py (19 checks) covers transfer conservation, direct-write drift, set_cash, close_step, _honesty_adjust, AllianceSkim.reset(), and the bridge summary and advance_step counters.
+- Blocker 4 (no tests for the new paths): fixed. test_cash_conservation.py (20 checks) covers transfer conservation, direct-write drift, set_cash, close_step, _honesty_adjust, AllianceSkim.reset(), and the bridge summary and advance_step counters.
 - Item 5 (duplicate honesty rule in adversarial_bridge.py): fixed. It calls _honesty_adjust.
 - Item 6 (stale controller docstring): fixed.
 - Item 7 (INFO-level sale-failure logs): the log level is info, so the lines show under the default setup of the bridge. Visibility is now also in the counts, so the log is not the only record.
@@ -146,3 +146,9 @@ Status:
 - Unverified claims found and fixed in this round: D11 said the -15.1M cause was established; it is now labelled a candidate cause (D14). The reinvestment_boost value is qualified as the code default.
 - Verified, not changed: seed 42 in the D11 probe (probe_r3.py:9-10 calls gen_population(42) and run_phase8(..., 42, cfg)).
 - AC-11 (critic verdict at 9/10 or higher): OPEN. The last critic verdict was 7/10, and blockers 5 to 7 keep it below 9/10.
+
+### D17 Final critic verdict on eacf188: 7/10, AC-11 OPEN
+
+- Critic final check (eacf188): AC-8 PASS by reading (not executed). Blockers 1 to 4 PASS. Blockers 5 to 7 are honestly stated as OPEN.
+- Critic wording fixes applied after that check: D13 "19 checks" corrected to 20; D11 "not a boundary flow" qualified as not shown.
+- Remaining blockers (keep the verdict at 7/10): D11 structural drift (blocker 5); wealth excludes business capital (blocker 6, headline left unchanged; a reversible decision made by the agent, to confirm with Reese); money creation +0.51% vs 1% (blocker 7, mechanism unchanged).
