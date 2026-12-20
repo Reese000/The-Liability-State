@@ -156,6 +156,10 @@ class TrustEngine:
 
         # --- 1. Alliance skim ---
         skim_amount = total_lvt * self.skim_rate
+        if skim_amount + essential_costs > total_lvt:
+            raise ValueError(
+                f'skim {skim_amount:.2f} plus essential costs {essential_costs:.2f} '
+                f'exceed gross LVT {total_lvt:.2f}')
 
         self.ledger.transfer(
             from_id=self.trust_id,
@@ -302,8 +306,7 @@ class AllianceSkim:
         """
         total_contrib = sum(self.compact_contributions.values())
         if total_contrib <= 0 or self.budget <= 0:
-            unspent = self.budget
-            self.budget = 0.0
+            # No attribution to refund against: keep the budget so the tracker still matches ledger cash.
             return {}
 
         refunds: dict[str, float] = {}
@@ -362,6 +365,11 @@ def run_full_cycle(ledger: LedgerEngine,
 
     Returns a composite summary dict.
     """
+    # Every citizen must belong to a compact before any ledger write.
+    missing = [cid for cid in citizen_ids if cid not in compact_map]
+    if missing:
+        raise ValueError(f'citizens with no compact in compact_map: {missing[:10]}')
+
     ledger.begin_step()
 
     # 1. LVT collection
@@ -370,7 +378,7 @@ def run_full_cycle(ledger: LedgerEngine,
     # Build compact contribution map
     compact_contributions: dict[str, float] = {}
     for cid, bill in lvt_results.items():
-        comp = compact_map.get(cid, '')
+        comp = compact_map[cid]
         compact_contributions[comp] = compact_contributions.get(comp, 0.0) + bill
 
     total_lvt = sum(lvt_results.values())

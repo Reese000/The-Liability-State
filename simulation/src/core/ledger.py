@@ -2,7 +2,7 @@
 core/ledger.py — Double-entry accounting engine
 
 Every economic entity has a balance sheet. Every transfer is recorded.
-The zero-sum invariant is checked every step.
+check_zero_sum compares the flow matrix with itself and does not test balance.
 """
 from __future__ import annotations
 from dataclasses import dataclass, field

@@ -1,6 +1,7 @@
 """
 config.py — Simulation configuration loader
 """
+import copy
 import yaml
 from pathlib import Path
 
@@ -42,8 +43,10 @@ DEFAULT_CONFIG = {
 
 def load_config(path: str = None) -> dict:
     """Load config from YAML file, merging with defaults."""
-    config = DEFAULT_CONFIG.copy()
-    if path and Path(path).exists():
+    config = copy.deepcopy(DEFAULT_CONFIG)
+    if path is not None and not Path(path).exists():
+        raise FileNotFoundError(f"Config file not found: {path}")
+    if path:
         with open(path) as f:
             user_config = yaml.safe_load(f)
         if user_config:

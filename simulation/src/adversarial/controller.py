@@ -584,7 +584,7 @@ class StrategyController:
             eV(S) = P(success) × reward(S) + P(detection) × penalty(S)
 
             Apply honesty discount:
-                eV_adjusted(S) = eV(S) * agent.honesty    if S != 'honest'
+                eV_adjusted(S) = eV(S) * (1 - agent.honesty)    if S != 'honest'
 
             If eV_adjusted(S) > eV(honest) × (1 + agent.inertia):
                 agent switches to strategy S

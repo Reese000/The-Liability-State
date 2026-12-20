@@ -355,13 +355,22 @@ class HarbergerMarket:
         buyer = bid.bidder_id
         sale_price = bid.bid_price
         bond = self._bond_amount(sale_price)
+        balance_due = sale_price - bond
+
+        # Buyer must cover the balance above the bond before anything moves
+        if self.ledger.get_balance(buyer).cash < balance_due:
+            raise ValueError(
+                f"Buyer '{buyer}' has insufficient cash "
+                f"({self.ledger.get_balance(buyer).cash:.2f}) for balance "
+                f"({balance_due:.2f})"
+            )
 
         # Mark accepted
         bid.status = BidStatus.ACCEPTED
 
         # --- Ledger transfers ---
 
-        # 1. Bond from escrow → seller (sale proceeds)
+        # 1. Bond from escrow → seller (part of sale proceeds)
         self.ledger.transfer(
             from_id=self.escrow_account,
             to_id=old_owner,
@@ -369,6 +378,16 @@ class HarbergerMarket:
             amount=bond,
             description=f"Forced sale: parcel '{parcel_id}' → '{buyer}'",
         )
+
+        # 2. Buyer's balance → seller (the rest of sale_price)
+        if balance_due > 0:
+            self.ledger.transfer(
+                from_id=buyer,
+                to_id=old_owner,
+                mechanism='harberger_sale',
+                amount=balance_due,
+                description=f"Forced sale balance: parcel '{parcel_id}' → '{buyer}'",
+            )
 
         # --- Balance-sheet updates ---
         old_bs = self.ledger.get_balance(old_owner)
@@ -424,6 +443,17 @@ class HarbergerMarket:
         days_elapsed = self.current_day - bid.step_posted
         bond = self._bond_amount(bid.bid_price)
         in_penalty_phase = days_elapsed > FREE_WINDOW_DAYS
+
+        # Check the owner can pay the penalty BEFORE any transfer, so a
+        # failed penalty leaves the bid PENDING with the bond still in escrow
+        if in_penalty_phase:
+            penalty_due = bid.bid_price * PENALTY_RATE
+            if self.ledger.get_balance(parcel.owner).cash < penalty_due:
+                raise ValueError(
+                    f"Owner '{parcel.owner}' has insufficient cash "
+                    f"({self.ledger.get_balance(parcel.owner).cash:.2f}) "
+                    f"for penalty ({penalty_due:.2f})"
+                )
 
         # Always return the bond
         self.ledger.transfer(

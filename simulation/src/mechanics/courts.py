@@ -10,8 +10,9 @@ References:
     ENFORCEMENT_MODEL.md   §2  — Litigation Pipeline
 
 Connections:
-    - LedgerEngine (core/ledger.py) receives money transfers for
-      filing fees, bond postings, and judgment enforcement.
+    - Money flows are not modelled here. Filing fees, legal costs, damages
+      and appeal bonds are tallied on cases and metrics only; no
+      LedgerEngine (core/ledger.py) entries are posted yet.
 """
 
 from __future__ import annotations
