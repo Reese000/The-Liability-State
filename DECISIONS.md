@@ -332,3 +332,17 @@ AC-11 (critic 9/10): stays OPEN. No further critic rounds (D24, Goodhart). The l
 Blocker 5: stays PARTIAL under D27. No change.
 
 Reverse: this is a record only. To lift blocker 7, edit `test_money_creation.py:50` with a sourced figure, or change this ruling. To reopen AC-11, run a critic round after blocker 5 and 7 are closed.
+
+## D29: blocker 5 scoped; not started on this branch (decided 2026-12-20)
+
+Facts checked in the repo:
+- `simulation/src/core/ledger.py` has no liability account type. `EntityType` is citizen, trust, alliance, insurer, court, guild, compact, business and system. `BalanceSheet` carries assets and a computed `net_worth` only. D26's `biz_debt` is therefore the first liability, and it lives outside the ledger.
+- `simulation/comparison_phase8.py` makes zero `LedgerEngine`/`ledger.` calls and has 31 `xf(` call sites.
+
+Options:
+- (a) Route all 31 Phase 8 flows through `LedgerEngine` and add a liability account type. Changes every reported number in every run, and the account model (where debt sits, whether `sys` is a real counterparty) is not decided. A modelling choice of this size needs Reese's sign-off. Not started.
+- (b) Keep Phase 8 on its own dict with the declared-flow drift guard (D21). Current state.
+
+Decision: (b) stays in force. Blocker 5 stays PARTIAL. Next step, when Reese chooses: write the account model (liability type, counterparty for converted loan cash per D25), then route in a separate branch with a before/after probe.
+
+Reverse: record only, no code change.
