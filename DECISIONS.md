@@ -165,7 +165,7 @@ Status:
 ### D19 Blocker 7: money creation +0.52% vs 1% (cause found; target and metric not changed)
 
 - Probe `probe_mc.out` (seed 42, rate 0 vs 1000): `wealth` 507,568,627.52 to 510,220,965.26, +0.5226%. This matches the test's +0.51%.
-- Cause (inferred from code, arithmetic matches): injection of about $2.6M, set against a $507M denominator, most of which is the fixed $500M `sys` float (`comparison_phase8.py:344`). The injected money goes to `bank` (`:808-814`).
+- Cause (inferred from code, arithmetic matches): injection of about $2.6M, set against a $507M denominator, most of which is the fixed $500M `sys` float (`comparison_phase8.py:344`). The injected money goes to `bank` (`:843`, inside the money-creation block at `:837-843`; `:808-814` is the CPF and interest loop, a wrong cite fixed in D22).
 - The 1% threshold (`test_money_creation.py:50`) has no cited source in the repo (`DECISIONS.md` D8 restates it without a source).
 - Private view, same probe: `net_worth` +4.6% (138.56M to 144.98M). This is not a clean measure of the injection. The digest reports that loans add to `capital` with no debit (`comparison_phase8.py:829` and `:854`). I did not verify that line. If it holds, the +4.6% is partly double counting.
 - Not changed: the 1% target and the metric. Changing either to pass the test would be metric gaming. The mechanism is unchanged.
@@ -175,7 +175,7 @@ Status:
 ### D20 Blocker 5 (D11 structural drift): leading option retracted
 
 - The option in D11 ("a non-basis-moving sync so drift shows as imbalance") is retracted. Reading `harberger_bridge.py:166-187` and `ledger.py:235-258`: the reconcile `sum(cash) - basis - (external_in - external_out)` is computed from the same dict-vs-ledger diff the sync writes. So it is zero by construction, whatever the dict does. The check would pass and prove nothing.
-- Real fix: Phase 8 must declare its own flows through a ledger API (`xf`, `comparison_phase8.py:369-376`, and the ~70 direct `bal` writes the bridge header mentions). Then the residual compares declared flows with the cash change.
+- Real fix: Phase 8 must declare its own flows through a ledger API (`xf`, `comparison_phase8.py:387-394`, and the ~70 direct `bal` writes the bridge header mentions). Then the residual compares declared flows with the cash change.
 - Would change: `close_step` `balanced` flips to False on any step with wages or loans (`ledger.py:337`); `check_cash_conservation()` returns False on Phase 8 runs. The D14 money creation (`missing_mechanisms.py:1426-1428`) would still look like an external outflow unless it is declared.
 - Tests: `test_cash_conservation.py` (20) and `test_harberger_bridge.py` (17) unaffected by reading. The probes that call `check_cash_conservation()` (`probe_adj.py:20`, `probe_mech.py:53`, `probe_mech2.py:51`, `probe_trace.py:52`, `probe_split.py:56`, `probe_tot.py:39`, `probe_nl.py:41`, `probe_attr.py:44`) would change from True to False wherever Phase 8 moves money. Not executed.
 - Status: OPEN. This is a behaviour-changing refactor across about 70 call sites, and needs its own task and a probe where a dict balance changes outside the bridge path and the residual goes non-zero.
@@ -183,7 +183,7 @@ Status:
 ### D21 Blocker 5 (D11 drift): declared-flow check inside Phase 8
 
 - Options: (a) route Phase 8 through the ledger (D20; changes `balanced`, ~70 call sites); (b) a declared-flow check inside `comparison_phase8.py` that does not change any balance.
-- Chosen: (b). `xf` (`:369-376`) already moves money zero-sum. The only external credits were three direct `bal['bank'] +=` lines (creative loan 2%, `new_money`, loan 2%). They now go through `credit_ext()`, which adds the same amount to `bal` and records it. Before each step, `_flow_check()` compares the change in total `bal` with the declared external credit since the last check. The residual is computed from the declarations, not from a dict diff, so it can fail.
+- Chosen: (b). `xf` (`:387-394`) already moves money zero-sum. The only external credits were three direct `bal['bank'] +=` lines (creative loan 2%, `new_money`, loan 2%). They now go through `credit_ext()`, which adds the same amount to `bal` and records it. Before each step, `_flow_check()` compares the change in total `bal` with the declared external credit since the last check. The residual is computed from the declarations, not from a dict diff, so it can fail.
 - Evidence (`S:/Temp/opencode`):
   - `probe_flow_harb.out`: bridge on, no creation: residual max -0.0, 0 violations, wealth 507568627.52 (unchanged).
   - `probe_flow_noharb.out`: bridge off: residual -0.0, 0 violations.
@@ -193,7 +193,7 @@ Status:
 - New committed test: `simulation/test_flow_conservation.py` (baseline, creation, injected drift).
 - Scope: this covers the Phase 8 path. The ledger (`ledger.py`) and the bridge's own sync are not changed. Phase 8 is not routed through the ledger; that remains the D20 option (a), a separate task.
 - Reverse: revert the `comparison_phase8.py` commit and delete `test_flow_conservation.py`.
-- Status: D11 drift is detected for Phase 8 declared flows. PASS pending test run.
+- Status: D11 PARTIAL. Test PASS on fda7264: `test_flow_conservation.py` printed "PASS flow conservation: baseline 0, creation run 0 with declared credit, injected drift detected" (`S:/Temp/opencode/r12-flow.out`). It detects a change in total `bal` that was not declared, above $1 in a step. It does not detect a zero-sum write that bypasses `xf`, or drift in the bridge sync.
 
 ### D21 update (critic 7/10 re-score, 23f998f)
 
@@ -203,3 +203,11 @@ Status:
   - Stale citations in D18 and D19 corrected to the current lines.
 - Limits (stated, not fixed): the check compares totals of `bal`. A zero-sum write that bypasses `xf` (for example `bal['sys'] -= x; bal['trust'] += x`) is not detected. The bridge sync (`harberger_bridge.py:166-187`) and the ledger are unchanged. Neither is covered by this check.
 - Status: D11 PARTIAL. Total-cash drift in Phase 8 is detected. Zero-sum drift and bridge-sync drift are not.
+
+### D22: decisions on blockers 6 and 7 (Auto decide, 2026-12-20)
+
+- Blocker 6 (headline): kept `wealth` (`comparison_phase8.py:1009`) as the headline key, unchanged. `net_worth` (`:1021`) is the capital- and land-inclusive figure. Options: (a) keep `wealth` (chosen; changes no reported number); (b) make `net_worth` the headline (changes every reported Phase 8 wealth figure). Reverse: rename the keys, one line each.
+- Blocker 7 (money creation 1%): kept the 1% threshold (`test_money_creation.py:50`) and the `wealth` metric unchanged. The 1% has no source in the repo, so no fact supports it, and this audit does not invent one. The test still exits 0 and prints the gap. Options: (a) keep the metric and report the +0.51% as a known shortfall (chosen); (b) change the metric or threshold (rejected: that is metric gaming); (c) fix the capital double count first. Candidate defect, not verified by a probe: `comparison_phase8.py:829` (`b_entity['capital'] += loan * 0.5`) and `:854` (`b['capital'] += loan * 0.6`) raise capital with no debit. This is out of scope for this audit; it is recorded here for the next model change.
+- Citation fixes from the round-2 critic (6/10): D19 `:808-814` to `:843`; D20 and D21 `xf` `:369-376` to `:387-394`; D21 status now quotes its test output.
+- Added limit (D21): the declared-flow check has a $1.00 per-step tolerance. Drift under $1 per step passes unseen.
+- AC-11 effect: blocker 7 stays OPEN (no sourced target), and blocker 5 stays PARTIAL. AC-11 cannot reach 9/10 on this state. Reverse: none needed; these are records of what the code does now.
