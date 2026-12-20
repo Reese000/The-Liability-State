@@ -26,7 +26,7 @@ test_invariants.py calls sys.exit() at import (line 79), which breaks pytest col
 
 ### D6 Applied edits (12), each checked against code and callers
 
-- controller.py: docstring eV_adjusted now (1 - honesty). Code at lines 897, 907 and 996 already uses (1.0 - honesty). Docstring-only change. Superseded by D10 (sign-aware rule) and by the round 3 docstring update.
+- controller.py: docstring eV_adjusted now (1 - honesty). Code at `simulation/src/adversarial/controller.py:584` already uses `(1.0 - honesty)` (docstring at `:600`); the earlier lines 897, 907 and 996 were wrong. Docstring-only change. Superseded by D10 (sign-aware rule) and by the round 3 docstring update.
 - config.py: copy.deepcopy of DEFAULT_CONFIG (fixes shared mutable default). A given path that does not exist now raises FileNotFoundError instead of being silently ignored. No callers outside config.py.
 - ledger.py: docstring only. check_zero_sum compares the matrix with itself, so it does not test balance.
 - courts.py: docstring only. courts.py has no ledger calls, so courts post no LedgerEngine entries.
@@ -120,12 +120,12 @@ Status:
 
 - forced_reinvestment defaults to False (MISSING_MECH_DEFAULTS). The probe config turned it on.
 - Behaviour unchanged. The bridge still reports the conversion as external_cash_adjustments. That label is wrong for a cash-to-capital conversion. OPEN: relabel or route through the ledger (its own task, changes the bridge).
-- OPEN, changes reported numbers: `comparison_phase8.py` 899 and 974 report wealth as sum(bal.values()), which leaves out business capital. With forced_reinvestment on, reported wealth falls by about 16.3M while productive capital rises. Decide whether wealth should include capital before changing it.
+- OPEN at that time (superseded by D22), changes reported numbers: `comparison_phase8.py` 899 and 974 at 81ad838 report wealth as sum(bal.values()) (at HEAD wealth is `:1009`, and these lines differ), which leaves out business capital. With forced_reinvestment on, reported wealth falls by about 16.3M while productive capital rises. Decide whether wealth should include capital before changing it.
 
 ### D15 Round 4: NameError fix, relative src path, probe reruns
 
 - NameError (critic blocker, 5/10 verdict at 67e8622): reproduced on HEAD. A copy of HEAD's adversarial_bridge.py loaded with check_nameerr.py and run through choose_agent_strategy raised "NameError name '_honesty_adjust' is not defined" (S:/Temp/opencode/nameerr/check_head.txt).
-- Fix: module-level `_honesty_adjust = None` and `global _controller, _initialized, _honesty_adjust` in `_lazy_init`. The file was restored from HEAD and the fix reapplied, so the diff is 5 lines (+3, -2). Result on the fixed file: "FIXED OK ('harberger_gaming', 5426.24, 0.103)" (check_fixed.txt). test_cash_conservation.py: 20 passed, 0 failed out of 20, including t9a (choose_agent_strategy with a live controller).
+- Fix: module-level `_honesty_adjust = None` and `global _controller, _initialized, _honesty_adjust` in `_lazy_init`. The file was restored from HEAD and the fix reapplied, so the diff is 5 lines (+3, -2). Result on the fixed file: "FIXED OK ('harberger_gaming', 5426.24, 0.103)" (`S:/Temp/opencode/nameerr/check_fixed.txt`). test_cash_conservation.py: 20 passed, 0 failed out of 20, including t9a (choose_agent_strategy with a live controller).
 - Path: the hardcoded `/mnt/c/Users/.../simulation/src` in adversarial_bridge.py was replaced by a path relative to `__file__`. Reversible: revert that one line.
 - Earlier whole-file diff: not reproduced after restoring from HEAD. The committed diff is the 5-line change above.
 - Probe exit status: probe_mech2_rerun.out ends with the literal "MECH2_EXIT=%ERRORLEVEL%" (PowerShell did not expand it). The exit status is only what the shell job reported (exit 0 for both reruns).
@@ -145,11 +145,11 @@ Status:
 - Critic blocker 7, money creation +0.51% against the 1% target (D8): OPEN at that time (superseded: a declared known shortfall, D23). The mechanism was not changed.
 - Unverified claims found and fixed in this round: D11 said the -15.1M cause was established; it is now labelled a candidate cause (D14). The reinvestment_boost value is qualified as the code default.
 - Verified, not changed: seed 42 in the D11 probe (probe_r3.py:9-10 calls gen_population(42) and run_phase8(..., 42, cfg)).
-- AC-11 (critic verdict at 9/10 or higher): OPEN. The last critic verdict was 7/10, and blockers 5 to 7 keep it below 9/10.
+- AC-11 (critic verdict at 9/10 or higher): OPEN at that time (historical, at eacf188). The last critic verdict then was 7/10, and blockers 5 to 7 kept it below 9/10. Current state: D22 AC-11 line.
 
 ### D17 Final critic verdict on eacf188: 7/10, AC-11 OPEN
 
-- Critic final check (eacf188): AC-8 PASS by reading (not executed). Blockers 1 to 4 PASS. Blockers 5 to 7 are honestly stated as OPEN.
+- Critic final check (eacf188): AC-8 PASS by reading (not executed). Blockers 1 to 4 PASS. Blockers 5 to 7 were stated as OPEN at that time (historical; current statuses are in D22).
 - Critic wording fixes applied after that check: D13 "19 checks" corrected to 20; D11 "not a boundary flow" qualified as not shown.
 - Remaining blockers (keep the verdict at 7/10): D11 structural drift (blocker 5); wealth excludes business capital (blocker 6, headline left unchanged; a reversible decision made by the agent, to confirm with Reese); money creation +0.51% vs 1% (blocker 7, mechanism unchanged).
 
@@ -212,7 +212,7 @@ Status:
 - Added limit (D21): the declared-flow check has a $1.00 per-step tolerance. Drift under $1 per step passes unseen.
 - Blocker 7 reverse: a sourced target replaces the 1% at `test_money_creation.py:50`. Changing the metric (option b) is a separate, stated decision.
 - Unreconciled: the probe gives +0.5226% (D19), and the test prints +0.51% (D8). This audit did not reconcile the two. It is not rounding: the test's ON wealth is 510,176,021 (`S:/Temp/opencode/suite-test_money_creation.py.out`) against 510,220,965 in the HEAD probe, a $44,944 gap (510,220,965.26 minus 510,176,021, rounded down). The setups differ: `test_money_creation.py:26` uses `dict(US_BASELINE, ...)`, and `probe_nw_capital.py` uses `PHASE8_CONFIGS['Pure_Georgist']`. The gap is unreconciled.
-- AC-11 effect: blocker 6 is decided (D22, reversible), blocker 7 is OPEN against the 1% target and declared as a known shortfall (D23; no sourced target), and blocker 5 stays PARTIAL. AC-11 cannot reach 9/10 on this state. Reverse: none needed; these are records of what the code does now.
+- AC-11 effect: blocker 6 is decided (D22, reversible), blocker 7 is OPEN against the 1% target and declared as a known shortfall (D23; no sourced target), and blocker 5 stays PARTIAL. AC-11 is not met: the last critic verdict is below 9/10, and blocker 7 is OPEN against the 1% target. Reverse: none needed; these are records of what the code does now.
 
 ## D23: Blocker 7 decision (auto decide, 2026-12-20)
 
@@ -233,7 +233,7 @@ Options for blocker 7:
 
 Chosen: (d). The 1% target has no source, so no target can be closed honestly here, and (b) would be gaming. (c) is recorded as a separate task, not done in this audit, because it needs a modelling decision outside the audit scope.
 
-Status: blocker 7 is a known shortfall (+0.51% or +0.52% against an unsourced 1%). It is OPEN against the target and is not gamed. AC-11 (critic at 9/10) cannot pass on this basis.
+Status: blocker 7 is a known shortfall (+0.51% or +0.52% against an unsourced 1%). It is OPEN against the target and is not gamed. AC-11 (critic at 9/10) is not met on this basis, and the critic verdict stays below 9/10.
 
 Reversal: (c) delete the increment at `comparison_phase8.py:854` (and `:829` where it runs), then rerun `test_money_creation.py`, `test_invariants.py` and `test_invariants_phase6.py`. For a sourced target, replace the 1% at `test_money_creation.py:50`.
 
