@@ -397,3 +397,24 @@ Result: unit T2 and T4 now create 0. The four-config probe is compared with the 
 Residual, not fixed: `if abs(net) > 0.01` skips small nets, so up to 0.01 per worker per year can stay unbalanced. Not quantified in a run.
 
 Reverse: revert the fix commit on `fix/inheritance-leaks-20261220`. Nothing merges to main.
+## D34: blocker 5 closed at scope (b); re-check of what needs Reese (decided 2026-12-20, branch fix/inheritance-leaks-20261220)
+
+Blocker 5 (Phase 8 through the ledger) is closed at the scope D29 set, option (b): `bal` stays authoritative, and the shadow ledger (D30, D31) mirrors every write. Full routing through `LedgerEngine` (option a) is not part of this blocker. It changes every reported number and is a separate task on its own branch, which needs a liability account type. The counterparty question it depends on is now settled (D33).
+
+Acceptance check AC-5 (option b): for each of pure_0, pure_1000, us_0 and us_1000 in `S:/Temp/opencode/d32/instr34.json`: `drift_max` 0, `flow_violations` 0, `mechanism_net_money` 0. A mutant that writes `bal['sys'] += 12345` directly must make `drift_max` non-zero (D30: 5,925,600).
+
+Evidence (instr34.json, post-D32 tree):
+- pure_0: drift_max 0, flow_violations 0, mechanism_net_money 0, wealth 507,568,627.52, net_worth 138,560,559.21
+- pure_1000: drift_max 0, flow_violations 0, mechanism_net_money 0, wealth 510,220,965.26, net_worth 140,792,207.89
+- us_0: drift_max 0, flow_violations 0, mechanism_net_money 0, wealth 507,568,627.52, net_worth 205,574,030.09
+- us_1000: drift_max 0, flow_violations 0, mechanism_net_money 0, wealth 510,176,020.52, net_worth 208,131,110.80
+- Mutant (D30 entry): drift_max 5,925,600, so the guard fires.
+
+Status: AC-5 PASS for scope (b). Full routing stays OPEN as a follow-on, not a blocker for the audit.
+
+Re-check of what genuinely needs Reese:
+- Blocker 7 (1% money-creation target). Needs Reese. A web search this session found papers on the distributional effects of QE (for example De Luigi 2023, Franconi, Gomez-Fernandez/LSE), but none gives an aggregate wealth effect in this model's units. Picking a number from them to pass the test would be gaming, so none is set. Reese must supply a sourced target, or rule that the target is dropped.
+- AC-11 (critic 9/10). Needs Reese only for a ruling: retire the critic target, or authorise a fresh critic round. No round has been run since D24. The reason it was open (blocker 5) is now closed at scope (b), so the blocker 7 ruling is the only remaining input.
+- D25 counterparty. Decided in D33 (`sys`). No longer needs Reese.
+
+Reverse: record only, no code change.
