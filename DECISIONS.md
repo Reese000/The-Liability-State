@@ -316,3 +316,19 @@ Options:
 Why: D26 adds a liability ledger in `run_phase8` (`biz_debt`), which is the first liability Phase 8 tracks. Routing the rest should wait until the account model is decided.
 
 Status: blocker 5 stays PARTIAL. Reverse: none needed (no change). Next: a separate task, scoped as its own branch.
+
+## D28: ruling on blocker 7 (1% target) and AC-11 status (decided 2026-12-20, auto decide)
+
+Context: D23 chose to keep the unsourced 1% target and the `wealth` headline, and to report the shortfall. Its reversal list also said the capital increment at `comparison_phase8.py:854` was a separate defect to fix. D25 has since fixed that increment (loan-to-capital conversion), and D26 has netted the loan principal out of `net_worth`. So D23's status line is stale on that point.
+
+Ruling:
+- Blocker 7 stays OPEN. The 1% target at `simulation/test_money_creation.py:50` is kept as it is. The headline stays `wealth`. No threshold is changed to pass, and the headline is not switched to `net_worth` (D22, D23 (b)).
+- Current measured effect after D25 and D26: `wealth` +0.51% (test) and +0.5226% (probe). Both are below the unsourced 1%. This is a known shortfall.
+- Reporting defect, recorded and not changed here: `test_money_creation.py` prints `❌ WEALTH EFFECT ... still too weak` but exits 0, so a shell exit code reads it as a pass. Changing its exit status would turn the suite red, so it is left for a decision on blocker 7 itself.
+- To close blocker 7, Reese must supply a sourced target for money creation's effect on wealth, or rule that the target is dropped. Neither can be sourced from the repo.
+
+AC-11 (critic 9/10): stays OPEN. No further critic rounds (D24, Goodhart). The last verdicts were 6/10 to 7/10. The open reasons are: blocker 5 PARTIAL (D27), and blocker 7 OPEN (above).
+
+Blocker 5: stays PARTIAL under D27. No change.
+
+Reverse: this is a record only. To lift blocker 7, edit `test_money_creation.py:50` with a sourced figure, or change this ruling. To reopen AC-11, run a critic round after blocker 5 and 7 are closed.
