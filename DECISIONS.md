@@ -236,3 +236,16 @@ Status: blocker 7 is a known shortfall (+0.51% or +0.52% against an unsourced 1%
 
 Reversal: (c) delete the increment at `comparison_phase8.py:854` (and `:829` where it runs), then rerun `test_money_creation.py`, `test_invariants.py` and `test_invariants_phase6.py`. For a sourced target, replace the 1% at `test_money_creation.py:50`.
 
+## D24: Stop the AC-11 critic loop; AC-11 stays OPEN (decided 2026-12-20, after a Goodhart review)
+
+Context: rounds 8 to 10 raised and lowered the critic score by fixing cite and count nits. The score had become the target. It stands in for "the log is accurate", and it does not measure whether the simulation is realistic. Round 11 was cancelled before it ran.
+
+Options:
+- (a) keep running critic rounds until 9/10: rejected. It optimises the proxy.
+- (b) record AC-11 OPEN with the real reasons, and stop the loop: chosen.
+- (c) change the 1% threshold or the `wealth` metric to pass: rejected (gaming, see D22, D23).
+- (d) fix the capital double count at `comparison_phase8.py:829` and `:854`: a model change that alters reported numbers. Not started here; needs Reese's decision (see D23 (c)).
+
+Status: AC-11 is OPEN. Its real blockers are (1) blocker 5, PARTIAL: Phase 8 is not routed through the ledger (D21); (2) blocker 7, the 1% target has no source (D23); (3) the capital double count (D23 (c)), a model defect that changes results. None of these is fixed by cite edits.
+
+Reverse: rerun the critic on the then-current HEAD and read its verdict; or do (d) on a separate branch with a before/after run.
