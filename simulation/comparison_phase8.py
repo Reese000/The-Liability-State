@@ -146,6 +146,14 @@ def _validate_tax_brackets(brackets):
     return validated
 
 
+# D25: business capital created by lending (the loan-to-capital steps in the loan
+# block). False (default): the capital increment is paid out of the business's cash to
+# 'sys' as capex (zero-sum via xf), so the cash that became capital leaves the business
+# balance. True: the legacy double count (capital credited with no debit, so loan cash
+# counts in net_worth twice).
+LOAN_CAPITAL_LEGACY = False
+
+
 def run_phase8(workers, retirees, businesses, seed, config):
     """Full Phase 8 simulation loop. Same signature as run_phase6/7."""
     # Input validation
@@ -392,6 +400,19 @@ def run_phase8(workers, retirees, businesses, seed, config):
             return
         bal[fr] -= amt
         bal[to] += amt
+
+    def _loan_to_capital(biz, amt):
+        """D25: move a loan increment into business capital. The cash leaves the business
+        through xf (zero-sum, to 'sys' as capex) and capital is credited by the amount that
+        actually moved. Legacy path: capital credited with no debit."""
+        if amt <= 0:
+            return
+        if LOAN_CAPITAL_LEGACY:
+            biz['capital'] += amt
+            return
+        before = bal[biz['id']]
+        xf(biz['id'], 'sys', 'capex', amt)
+        biz['capital'] += before - bal[biz['id']]
 
     def _flow_check():
         nonlocal _prev_tot, _prev_ext, flow_resid_max, flow_violations
@@ -826,7 +847,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                     loan = lp * cs
                     if loan > 0 and bal['bank'] >= loan:
                         xf('bank', b_entity['id'], 'loan', loan)
-                        b_entity['capital'] += loan * 0.5
+                        _loan_to_capital(b_entity, loan * 0.5)
                         credit_ext('bank', loan * 0.02)
 
             # ── Money creation (per-capita injection through bank lending) ──
@@ -851,7 +872,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                         loan = loan_pool * cs * 0.15  # spread across businesses
                         if loan > 0 and bal['bank'] >= loan:
                             xf('bank', b['id'], 'creative_loan', loan)
-                            b['capital'] += loan * 0.6
+                            _loan_to_capital(b, loan * 0.6)
                             # Loan recipient deposits flow back to bank
                             credit_ext('bank', loan * 0.02)  # bank profit
 

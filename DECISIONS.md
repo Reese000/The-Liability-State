@@ -249,3 +249,30 @@ Options:
 Status: AC-11 is OPEN. Its real blockers are (1) blocker 5, PARTIAL: Phase 8 is not routed through the ledger (D21); (2) blocker 7, the 1% target has no source (D23); (3) the capital double count (D23 (c)), a model defect that changes results. None of these is fixed by cite edits.
 
 Reverse: rerun the critic on the then-current HEAD and read its verdict; or do (d) on a separate branch with a before/after run.
+
+## D25: Loan-to-capital double count fixed (decided 2026-12-20, branch fix/capital-double-count-20261220)
+
+Context: D23 found that business capital is raised at `comparison_phase8.py` (the loan block, now `:850` and `:875`) with no debit. The loan cash stays in the business and the capital is credited again, so the loan counts twice in `net_worth`.
+
+Options:
+- (a) keep the legacy code: rejected. The double count inflates `net_worth` under money injection (D23).
+- (b) keep the capital credit, and pay the same amount out of the business's cash to `sys` as capex through `xf` (zero-sum). Capital is credited by the amount that actually moved. Chosen.
+- (c) remove the capital credit entirely: rejected for now. A probe that removed it (D23, `probe_nw_854only.out`) changes the business's cash path and gives a different counterfactual from (b).
+
+Choice: (b), in `_loan_to_capital()` (`comparison_phase8.py`, added near `:407`), behind the module flag `LOAN_CAPITAL_LEGACY = False` (`:151`). Set the flag to `True` to restore the old behaviour exactly.
+
+Measured (`S:/Temp/opencode/d25_probe.py`; JSON in `S:/Temp/opencode/d25_after.json`, `d25_legacy.json`, `d25_head2.json`):
+- Flag `True` reproduces HEAD exactly in all four runs (pure and US configs, money 0 and 1000).
+- Money 1000, Pure_Georgist: `wealth` 510,220,965.26 unchanged; `net_worth` 144,979,227.32 to 143,409,095.04 (-1,570,132.28). Money-injection effect on `net_worth` falls from +4.63% to +3.50%.
+- Money 1000, US: `wealth` 510,176,020.52 unchanged; `net_worth` 208,722,550.82 to 208,500,760.81 (-221,790.01).
+- Money 0 (both configs): no change.
+- Declared-flow check: 0 violations in every run.
+- Tests on the fixed tree: `test_invariants.py` 420/420; `test_invariants_phase6.py` 1063/1063; `test_flow_conservation.py` PASS; `test_money_creation.py` still prints +0.51% (fails the unsourced 1% target, as D23 records).
+
+Correction to the plan made before the run: the plan said `wealth` would fall by the converted amount. It does not. The cash moves to `sys`, which is inside `wealth` (it sums all accounts), so the headline is unchanged. Only `net_worth` falls.
+
+Economic caveat: the converted cash is paid to `sys` as capex. In the real economy it would pay a supplier, and the supplier's account would stay in the private sector. This model does not do that, so the converted cash leaves `net_worth`. The choice of counterparty is a modelling decision and is not settled here.
+
+Open check: the money-injection effect on `net_worth` is still +3.50% against +0.51% on `wealth`. The removal probe gave +1.89%, so the fix and the removal do not agree on the same counterfactual (see the Measured note above). The residual is not traced in this audit.
+
+Reverse: set `LOAN_CAPITAL_LEGACY = True`, or revert the commit on `fix/capital-double-count-20261220`.
