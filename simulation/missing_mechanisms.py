@@ -1186,6 +1186,9 @@ def apply_inheritance_conc(config, rng, workers, retirees, businesses, bal, step
     When conc=1.0: weight ∝ wealth^3 (highly concentrated — replicating empirical 60% to top 10%)
     """
     flow = float(config.get('inheritance_flow_fraction', 0.0))
+    # Above 1 the pool exceeds total wealth: receipts are paid in full but takes are
+    # capped at balances, so money would be created. Clamp to the valid range.
+    flow = min(max(flow, 0.0), 1.0)
     conc = float(config.get('inheritance_concentration', 0.5))
 
     if flow <= 0 or not workers:
@@ -1233,7 +1236,7 @@ def apply_inheritance_conc(config, rng, workers, retirees, businesses, bal, step
         for w in workers:
             wid = w['id']
             # Contribution proportional to wealth
-            contrib = inheritance_pool * (wealth_map[wid] / max(total_wealth, 1))
+            contrib = inheritance_pool * (wealth_map[wid] / total_wealth)
             contributions[wid] = contrib
             # Receipt proportional to wealth^conc
             receipt = inheritance_pool * (weights[wid] / total_weight)

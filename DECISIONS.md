@@ -374,3 +374,26 @@ Limit: inside that one call, the drift guard only sees the net per entity, not e
 Watch item: `apply_inheritance_conc` takes `min(|net|, bal)`. With negative balances this can leak money. Not seen in the probe (`mechanism_net_money` = 0 in all four configs).
 
 Reverse: delete the `_mm_before` block at `comparison_phase8.py` (the one before the "Track per-worker median consumption" line), or set `SHADOW_LEDGER = False`.
+
+## D32: inheritance writer creates money when inputs leave its range; clamp and remove the denominator floor (decided 2026-12-20)
+
+Facts checked (unit tests in `S:/Temp/opencode/d32/unit32.py`, run on pre-fix code):
+- Leak 1: `contrib = pool * wealth / max(total_wealth, 1)` (`missing_mechanisms.py` apply_inheritance_conc). When total worker wealth is below 1, contributions sum to `pool * total`, not `pool`, and the gap is created money. T2: created 0.125 from total 0.5.
+- Leak 2: the take cap binds only when `flow > 1`. Above 1, receipts are paid in full but takes are capped at balances, so money is created. T4 (flow 1.5): created 0.4998.
+- Negative-balance workers are never debited (a net outflow needs a positive contribution). T1: no leak.
+- Shipped `inheritance_flow_fraction` values are 0.005 to 0.07 (`comparison_phase8.py:1235-1294`), so neither leak is reachable in a shipped preset. No reported number is affected.
+- US configs run no inheritance writer: `inheritance_flow_fraction` is None and `use_harberger` defaults False. In the instrumented run (`instr34.json`, `active_calls` 0 of 480 for us_0 and us_1000) the mechanism is never active. Pure configs are active in 40 calls each, netting about -2e-9 per run (float noise).
+
+Options:
+- (a) Fix the writer in place. Chosen.
+- (b) Leave the writer and reject flow outside [0,1] in config validation. Rejected: it does not stop the denominator leak at total wealth below 1.
+
+Change (branch `fix/inheritance-leaks-20261220`):
+- `flow = min(max(flow, 0.0), 1.0)` after the config read.
+- `contrib = inheritance_pool * (wealth_map[wid] / total_wealth)`. The `total_wealth > 0` check already exists.
+
+Result: unit T2 and T4 now create 0. The four-config probe is compared with the ffd4692 baseline below.
+
+Residual, not fixed: `if abs(net) > 0.01` skips small nets, so up to 0.01 per worker per year can stay unbalanced. Not quantified in a run.
+
+Reverse: revert the fix commit on `fix/inheritance-leaks-20261220`. Nothing merges to main.
