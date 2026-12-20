@@ -8,7 +8,7 @@ INVESTIGATION OF EXISTING MODULE (src/mechanics/harberger.py, 844 lines):
   22 calls to ledger.get_balance(), plus ledger.entity_exists() and get_balance().cash
 - LedgerEngine BalanceSheet has: cash, land_value, property_count, outstanding_liability,
   outstanding_claims — full double-entry accounting
-- Phase 8 uses simple dict[str, float] balances with xf() transfer function (70+ calls)
+- Phase 8 uses simple dict[str, float] balances with xf() transfer function (30 calls in comparison_phase8.py)
 - Full LedgerEngine conversion of Phase 8 would require rewriting 1100+ lines of comparison_phase8.py
 
 ADAPTER STRATEGY:
