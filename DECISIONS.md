@@ -174,7 +174,7 @@ Status:
 
 ### D20 Blocker 5 (D11 structural drift): leading option retracted
 
-- The option in D11 ("a non-basis-moving sync so drift shows as imbalance") is retracted. Reading `harberger_bridge.py:166-187` and `simulation/src/core/ledger.py:235-258`: the reconcile `sum(cash) - basis - (external_in - external_out)` is computed from the same dict-vs-ledger diff the sync writes. So it is zero by construction, whatever the dict does. The check would pass and prove nothing.
+- The option in D11 ("a non-basis-moving sync so drift shows as imbalance") is retracted. Reading `harberger_bridge.py:166-187` and `simulation/src/core/ledger.py:235-258`: the reconcile is `total = sum(bs.cash)` and `imbalance = abs(total - self._cash_basis)` (`ledger.py:255-256`). `set_cash` (`ledger.py:243-246`) moves `_cash_basis` by the same delta it writes to the balance, and the bridge sync writes only through `set_cash` (`harberger_bridge.py:182`). So the imbalance is zero by construction, whatever the dict does. (An earlier version of this entry quoted a formula with `external_in - external_out`; that term is not in these lines. The external flows are tracked separately, at `harberger_bridge.py:178,180`.) The check would pass and prove nothing.
 - Real fix: Phase 8 must declare its own flows through a ledger API (`xf`, `comparison_phase8.py:387-394`, and the ~70 direct `bal` writes the bridge header mentions). Then the residual compares declared flows with the cash change.
 - Would change: `close_step` `balanced` flips to False on any step with wages or loans (`simulation/src/core/ledger.py:339` calls the check; `balanced` is set at `:343`; `:337` is a docstring line); `check_cash_conservation()` returns False on Phase 8 runs. The D14 money creation (`missing_mechanisms.py:1426-1428`) would still look like an external outflow unless it is declared.
 - Tests: `test_cash_conservation.py` (20) and `test_harberger_bridge.py` (17) unaffected by reading. The probes that call `check_cash_conservation()` (`probe_adj.py:20`, `probe_mech.py:53`, `probe_mech2.py:51`, `probe_trace.py:52`, `probe_split.py:56`, `probe_tot.py:39`, `probe_nl.py:41`, `probe_attr.py:44`) would change from True to False wherever Phase 8 moves money. Not executed.
@@ -183,7 +183,7 @@ Status:
 ### D21 Blocker 5 (D11 drift): declared-flow check inside Phase 8
 
 - Options: (a) route Phase 8 through the ledger (D20; changes `balanced`, ~70 call sites); (b) a declared-flow check inside `comparison_phase8.py` that does not change any balance.
-- Chosen: (b). `xf` (`:387-394`) already moves money zero-sum. The only external credits were three direct `bal['bank'] +=` lines (creative loan 2%, `new_money`, loan 2%). They now go through `credit_ext()`, which adds the same amount to `bal` and records it. Before each step, `_flow_check()` compares the change in total `bal` with the declared external credit since the last check. The residual is computed from the declarations, not from a dict diff, so it can fail.
+- Chosen: (b). `xf` (`:387-394`) already moves money zero-sum. The only external credits were three direct `bal['bank'] +=` lines (creative loan 2%, `new_money`, loan 2%). They now go through `credit_ext()`, which adds the same amount to `bal` and records it. Before each step, `_flow_check()` compares the change in total `bal` with the declared external credit since the last check. The residual is `(tot - _prev_tot) - (ext_credit - _prev_ext)` (`comparison_phase8.py:398-399`): the change in the total of `bal`, minus the declared credit. Any change in the total that no declaration covers shows up as a residual, so the check can fail.
 - Evidence (`S:/Temp/opencode`):
   - `probe_flow_harb.out`: bridge on, no creation: residual max -0.0, 0 violations, wealth 507568627.52 (unchanged).
   - `probe_flow_noharb.out`: bridge off: residual -0.0, 0 violations.
@@ -206,7 +206,7 @@ Status:
 
 ### D22: decisions on blockers 6 and 7 (Auto decide, 2026-12-20)
 
-- Blocker 6 (headline): kept `wealth` (`comparison_phase8.py:1009`) as the headline key, unchanged. `net_worth` (`:1021`) is the capital- and land-inclusive figure. Options: (a) keep `wealth` (chosen; changes no reported number); (b) make `net_worth` the headline (changes every reported Phase 8 wealth figure). Reverse: to make `net_worth` the headline, change the key names at `comparison_phase8.py:1009` (`wealth`) and `:1021` (`net_worth`). No other change.
+- Blocker 6 (headline): kept `wealth` (`comparison_phase8.py:1009`) as the headline key, unchanged. `net_worth` (`:1021`) is the capital- and land-inclusive figure. Options: (a) keep `wealth` (chosen; changes no reported number); (b) make `net_worth` the headline (changes every reported Phase 8 wealth figure). Option (b) also carries the capital increment at `comparison_phase8.py:854`, because `net_worth` includes business capital; D23 measured that effect (`net_worth` +4.6% under injection, against +0.5% for `wealth`). Reverse: to make `net_worth` the headline, change the key names at `comparison_phase8.py:1009` (`wealth`) and `:1021` (`net_worth`). No other change.
 - Blocker 7 (money creation 1%): kept the 1% threshold (`test_money_creation.py:50`) and the `wealth` metric unchanged. The 1% has no source in the repo, so no fact supports it, and this audit does not invent one. The test still exits 0 and prints the gap. Options: (a) keep the metric and report the +0.51% as a known shortfall (chosen); (b) change the metric or threshold (rejected: that is metric gaming); (c) fix the capital double count first. Candidate defect, not verified by a probe: `comparison_phase8.py:829` (`b_entity['capital'] += loan * 0.5`) and `:854` (`b['capital'] += loan * 0.6`) raise capital with no debit. This is out of scope for this audit; it is recorded here for the next model change.
 - Citation fixes from the round-2 critic (6/10): D19 `:808-814` to `:843`; D20 and D21 `xf` `:369-376` to `:387-394`; D21 status now quotes its test output.
 - Added limit (D21): the declared-flow check has a $1.00 per-step tolerance. Drift under $1 per step passes unseen.
@@ -216,11 +216,14 @@ Status:
 
 ## D23: Blocker 7 decision (auto decide, 2026-12-20)
 
-Probe: `S:/Temp/opencode/probe_nw_capital.py`, output `S:/Temp/opencode/probe_nw_capital.out`. It runs Phase 8 (Pure_Georgist, seed 42) on the repo and on a temp copy with the two capital increments removed (`comparison_phase8.py:829` and `:854`). The repo is not changed.
+Probe: `S:/Temp/opencode/probe_nw_capital.py`, output `S:/Temp/opencode/probe_nw_capital.out`. It runs Phase 8 (Pure_Georgist, seed 42) on the repo and on a temp copy. Two probes:
+- `S:/Temp/opencode/probe_nw_854only.py` (output `probe_nw_854only.out`): the capital increment at `comparison_phase8.py:854` removed.
+- `S:/Temp/opencode/probe_nw_capital.py` (output `probe_nw_capital.out`): the increments at `:829` and `:854` both removed. Its result equals the `:854`-only probe, so `:829` has no effect in this config. The line at `:829` sits under `if bnk > 0 or reserve_req > 0:` (`:812`). Pure_Georgist sets neither `reserve_requirement` nor `banking_multiplier` (`:1078`, `:1083` default to 0.0; the Pure_Georgist block at `:1137-1139` does not set them), so `:829` is not reached here. It was not measured in a config where it runs.
+The repo is not changed.
 
-- `net_worth` under money creation: as-is +4.632% (138,560,559 to 144,979,227); without the increments +1.889% (138,560,559 to 141,177,455).
-- `wealth` (headline) under money creation: as-is +0.5226%; without the increments the two runs differ by $0.18 on about $510M. The increments do not move `wealth`.
-- Conclusion: the capital increments credit business capital with no debit, so they inflate `net_worth` by about 2.7 points under injection. This is a real defect. It cannot explain the 1% gap on `wealth`.
+- `net_worth` under money creation: as-is +4.632% (138,560,559 to 144,979,227); without the `:854` increment +1.889% (138,560,559 to 141,177,455), the same with `:829` also removed.
+- `wealth` (headline) under money creation: as-is +0.5226%; without the increments the two creation runs differ by $0.18 on about $510M. The increments do not move `wealth`.
+- Conclusion: the increment at `:854` credits business capital with no debit. In this config it inflates `net_worth` by about 2.7 points under injection (4.632% minus 1.889%). This is a real defect. It cannot explain the 1% gap on `wealth`. The `:829` increment is the same kind of unbacked credit, but in this config it is never reached, so its size is not measured.
 
 Options for blocker 7:
 (a) a sourced target for `wealth`: none in the repo, and none found in this audit.
@@ -232,5 +235,5 @@ Chosen: (d). The 1% target has no source, so no target can be closed honestly he
 
 Status: blocker 7 is a known shortfall (+0.51% or +0.52% against an unsourced 1%). It is OPEN against the target and is not gamed. AC-11 (critic at 9/10) cannot pass on this basis.
 
-Reversal: (c) delete the two increments at `comparison_phase8.py:829` and `:854`, then rerun `test_money_creation.py`, `test_invariants.py` and `test_invariants_phase6.py`. For a sourced target, replace the 1% at `test_money_creation.py:50`.
+Reversal: (c) delete the increment at `comparison_phase8.py:854` (and `:829` where it runs), then rerun `test_money_creation.py`, `test_invariants.py` and `test_invariants_phase6.py`. For a sourced target, replace the 1% at `test_money_creation.py:50`.
 
