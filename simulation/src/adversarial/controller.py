@@ -1002,7 +1002,11 @@ class StrategyController:
         exploitative actions; a fully amoral agent (θ ≈ 0) applies
         no discount.
 
-        Adjusted EV = eV * (1 - θ)   if S != 'honest'
+        Adjusted EV = eV * (1 - θ)   if S != 'honest' and eV >= 0
+        Adjusted EV = eV * (1 + θ)   if S != 'honest' and eV < 0
+
+        The sign rule keeps a loss from shrinking as honesty rises, so a
+        more honest agent never prefers a losing strategy.
         """
         if evaluation.is_honest or not evaluation.prerequisites_met:
             return evaluation.expected_value

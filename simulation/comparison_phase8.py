@@ -979,6 +979,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
         'div': round(pc, 2),
         'txns': 0,
         'steps': STEPS,
+        'harberger': harberger_market.bridge_stats() if harberger_market is not None else None,
         'gini_by_decade': gbd,
         'migration_count': 0,
         'policy_path': {},

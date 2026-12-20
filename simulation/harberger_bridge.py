@@ -99,8 +99,15 @@ class HarbergerMarketAdapter:
         self.bid_probability = bid_probability
         self.buyer_fraction = buyer_fraction
         self.step = 0
-        # Sale-attempt rejections by kind, so they are visible in results.
+        # Sale-attempt rejections by kind. Reported by bridge_stats().
         self.sale_failures = {'accept': 0, 'refuse': 0, 'bid': 0}
+        # Caller-side (Phase 8) cash changes that enter or leave the market.
+        self.external_flow_in = 0.0
+        self.external_flow_out = 0.0
+        # Market-internal conservation, checked once per advance_step / collect_lvt.
+        self.market_checks = 0
+        self.market_unbalanced_steps = 0
+        self.market_max_imbalance = 0.0
 
         # Create LedgerEngine
         self.ledger = LedgerEngine(step_log=False)
@@ -157,10 +164,22 @@ class HarbergerMarketAdapter:
     # ── Dict ↔ LedgerEngine sync ──────────────────────────────────
 
     def _sync_to_ledger(self, bal: dict[str, float]):
-        """Copy cash from Phase 8's dict to LedgerEngine BalanceSheets."""
+        """Copy cash from Phase 8's dict to LedgerEngine BalanceSheets.
+
+        Phase 8 moves money outside the Harberger market (wages, loans, bank
+        money creation). Those changes are boundary flows, not market transfers.
+        They are counted as external_flow_in / external_flow_out and written with
+        set_cash, so they show in the ledger metrics.
+        """
         for eid, cash in bal.items():
             if eid in self.ledger.balances:
-                self.ledger.set_cash(eid, cash)
+                delta = cash - self.ledger.get_balance(eid).cash
+                if delta > 0:
+                    self.external_flow_in += delta
+                elif delta < 0:
+                    self.external_flow_out += -delta
+                if delta != 0:
+                    self.ledger.set_cash(eid, cash)
 
     def _sync_from_ledger(self, bal: dict[str, float]):
         """Copy cash from LedgerEngine BalanceSheets to Phase 8's dict."""
@@ -181,6 +200,8 @@ class HarbergerMarketAdapter:
 
         # Sync Phase 8 dict → LedgerEngine
         self._sync_to_ledger(bal)
+        self.ledger.begin_step()
+        market_before = self._total_cash()
 
         # Advance market day (processes bid lifecycles)
         self.market.advance_day()
@@ -243,6 +264,9 @@ class HarbergerMarketAdapter:
                         self.sale_failures['bid'] += 1
                         _log.info("Bid failed: %s", e)
 
+        self._check_market(market_before)
+        self.ledger.close_step()
+
         # Sync LedgerEngine → Phase 8 dict (captures bond locks/unlocks, forced sales)
         self._sync_from_ledger(bal)
 
@@ -254,15 +278,50 @@ class HarbergerMarketAdapter:
         """
         # Sync before LVT
         self._sync_to_ledger(bal)
+        self.ledger.begin_step()
+        market_before = self._total_cash()
 
         # Use existing module's assess_lvt
         result = self.market.assess_lvt(collector=collector)
+        self._check_market(market_before)
+        self.ledger.close_step()
 
         # Sync back
         self._sync_from_ledger(bal)
 
         return result.get('total_lvt', 0.0)
 
+    # ── Market conservation and reporting ──────────────────────────
+
+    def _total_cash(self) -> float:
+        return sum(bs.cash for bs in self.ledger.balances.values())
+
+    def _check_market(self, before: float) -> bool:
+        """Market operations move money with transfer() only, so total cash must
+        be unchanged across them. Tolerance: 0.01 absolute or 1e-9 relative,
+        whichever is larger. This check does not use set_cash."""
+        imbalance = abs(self._total_cash() - before)
+        tol = max(0.01, 1e-9 * abs(before))
+        self.market_checks += 1
+        if imbalance > tol:
+            self.market_unbalanced_steps += 1
+            self.market_max_imbalance = max(self.market_max_imbalance, imbalance)
+            _log.warning("Market moved cash outside transfer(): %.4f", imbalance)
+            return False
+        return True
+
+    def bridge_stats(self) -> dict:
+        """Bridge-level counts. Included in summary() and in run results."""
+        return {
+            'sale_failures': dict(self.sale_failures),
+            'external_flow_in': round(self.external_flow_in, 2),
+            'external_flow_out': round(self.external_flow_out, 2),
+            'market_checks': self.market_checks,
+            'market_unbalanced_steps': self.market_unbalanced_steps,
+            'market_max_imbalance': round(self.market_max_imbalance, 4),
+        }
+
     def summary(self) -> dict:
-        """Return market summary."""
-        return self.market.summary() if hasattr(self.market, 'summary') else {}
+        """Return market summary plus bridge_stats() under key 'bridge'."""
+        base = self.market.summary() if hasattr(self.market, 'summary') else {}
+        return {**base, 'bridge': self.bridge_stats()}
