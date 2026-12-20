@@ -141,7 +141,7 @@ Status:
 
 - Critic blockers 1 to 4 (DECISIONS text errors): corrected in c72ada7. Critic re-check: PASS on all four.
 - Critic blocker 5, D11 structural drift: OPEN. The bridge still mirrors its cash dict through set_cash, so check_cash_conservation() cannot see that drift. Fixing it changes behaviour, so it is its own task.
-- Critic blocker 6, wealth excludes business capital (comparison_phase8.py:899, :974): OPEN. Decision for now: the headline `wealth` key is not changed in this audit, because changing it changes every reported Phase 8 number. A capital-inclusive figure would be a new key, added beside the old one. Not implemented.
+- Critic blocker 6, wealth excludes business capital (comparison_phase8.py:899, :974 at the time of the 6/10 verdict, before 23f998f): OPEN. Decision for now: the headline `wealth` key is not changed in this audit, because changing it changes every reported Phase 8 number. A capital-inclusive figure would be a new key, added beside the old one. Not implemented.
 - Critic blocker 7, money creation +0.51% against the 1% target (D8): OPEN. The mechanism was not changed.
 - Unverified claims found and fixed in this round: D11 said the -15.1M cause was established; it is now labelled a candidate cause (D14). The reinvestment_boost value is qualified as the code default.
 - Verified, not changed: seed 42 in the D11 probe (probe_r3.py:9-10 calls gen_population(42) and run_phase8(..., 42, cfg)).
@@ -156,10 +156,10 @@ Status:
 ### D18 Blocker 6: wealth headline and net worth (resolved in code; headline choice for Reese to confirm)
 
 - Options: (a) change the headline `wealth` to household net worth; (b) add a second capital-inclusive key; (c) keep `wealth` and point to the key that already exists.
-- Found: `net_worth` already exists in the Phase 8 result (`comparison_phase8.py:992`, `sum(nw_vals)`, built from `nw_map` at :946-954: cash + land + business capital, children included). A first draft added `private_net_worth`, which duplicated it. Reverted.
-- Chosen: (c). `wealth` (`:975`) is unchanged, because it changes every reported Phase 8 number. A comment now says it is total cash in all accounts and points to `net_worth`.
+- Found: `net_worth` already exists in the Phase 8 result (`comparison_phase8.py:1021`, `sum(nw_vals)`, built from `nw_map` at :975-984: cash + land + business capital, children included). A first draft added `private_net_worth`, which duplicated it. Reverted.
+- Chosen: (c). `wealth` (`:1009`) is unchanged, because it changes every reported Phase 8 number. A comment now says it is total cash in all accounts and points to `net_worth`.
 - Probe: seed 42, Pure_Georgist, use_harberger True (`probe_nw2.out`): `wealth` 507,568,627.52; the sum of `nw_map` (`net_worth`) 138,560,559.21; cash outside `nw_map` 389,360,421.14. So the two cover different scopes: `wealth` is not a superset of `net_worth`.
-- Reversal: delete the comment lines at `:974-975`.
+- Reversal: delete the comment lines at `:1007-1008`.
 - Status: resolved in code. The choice of which figure is the headline stays OPEN until Reese confirms it.
 
 ### D19 Blocker 7: money creation +0.52% vs 1% (cause found; target and metric not changed)
@@ -167,9 +167,9 @@ Status:
 - Probe `probe_mc.out` (seed 42, rate 0 vs 1000): `wealth` 507,568,627.52 to 510,220,965.26, +0.5226%. This matches the test's +0.51%.
 - Cause (inferred from code, arithmetic matches): injection of about $2.6M, set against a $507M denominator, most of which is the fixed $500M `sys` float (`comparison_phase8.py:344`). The injected money goes to `bank` (`:808-814`).
 - The 1% threshold (`test_money_creation.py:50`) has no cited source in the repo (`DECISIONS.md` D8 restates it without a source).
-- Private view, same probe: `net_worth` +4.6% (138.56M to 144.98M). This is not a clean measure of the injection. The digest reports that loans add to `capital` with no debit (`comparison_phase8.py:825`). I did not verify that line. If it holds, the +4.6% is partly double counting.
+- Private view, same probe: `net_worth` +4.6% (138.56M to 144.98M). This is not a clean measure of the injection. The digest reports that loans add to `capital` with no debit (`comparison_phase8.py:829` and `:854`). I did not verify that line. If it holds, the +4.6% is partly double counting.
 - Not changed: the 1% target and the metric. Changing either to pass the test would be metric gaming. The mechanism is unchanged.
-- Status: OPEN. Needs a decision: (i) a sourced target for the metric the test uses, or (ii) a clean private measure (fix the `:825` capital double count first, a model change). The test still exits 0 and reports "still too weak".
+- Status: OPEN. Needs a decision: (i) a sourced target for the metric the test uses, or (ii) a clean private measure (fix the capital double count at `comparison_phase8.py:829` and `:854` first, a model change). The test still exits 0 and reports "still too weak".
 - Doc drift found: `MECHANISMS.md:500-501` says 70% to bank reserves, 30% to 'sys'. The code sends all of it to `bank`. Not fixed here (docs).
 
 ### D20 Blocker 5 (D11 structural drift): leading option retracted
@@ -194,3 +194,12 @@ Status:
 - Scope: this covers the Phase 8 path. The ledger (`ledger.py`) and the bridge's own sync are not changed. Phase 8 is not routed through the ledger; that remains the D20 option (a), a separate task.
 - Reverse: revert the `comparison_phase8.py` commit and delete `test_flow_conservation.py`.
 - Status: D11 drift is detected for Phase 8 declared flows. PASS pending test run.
+
+### D21 update (critic 7/10 re-score, 23f998f)
+
+- Critic findings addressed:
+  - The flow baseline now starts before the Harberger init (`comparison_phase8.py`, `_prev_tot` next to `bal[HARBERGER_ESCROW]`), so changes during setup are checked at step 1. Baseline run: 0 violations, so the init changes no balance.
+  - The test now asserts that the declared external credit equals the change in `wealth` between the creation and no-creation runs (`test_flow_conservation.py`). Result: 2652337.74 declared, 2652337.74 change.
+  - Stale citations in D18 and D19 corrected to the current lines.
+- Limits (stated, not fixed): the check compares totals of `bal`. A zero-sum write that bypasses `xf` (for example `bal['sys'] -= x; bal['trust'] += x`) is not detected. The bridge sync (`harberger_bridge.py:166-187`) and the ledger are unchanged. Neither is covered by this check.
+- Status: D11 PARTIAL. Total-cash drift in Phase 8 is detected. Zero-sum drift and bridge-sync drift are not.

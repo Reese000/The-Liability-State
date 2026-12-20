@@ -344,6 +344,13 @@ def run_phase8(workers, retirees, businesses, seed, config):
     bal.update({'sys': 500_000_000, 'trust': 0, 'bank': bank_reserve})
     if use_harberger:
         bal[HARBERGER_ESCROW] = 0.0
+    # Flow check baseline (D21): taken before the Harberger market is built, so any
+    # balance change during its setup is checked at step 1.
+    ext_credit = [0.0]
+    flow_resid_max = 0.0
+    flow_violations = 0
+    _prev_tot = sum(bal.values())
+    _prev_ext = 0.0
     wid = [w['id'] for w in workers]
     rid = [r['id'] for r in retirees]
     all_c = wid + rid + (child_ids if use_families else [])
@@ -370,9 +377,6 @@ def run_phase8(workers, retirees, businesses, seed, config):
     # across bal) or an external credit declared through credit_ext. Before each
     # step, the change in total bal since the last check must equal the declared
     # external credits since then. The check uses the declarations, not a dict diff.
-    ext_credit = [0.0]
-    flow_resid_max = 0.0
-    flow_violations = 0
 
     def credit_ext(to, amt):
         if amt <= 0 or to not in bal:
@@ -388,9 +392,6 @@ def run_phase8(workers, retirees, businesses, seed, config):
             return
         bal[fr] -= amt
         bal[to] += amt
-
-    _prev_tot = sum(bal.values())
-    _prev_ext = ext_credit[0]
 
     def _flow_check():
         nonlocal _prev_tot, _prev_ext, flow_resid_max, flow_violations

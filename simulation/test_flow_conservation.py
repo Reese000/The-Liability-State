@@ -22,7 +22,7 @@ cfg['use_harberger'] = True
 cfg['money_creation_rate'] = float(sys.argv[2])
 w, r, b = gen_population(42)
 res = c8.run_phase8([dict(d) for d in w], [dict(d) for d in r], [dict(d) for d in b], 42, cfg)
-print(json.dumps({'viol': res['flow_violations'], 'max': res['flow_residual_max'], 'ext': res['declared_external_credit']}))
+print(json.dumps({'viol': res['flow_violations'], 'max': res['flow_residual_max'], 'ext': res['declared_external_credit'], 'wealth': res['wealth']}))
 '''
 
 def run(sim_dir, money):
@@ -41,6 +41,7 @@ on = run(HERE, 1000.0)
 print('baseline with creation', on)
 if on['viol'] != 0: failures.append('creation run has violations')
 if on['ext'] <= 0: failures.append('creation run declared no external credit')
+if abs((on['wealth'] - base['wealth']) - on['ext']) > 1.0: failures.append('declared credit does not equal wealth change: ' + str((on['wealth'] - base['wealth'], on['ext'])))
 
 tmp = tempfile.mkdtemp(prefix='flowdrift_')
 try:
