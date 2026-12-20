@@ -213,3 +213,24 @@ Status:
 - Blocker 7 reverse: a sourced target replaces the 1% at `test_money_creation.py:50`. Changing the metric (option b) is a separate, stated decision.
 - Unreconciled: the probe gives +0.5226% (D19), and the test prints +0.51% (D8). This audit did not reconcile the two. The difference is rounding or the test's own setup, unverified.
 - AC-11 effect: blocker 7 stays OPEN (no sourced target), and blocker 5 stays PARTIAL. AC-11 cannot reach 9/10 on this state. Reverse: none needed; these are records of what the code does now.
+
+## D23: Blocker 7 decision (auto decide, 2026-12-20)
+
+Probe: `S:/Temp/opencode/probe_nw_capital.py`, output `S:/Temp/opencode/probe_nw_capital.out`. It runs Phase 8 (Pure_Georgist, seed 42) on the repo and on a temp copy with the two capital increments removed (`comparison_phase8.py:829` and `:854`). The repo is not changed.
+
+- `net_worth` under money creation: as-is +4.632% (138,560,559 to 144,979,227); without the increments +1.889% (138,560,559 to 141,177,455).
+- `wealth` (headline) under money creation: as-is +0.5226%; without the increments the two runs differ by $0.18 on about $510M. The increments do not move `wealth`.
+- Conclusion: the capital increments credit business capital with no debit, so they inflate `net_worth` by about 2.7 points under injection. This is a real defect. It cannot explain the 1% gap on `wealth`.
+
+Options for blocker 7:
+(a) a sourced target for `wealth`: none in the repo, and none found in this audit.
+(b) switch the headline to `net_worth` to reach 1%: this is gaming the metric, and it is rejected.
+(c) fix the capital increments: a model change. It needs a choice of what backs business capital, and it changes every reported `net_worth` number. It is not one of the 31 in-scope findings.
+(d) keep the 1% target and `wealth`, report the shortfall, and record (c) as a separate defect.
+
+Chosen: (d). The 1% target has no source, so no target can be closed honestly here, and (b) would be gaming. (c) is recorded as a separate task, not done in this audit, because it needs a modelling decision outside the audit scope.
+
+Status: blocker 7 is a known shortfall (+0.51% or +0.52% against an unsourced 1%). It is OPEN against the target and is not gamed. AC-11 (critic at 9/10) cannot pass on this basis.
+
+Reversal: (c) delete the two increments at `comparison_phase8.py:829` and `:854`, then rerun `test_money_creation.py`, `test_invariants.py` and `test_invariants_phase6.py`. For a sourced target, replace the 1% at `test_money_creation.py:50`.
+
