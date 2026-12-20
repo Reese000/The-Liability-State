@@ -346,3 +346,31 @@ Options:
 Decision: (b) stays in force. Blocker 5 stays PARTIAL. Next step, when Reese chooses: write the account model (liability type, counterparty for converted loan cash per D25), then route in a separate branch with a before/after probe.
 
 Reverse: record only, no code change.
+## D30: shadow ledger for Phase 8 (decided 2026-12-20, branch feat/phase8-shadow-ledger-20261220)
+
+Context: Phase 8 keeps its cash in the `bal` dict and has no ledger. D21 checks declared flows, which cannot see a balance written without a declaration.
+
+Options:
+- (a) Route Phase 8 through `LedgerEngine` as the authoritative record. Changes every reported number and needs an account model (D29). Not chosen.
+- (b) Keep `bal` authoritative. Mirror every `xf`, `credit_ext` and Harberger market transfer into a shadow `LedgerEngine`, and check drift against `bal` each step. Chosen.
+- (c) Rely on D21 alone. Current state before D30; blind to direct writes.
+
+Why (b): no reported number moves (probe: `wealth` and `net_worth` identical to the D26 baseline in all four configs). It catches any unmirrored write to `bal`: a mutant that writes `bal['sys']` directly drifts by 5,925,600 and the guard fires.
+
+Reverse: set `SHADOW_LEDGER = False` in `simulation/comparison_phase8.py`.
+
+## D31: missing mechanisms mirrored as a net change (decided 2026-12-20, same branch)
+
+Finding: `apply_missing_mechanisms` (`simulation/missing_mechanisms.py`) writes `bal` directly, so D30's shadow never saw those writes. The first one that matters is `apply_inheritance_conc` (`bal[wid] += net`, `bal[wid] -= take`, lines 1249 and 1253). The pure presets set `inheritance_flow_fraction` (0.01 to 0.07), so it runs. It is the first candidate for the pure-config drift (133.95 at step 2, 181,126 by step 479), chosen from code reading and step timing. No instrumented run confirmed it alone. The mirror covers every writer in the call, and drift is 0 in all four configs after it.
+
+Options:
+- (a) Route the mechanism writes through `xf`. Cleaner, but it changes the mechanism's signature and touches about 20 write sites. Not chosen now.
+- (b) Snapshot `bal` around the call, set each changed balance on the shadow, and report the net money change as `mechanism_net_money`. Chosen.
+
+Why (b): it changes no number, and the net change becomes a visible output, so money the mechanisms create or destroy is reported, not hidden.
+
+Limit: inside that one call, the drift guard only sees the net per entity, not each mechanism. A direct write from a different path would still be caught.
+
+Watch item: `apply_inheritance_conc` takes `min(|net|, bal)`. With negative balances this can leak money. Not seen in the probe (`mechanism_net_money` = 0 in all four configs).
+
+Reverse: delete the `_mm_before` block at `comparison_phase8.py` (the one before the "Track per-worker median consumption" line), or set `SHADOW_LEDGER = False`.

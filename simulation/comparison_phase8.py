@@ -19,6 +19,7 @@ from comparison_phase4 import (
 )
 from comparison_phase6 import gen_population, PHASE6_CONFIGS, compute_wellbeing, compute_family_gini
 from harberger_bridge import create_harberger_market, HARBERGER_ESCROW
+from src.core.ledger import LedgerEngine, EntityType
 from missing_mechanisms import MISSING_MECH_DEFAULTS, apply_missing_mechanisms
 
 logging.basicConfig(level=logging.WARNING, format="%(levelname)s:%(name)s:%(message)s")
@@ -156,6 +157,13 @@ LOAN_CAPITAL_LEGACY = False
 # modelled, so principal = cumulative loans issued to each business. False: legacy net_worth,
 # which counts loan-funded assets with no liability (gross-loan overstatement).
 NET_WORTH_NETS_LOANS = True
+
+
+# D30: shadow ledger. When True, every Phase 8 cash move (xf, credit_ext, and the
+# Harberger market's transfers) is also written to a LedgerEngine, and _flow_check
+# reports any gap between it and bal. bal stays authoritative: no reported number reads
+# from the ledger. False turns the shadow off.
+SHADOW_LEDGER = True
 
 
 def run_phase8(workers, retirees, businesses, seed, config):
@@ -378,6 +386,29 @@ def run_phase8(workers, retirees, businesses, seed, config):
         )
         _log.info("Harberger market initialized: %d parcels",
                   len(harberger_market.parcels))
+    # D30 shadow ledger: an independent record of Phase 8's cash. bal stays authoritative.
+    shadow = None
+    shadow_n = [0]            # transfers written to the shadow (xf and market replay)
+    shadow_ext = [0.0]        # declared external credits, written with set_cash
+    shadow_drift_max = [0.0]  # largest |shadow - bal| over all checks
+    shadow_drift_steps = [0]  # checks with drift above 1e-6
+    shadow_conserve_fail = [0]
+    mm_net_money = [0.0]  # D31: net money change made by apply_missing_mechanisms (it writes bal directly)
+    # index into the market ledger's transfers already replayed (market setup is already in bal)
+    hb_seen = [0 if harberger_market is None else len(harberger_market.ledger.transfers)]
+    if SHADOW_LEDGER:
+        shadow = LedgerEngine(step_log=False)
+        _biz_ids = {b['id'] for b in businesses}
+        for _k, _v in bal.items():
+            if _k == 'trust':
+                _kt = EntityType.TRUST
+            elif _k in ('sys', 'bank', HARBERGER_ESCROW):
+                _kt = EntityType.SYSTEM
+            elif _k in _biz_ids:
+                _kt = EntityType.BUSINESS
+            else:
+                _kt = EntityType.CITIZEN
+            shadow.register_entity(_k, _kt, initial_cash=_v)
     cum_tr = {a: 0.0 for a in all_c}
     hist = {'gini': [], 'wealth': [], 'wmin': [], 'wmean': [], 'div': []}
     pc = 0.0
@@ -395,6 +426,9 @@ def run_phase8(workers, retirees, businesses, seed, config):
             return
         bal[to] += amt
         ext_credit[0] += amt
+        if shadow is not None:
+            shadow.set_cash(to, shadow.get_balance(to).cash + amt)
+            shadow_ext[0] += amt
 
     def xf(fr, to, mech, amt):
         if amt <= 0 or fr not in bal or to not in bal:
@@ -404,6 +438,9 @@ def run_phase8(workers, retirees, businesses, seed, config):
             return
         bal[fr] -= amt
         bal[to] += amt
+        if shadow is not None:
+            shadow.transfer(fr, to, mech, amt)
+            shadow_n[0] += 1
 
     biz_debt = {}  # D26: loan principal issued to each business (id -> amount)
 
@@ -420,6 +457,18 @@ def run_phase8(workers, retirees, businesses, seed, config):
         xf(biz['id'], 'sys', 'capex', amt)
         biz['capital'] += before - bal[biz['id']]
 
+    def _shadow_replay():
+        """D30: copy the Harberger market's new ledger transfers into the shadow. The market
+        moves cash through its own ledger and copies that into bal, so each of its transfers
+        is a real movement, and the shadow records it the same way."""
+        if shadow is None or harberger_market is None:
+            return
+        _tl = harberger_market.ledger.transfers
+        for _t in _tl[hb_seen[0]:]:
+            shadow.transfer(_t.from_id, _t.to_id, _t.mechanism, _t.amount)
+            shadow_n[0] += 1
+        hb_seen[0] = len(_tl)
+
     def _flow_check():
         nonlocal _prev_tot, _prev_ext, flow_resid_max, flow_violations
         tot = sum(bal.values())
@@ -429,6 +478,16 @@ def run_phase8(workers, retirees, businesses, seed, config):
         if abs(resid) > 1.0:
             flow_violations += 1
         _prev_tot, _prev_ext = tot, ext_credit[0]
+        if shadow is not None:
+            _drift = max((abs(shadow.get_balance(_k).cash - _v) for _k, _v in bal.items()), default=0.0)
+            shadow_drift_max[0] = max(shadow_drift_max[0], _drift)
+            if _drift > 1e-6:
+                shadow_drift_steps[0] += 1
+            if not shadow.check_cash_conservation()[0]:
+                shadow_conserve_fail[0] += 1
+            # Keep memory flat: the counts above are kept, the per-transfer records are not.
+            shadow.transfers.clear()
+            shadow.entries.clear()
 
     for step in range(1, STEPS + 1):
         _flow_check()
@@ -707,6 +766,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
                                  for e in workers + retirees + businesses}
                 )
 
+                _shadow_replay()
+
             # ── 5. Tax ──────────────────────────────────────────
             tt = 0.0
             clk = 1 - corr * 0.4
@@ -730,6 +791,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
             if tx == 'lvt':
                 if use_harberger and harberger_market is not None:
                     tt += harberger_market.collect_lvt(bal, collector='trust')
+                    _shadow_replay()
                 else:
                     for el, lm in [(workers, wland), (retirees, rland), (businesses, bland)]:
                         for e in el:
@@ -937,12 +999,26 @@ def run_phase8(workers, retirees, businesses, seed, config):
                         corr = max(0.0, min(1.0, corr + delta))
 
             # ── Missing mechanisms (config-driven, all default OFF) ──
+            _mm_before = dict(bal) if shadow is not None else None
             missing_log = apply_missing_mechanisms(
                 rst, rng, workers, retirees, businesses, bal, 
                 {e['id']: wland.get(e['id'], rland.get(e['id'], bland.get(e['id'], 50000)))
                  for e in workers + retirees + businesses},
                 step, {'total_tax': tt},
             )
+
+            if _mm_before is not None:
+                # D31: apply_missing_mechanisms writes bal directly (inheritance, inflation, bankruptcy...).
+                # Each changed balance is set on the shadow, and the net change is counted in
+                # mm_net_money, so a mechanism that creates or destroys money shows up there.
+                for _k, _v in bal.items():
+                    _d = _v - _mm_before.get(_k, 0.0)
+                    if _d == 0.0:
+                        continue
+                    if _k not in shadow.balances:
+                        shadow.register_entity(_k, EntityType.CITIZEN, initial_cash=_mm_before.get(_k, 0.0))
+                    shadow.set_cash(_k, _v)
+                    mm_net_money[0] += _d
 
             # Track per-worker median consumption for CRRA welfare
             per_worker_c = [max(0, sw.get(w['id'], 0) * 0.8) for w in workers]
@@ -1033,6 +1109,16 @@ def run_phase8(workers, retirees, businesses, seed, config):
         'flow_residual_max': round(float(flow_resid_max), 4),
         'flow_violations': flow_violations,
         'declared_external_credit': round(float(ext_credit[0]), 2),
+        # D30: shadow ledger. drift_max is |shadow - bal| over all checks and must be 0.
+        'shadow_ledger': {
+            'enabled': shadow is not None,
+            'transfers': shadow_n[0],
+            'declared_credit_set_cash': round(shadow_ext[0], 2),
+            'mechanism_net_money': round(mm_net_money[0], 2),
+            'drift_max': round(float(shadow_drift_max[0]), 6),
+            'drift_steps': shadow_drift_steps[0],
+            'conservation_fail_steps': shadow_conserve_fail[0],
+        },
         # 'wealth' = total cash in ALL accounts (households, businesses, 'sys', trust, bank, escrow): headline, unchanged.
         # Capital- and land-inclusive household/business net worth is the existing 'net_worth' key below (nw_map), net of business loan principal (D26).
         'wealth': sum(bal.values()),
