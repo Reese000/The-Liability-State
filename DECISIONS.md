@@ -74,7 +74,7 @@ Round 3 (partial fix, D11 status PARTIAL):
 - Boundary flows that enter or leave the dict through set_cash (Phase 8 wages, loans, bank money creation) are counted as external_flow_in and external_flow_out and reported by name.
 - Each step is opened and closed with ledger.begin_step() and close_step().
 - Still open: the bridge keeps its own cash dict and mirrors it with set_cash each step. The mirror still moves the cash basis, so check_cash_conservation() cannot see drift that goes through it. The structural fix (the ledger as the only cash truth for the bridge) changes simulation behaviour and is its own task.
-- Probe on the Phase 8 Pure Georgist run with Harberger on (seed 42, 480 steps): external_flow_in 126,878,201.24 and external_flow_out 126,878,201.24, net 0; market_checks 960; market_unbalanced_steps 0; sale_failures accept 9, refuse 0, bid 0. This is one saved run (probe_r3.out). The "net 0" value is the bridge counter, not an independent check; the rerun is in D15. The -15.1M reading is the 401-transfer adapter run above. Its cause is recorded in D14 (a non-ledger cash-to-capital conversion, not a boundary flow).
+- Probe on the Phase 8 Pure Georgist run with Harberger on (seed 42, 480 steps): external_flow_in 126,878,201.24 and external_flow_out 126,878,201.24, net 0; market_checks 960; market_unbalanced_steps 0; sale_failures accept 9, refuse 0, bid 0. This is one saved run (probe_r3.out). The "net 0" value is the bridge counter, not an independent check; the rerun is in D15. The -15.1M reading is the 401-transfer adapter run above. Its candidate cause is in D14 (forced_reinvestment, a cash-to-capital conversion). That cause is not established, and the flow is not a boundary flow.
 
 ### D12 Test results after round 2
 
@@ -114,7 +114,7 @@ Probe: each entry of `missing_mechanisms.MECHANISM_ORDER` wrapped to record its 
 - Sum over apply_missing_mechanisms: -15,189,895.29 (arithmetic from the two lines above; no saved output prints this sum).
 - Observed external_cash_adjustments: -15,142,988.85. The residual +46,906.44 comes from outside apply_missing_mechanisms and is NOT attributed yet. Run 2 (the 36,322-transfer adapter, external 0.0) also shows forced_reinvestment -15,865,596.04, so forced_reinvestment alone does not establish the external total on the 401-transfer adapter; that effect is not isolated. The probe labels adapters by number: "run 3" is taken to be the 401-transfer adapter, because it is the only one with external_cash_adjustments of -15.14M (run 2 belongs to the 36,322-transfer adapter, external 0.0). This mapping is inferred, not labelled in the probe. The numbers are from probe_mech2.out; the rerun is in D15.
 
-Mechanism: `missing_mechanisms.py` 1426-1428. Capital gains `reinvestment * (1 + reinvestment_boost)`, and the cash dict loses `reinvestment`. So cash moves into business capital, which neither the dict nor the ledger holds as cash. `reinvestment_boost` is 0.05, so about 5% of the reinvested amount (about 0.8M over the run) becomes capital from nothing.
+Mechanism: `missing_mechanisms.py` 1426-1428. Capital gains `reinvestment * (1 + reinvestment_boost)`, and the cash dict loses `reinvestment`. So cash moves into business capital, which neither the dict nor the ledger holds as cash. `reinvestment_boost` is 0.05 (the default at missing_mechanisms.py:120; no Phase 8 config sets it), so about 5% of the reinvested amount (about 0.8M over the run) becomes capital from nothing.
 
 Status:
 
@@ -136,3 +136,13 @@ Status:
 - Critic (read-only, on 81ad838) verdict: AC-8 PASS (NameError fix and path fix verified by reading; execution of the critic's own check not run). AC-11 blockers 1 to 4 were factual errors in DECISIONS.md. Corrected in this commit: D11 basis and percentage (3.1% of 492,249,861.75), D14 relabelled as a candidate cause, the "earlier wrapper" reference removed, the run-2 caveat added, and the exit-status note added.
 - Blockers 5 to 7 are not fixed here. They are model work or open questions, recorded with reasons: D11 structural drift through set_cash (its own task, D11); the wealth metric that leaves out business capital (open question, D14); and the +0.51% vs 1% money-creation gap (D8, mechanism not changed). AC-11 stays OPEN until these are resolved or the bar is re-set by Reese.
 - Out of scope for this audit and not changed: hardcoded /mnt/c paths in scripts/validate_new_docs.py:15, scripts/verify_systemic_integrity.py:99, simulation/scripts/audit_consistency.py:10 and simulation/validate_new_models.py:14.
+
+### D16 addendum: state after the 6/10 and 7/10 critic rounds
+
+- Critic blockers 1 to 4 (DECISIONS text errors): corrected in c72ada7. Critic re-check: PASS on all four.
+- Critic blocker 5, D11 structural drift: OPEN. The bridge still mirrors its cash dict through set_cash, so check_cash_conservation() cannot see that drift. Fixing it changes behaviour, so it is its own task.
+- Critic blocker 6, wealth excludes business capital (comparison_phase8.py:899, :974): OPEN. Decision for now: the headline `wealth` key is not changed in this audit, because changing it changes every reported Phase 8 number. A capital-inclusive figure would be a new key, added beside the old one. Not implemented.
+- Critic blocker 7, money creation +0.51% against the 1% target (D8): OPEN. The mechanism was not changed.
+- Unverified claims found and fixed in this round: D11 said the -15.1M cause was established; it is now labelled a candidate cause (D14). The reinvestment_boost value is qualified as the code default.
+- Verified, not changed: seed 42 in the D11 probe (probe_r3.py:9-10 calls gen_population(42) and run_phase8(..., 42, cfg)).
+- AC-11 (critic verdict at 9/10 or higher): OPEN. The last critic verdict was 7/10, and blockers 5 to 7 keep it below 9/10.
