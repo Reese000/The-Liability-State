@@ -152,3 +152,23 @@ Status:
 - Critic final check (eacf188): AC-8 PASS by reading (not executed). Blockers 1 to 4 PASS. Blockers 5 to 7 are honestly stated as OPEN.
 - Critic wording fixes applied after that check: D13 "19 checks" corrected to 20; D11 "not a boundary flow" qualified as not shown.
 - Remaining blockers (keep the verdict at 7/10): D11 structural drift (blocker 5); wealth excludes business capital (blocker 6, headline left unchanged; a reversible decision made by the agent, to confirm with Reese); money creation +0.51% vs 1% (blocker 7, mechanism unchanged).
+
+### D18 Blocker 6: wealth headline and net worth (resolved in code; headline choice for Reese to confirm)
+
+- Options: (a) change the headline `wealth` to household net worth; (b) add a second capital-inclusive key; (c) keep `wealth` and point to the key that already exists.
+- Found: `net_worth` already exists in the Phase 8 result (`comparison_phase8.py:992`, `sum(nw_vals)`, built from `nw_map` at :946-954: cash + land + business capital, children included). A first draft added `private_net_worth`, which duplicated it. Reverted.
+- Chosen: (c). `wealth` (`:975`) is unchanged, because it changes every reported Phase 8 number. A comment now says it is total cash in all accounts and points to `net_worth`.
+- Probe: seed 42, Pure_Georgist, use_harberger True (`probe_nw2.out`): `wealth` 507,568,627.52; the sum of `nw_map` (`net_worth`) 138,560,559.21; cash outside `nw_map` 389,360,421.14. So the two cover different scopes: `wealth` is not a superset of `net_worth`.
+- Reversal: delete the comment lines at `:974-975`.
+- Status: resolved in code. The choice of which figure is the headline stays OPEN until Reese confirms it.
+
+### D19 Blocker 7: money creation +0.52% vs 1% (cause found; target and metric not changed)
+
+- Probe `probe_mc.out` (seed 42, rate 0 vs 1000): `wealth` 507,568,627.52 to 510,220,965.26, +0.5226%. This matches the test's +0.51%.
+- Cause (inferred from code, arithmetic matches): injection of about $2.6M, set against a $507M denominator, most of which is the fixed $500M `sys` float (`comparison_phase8.py:344`). The injected money goes to `bank` (`:808-814`).
+- The 1% threshold (`test_money_creation.py:50`) has no cited source in the repo (`DECISIONS.md` D8 restates it without a source).
+- Private view, same probe: `net_worth` +4.6% (138.56M to 144.98M). This is not a clean measure of the injection. The digest reports that loans add to `capital` with no debit (`comparison_phase8.py:825`). I did not verify that line. If it holds, the +4.6% is partly double counting.
+- Not changed: the 1% target and the metric. Changing either to pass the test would be metric gaming. The mechanism is unchanged.
+- Status: OPEN. Needs a decision: (i) a sourced target for the metric the test uses, or (ii) a clean private measure (fix the `:825` capital double count first, a model change). The test still exits 0 and reports "still too weak".
+- Doc drift found: `MECHANISMS.md:500-501` says 70% to bank reserves, 30% to 'sys'. The code sends all of it to `bank`. Not fixed here (docs).
+

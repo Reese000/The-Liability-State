@@ -971,6 +971,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
 
     return {
         'name': name,
+        # 'wealth' = total cash in ALL accounts (households, businesses, 'sys', trust, bank, escrow): headline, unchanged.
+        # Capital- and land-inclusive household/business net worth is the existing 'net_worth' key below (nw_map).
         'wealth': sum(bal.values()),
         'gini': round(compute_gini(ww), 4) if ww else 0,
         'w_mean': round(np.mean(ww), 2) if ww else 0,
