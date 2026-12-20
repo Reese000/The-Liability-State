@@ -172,3 +172,11 @@ Status:
 - Status: OPEN. Needs a decision: (i) a sourced target for the metric the test uses, or (ii) a clean private measure (fix the `:825` capital double count first, a model change). The test still exits 0 and reports "still too weak".
 - Doc drift found: `MECHANISMS.md:500-501` says 70% to bank reserves, 30% to 'sys'. The code sends all of it to `bank`. Not fixed here (docs).
 
+### D20 Blocker 5 (D11 structural drift): leading option retracted
+
+- The option in D11 ("a non-basis-moving sync so drift shows as imbalance") is retracted. Reading `harberger_bridge.py:166-187` and `ledger.py:235-258`: the reconcile `sum(cash) - basis - (external_in - external_out)` is computed from the same dict-vs-ledger diff the sync writes. So it is zero by construction, whatever the dict does. The check would pass and prove nothing.
+- Real fix: Phase 8 must declare its own flows through a ledger API (`xf`, `comparison_phase8.py:369-376`, and the ~70 direct `bal` writes the bridge header mentions). Then the residual compares declared flows with the cash change.
+- Would change: `close_step` `balanced` flips to False on any step with wages or loans (`ledger.py:337`); `check_cash_conservation()` returns False on Phase 8 runs. The D14 money creation (`missing_mechanisms.py:1426-1428`) would still look like an external outflow unless it is declared.
+- Tests: `test_cash_conservation.py` (20) and `test_harberger_bridge.py` (17) unaffected by reading. The probes that call `check_cash_conservation()` (`probe_adj.py:20`, `probe_mech.py:53`, `probe_mech2.py:51`, `probe_trace.py:52`, `probe_split.py:56`, `probe_tot.py:39`, `probe_nl.py:41`, `probe_attr.py:44`) would change from True to False wherever Phase 8 moves money. Not executed.
+- Status: OPEN. This is a behaviour-changing refactor across about 70 call sites, and needs its own task and a probe where a dict balance changes outside the bridge path and the residual goes non-zero.
+
