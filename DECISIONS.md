@@ -140,7 +140,7 @@ Status:
 ### D16 addendum: state after the 6/10 and 7/10 critic rounds
 
 - Critic blockers 1 to 4 (DECISIONS text errors): corrected in c72ada7. Critic re-check: PASS on all four.
-- Critic blocker 5, D11 structural drift: OPEN. The bridge still mirrors its cash dict through set_cash, so check_cash_conservation() cannot see that drift. Fixing it changes behaviour, so it is its own task.
+- Critic blocker 5, D11 structural drift: OPEN. (Superseded: PARTIAL after D21, 23f998f.) The bridge still mirrors its cash dict through set_cash, so check_cash_conservation() cannot see that drift. Fixing it changes behaviour, so it is its own task.
 - Critic blocker 6, wealth excludes business capital (comparison_phase8.py:899, :974 at the time of the 6/10 verdict, before 23f998f): OPEN. Decision for now: the headline `wealth` key is not changed in this audit, because changing it changes every reported Phase 8 number. A capital-inclusive figure would be a new key, added beside the old one. Not implemented.
 - Critic blocker 7, money creation +0.51% against the 1% target (D8): OPEN. The mechanism was not changed.
 - Unverified claims found and fixed in this round: D11 said the -15.1M cause was established; it is now labelled a candidate cause (D14). The reinvestment_boost value is qualified as the code default.
@@ -160,7 +160,7 @@ Status:
 - Chosen: (c). `wealth` (`:1009`) is unchanged, because it changes every reported Phase 8 number. A comment now says it is total cash in all accounts and points to `net_worth`.
 - Probe: seed 42, Pure_Georgist, use_harberger True (`probe_nw2.out`): `wealth` 507,568,627.52; the sum of `nw_map` (`net_worth`) 138,560,559.21; cash outside `nw_map` 389,360,421.14. So the two cover different scopes: `wealth` is not a superset of `net_worth`.
 - Reversal: delete the comment lines at `:1007-1008`.
-- Status: resolved in code. The choice of which figure is the headline stays OPEN until Reese confirms it.
+- Status: resolved in code. The choice of which figure is the headline stays OPEN until Reese confirms it. (Superseded by D22: decided, headline unchanged; Reese may still reverse it.)
 
 ### D19 Blocker 7: money creation +0.52% vs 1% (cause found; target and metric not changed)
 
@@ -174,9 +174,9 @@ Status:
 
 ### D20 Blocker 5 (D11 structural drift): leading option retracted
 
-- The option in D11 ("a non-basis-moving sync so drift shows as imbalance") is retracted. Reading `harberger_bridge.py:166-187` and `ledger.py:235-258`: the reconcile `sum(cash) - basis - (external_in - external_out)` is computed from the same dict-vs-ledger diff the sync writes. So it is zero by construction, whatever the dict does. The check would pass and prove nothing.
+- The option in D11 ("a non-basis-moving sync so drift shows as imbalance") is retracted. Reading `harberger_bridge.py:166-187` and `simulation/src/core/ledger.py:235-258`: the reconcile `sum(cash) - basis - (external_in - external_out)` is computed from the same dict-vs-ledger diff the sync writes. So it is zero by construction, whatever the dict does. The check would pass and prove nothing.
 - Real fix: Phase 8 must declare its own flows through a ledger API (`xf`, `comparison_phase8.py:387-394`, and the ~70 direct `bal` writes the bridge header mentions). Then the residual compares declared flows with the cash change.
-- Would change: `close_step` `balanced` flips to False on any step with wages or loans (`ledger.py:337`); `check_cash_conservation()` returns False on Phase 8 runs. The D14 money creation (`missing_mechanisms.py:1426-1428`) would still look like an external outflow unless it is declared.
+- Would change: `close_step` `balanced` flips to False on any step with wages or loans (`simulation/src/core/ledger.py:339` calls the check; `balanced` is set at `:343`; `:337` is a docstring line); `check_cash_conservation()` returns False on Phase 8 runs. The D14 money creation (`missing_mechanisms.py:1426-1428`) would still look like an external outflow unless it is declared.
 - Tests: `test_cash_conservation.py` (20) and `test_harberger_bridge.py` (17) unaffected by reading. The probes that call `check_cash_conservation()` (`probe_adj.py:20`, `probe_mech.py:53`, `probe_mech2.py:51`, `probe_trace.py:52`, `probe_split.py:56`, `probe_tot.py:39`, `probe_nl.py:41`, `probe_attr.py:44`) would change from True to False wherever Phase 8 moves money. Not executed.
 - Status: OPEN. This is a behaviour-changing refactor across about 70 call sites, and needs its own task and a probe where a dict balance changes outside the bridge path and the residual goes non-zero.
 
@@ -206,8 +206,10 @@ Status:
 
 ### D22: decisions on blockers 6 and 7 (Auto decide, 2026-12-20)
 
-- Blocker 6 (headline): kept `wealth` (`comparison_phase8.py:1009`) as the headline key, unchanged. `net_worth` (`:1021`) is the capital- and land-inclusive figure. Options: (a) keep `wealth` (chosen; changes no reported number); (b) make `net_worth` the headline (changes every reported Phase 8 wealth figure). Reverse: rename the keys, one line each.
+- Blocker 6 (headline): kept `wealth` (`comparison_phase8.py:1009`) as the headline key, unchanged. `net_worth` (`:1021`) is the capital- and land-inclusive figure. Options: (a) keep `wealth` (chosen; changes no reported number); (b) make `net_worth` the headline (changes every reported Phase 8 wealth figure). Reverse: to make `net_worth` the headline, change the key names at `comparison_phase8.py:1009` (`wealth`) and `:1021` (`net_worth`). No other change.
 - Blocker 7 (money creation 1%): kept the 1% threshold (`test_money_creation.py:50`) and the `wealth` metric unchanged. The 1% has no source in the repo, so no fact supports it, and this audit does not invent one. The test still exits 0 and prints the gap. Options: (a) keep the metric and report the +0.51% as a known shortfall (chosen); (b) change the metric or threshold (rejected: that is metric gaming); (c) fix the capital double count first. Candidate defect, not verified by a probe: `comparison_phase8.py:829` (`b_entity['capital'] += loan * 0.5`) and `:854` (`b['capital'] += loan * 0.6`) raise capital with no debit. This is out of scope for this audit; it is recorded here for the next model change.
 - Citation fixes from the round-2 critic (6/10): D19 `:808-814` to `:843`; D20 and D21 `xf` `:369-376` to `:387-394`; D21 status now quotes its test output.
 - Added limit (D21): the declared-flow check has a $1.00 per-step tolerance. Drift under $1 per step passes unseen.
+- Blocker 7 reverse: a sourced target replaces the 1% at `test_money_creation.py:50`. Changing the metric (option b) is a separate, stated decision.
+- Unreconciled: the probe gives +0.5226% (D19), and the test prints +0.51% (D8). This audit did not reconcile the two. The difference is rounding or the test's own setup, unverified.
 - AC-11 effect: blocker 7 stays OPEN (no sourced target), and blocker 5 stays PARTIAL. AC-11 cannot reach 9/10 on this state. Reverse: none needed; these are records of what the code does now.
