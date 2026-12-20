@@ -276,3 +276,43 @@ Economic caveat: the converted cash is paid to `sys` as capex. In the real econo
 Open check: the money-injection effect on `net_worth` is still +3.50% against +0.51% on `wealth`. The removal probe gave +1.89%, so the fix and the removal do not agree on the same counterfactual (see the Measured note above). The residual is not traced in this audit.
 
 Reverse: set `LOAN_CAPITAL_LEGACY = True`, or revert the commit on `fix/capital-double-count-20261220`.
+
+## D26: net_worth nets out business loan principal (decided 2026-12-20, branch fix/net-worth-loan-liability-20261220)
+
+Context: after D25, the traced copy (`S:/Temp/opencode/d25trace`) showed the remaining `net_worth` overstatement is loan principal. The loans at `comparison_phase8.py` (`loan` at :849, `creative_loan` at :874) credit business cash, and no liability is recorded. The D25 conversion moves only part of the principal to capital (50% and 60%), and the rest stays in business cash. Either way `net_worth` gains the full principal. No repayment is modelled (grep for repay finds nothing), so the principal stays outstanding.
+
+Measured with the trace: for pure money 1000, the 2,196,198.08 gap between the `net_worth` and `wealth` changes has an exact identity, Δcapital − Δsys − Δbank. Creative principal (2,616,887.14) is the largest single term.
+
+Options:
+- (a) Keep it and declare it as a known gross-asset effect. Rejected: `net_worth` is meant to be household and business assets minus debts, and this leaves the debt out.
+- (b) Net the cumulative loan principal from each business in `net_worth`. Chosen. Per-business ledger `biz_debt`, behind `NET_WORTH_NETS_LOANS = True`.
+- (c) Net the principal in `wealth`. Rejected: `wealth` is the headline (D22), and changing it would move the money-creation test (D23) in a way that is not a real correction.
+
+Also checked and not changed: the retained-profit credit to capital at :622 (`b['capital'] += inv`). The profit is output-backed capital formation. No cash is credited for it, so it is not a double count like D25. Its cash side is the `ret` payment, which is separate. It is noted as capital that has no cash counterpart by design.
+
+Measured (`S:/Temp/opencode/d26/after.json`, seed 42; `loan_principal_outstanding` is the new output key):
+- Pure, money 0: 138,560,559.21, unchanged.
+- Pure, money 1000: 143,409,095.04 (D25) → 140,792,207.89. Change −2,616,887.15; principal 2,616,887.14 (the 1-cent difference is rounding).
+- US, money 0: 205,574,030.09, unchanged.
+- US, money 1000: 208,500,760.81 (D25) → 208,131,110.80. Change −369,650.01; principal 369,650.01.
+- `wealth` is unchanged in all four runs. Flow violations: 0 in every run.
+
+What is left between `net_worth` and `wealth`: they are different measures (`net_worth` = household and business cash, land and capital, net of debt; `wealth` = all accounts including sys and bank). The identity, Δnet_worth − Δwealth = Δcapital − Δdebt − Δsys − Δbank, is exact. Pure money 1000 now gives −420,689: the capital that retained profit creates (no cash, see above) and the bank and sys movements. This is not an unexplained double count.
+
+Known effects: `net_worth_gini` and `net_worth_mean` move with this change (debt now reduces business net worth). Not separately measured.
+
+Economic caveat: no repayment means principal never runs off, so debt stays forever. That is a modelling gap, not a sourced rate. Repayment is a separate task.
+
+Reverse: set `NET_WORTH_NETS_LOANS = False` (`comparison_phase8.py`), or revert the commit on `fix/net-worth-loan-liability-20261220`.
+
+## D27: route Phase 8 through the ledger stays OPEN (decided 2026-12-20, no code change)
+
+Context: blocker 5 (D20, D21). `comparison_phase8.py` has no LedgerEngine calls (grep confirms). Routing Phase 8 through the ledger is option (a) in D20.
+
+Options:
+- (a) Route all Phase 8 flows through `LedgerEngine`. Not done here. The ledger has no liability account or loan-principal type, and Phase 8 has 31 `xf(...)` call sites. Routing them all is a rewrite that changes numbers in every run, not a fix to one defect.
+- (b) Keep Phase 8 on its own dict, with the declared-flow check from D21 (`flow_violations`, `declared_external_credit`) as the drift guard. Chosen for this branch.
+
+Why: D26 adds a liability ledger in `run_phase8` (`biz_debt`), which is the first liability Phase 8 tracks. Routing the rest should wait until the account model is decided.
+
+Status: blocker 5 stays PARTIAL. Reverse: none needed (no change). Next: a separate task, scoped as its own branch.

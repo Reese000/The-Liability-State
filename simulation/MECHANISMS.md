@@ -497,8 +497,8 @@ Mechanisms are grouped by category. All default to OFF/0 unless noted.
 ## 9. MONETARY & BANKING (3 keys)
 
 ### 9.1 `money_creation_rate` = `0.0` | [0, 0.1]
-  **What it does:** Creates new money each step. 70% flows to bank
-  reserves (enabling lending), 30% to 'sys' (fiscal channel). At 3%
+  **What it does:** Creates new money each step. 100% flows to bank
+  reserves (enabling lending); none goes directly to 'sys'. At 3%
   rate + 3× banking multiplier: total money supply grows ~3.1% over
   20 years (vs +0.16% in the original implementation that just inflated
   sys balance).

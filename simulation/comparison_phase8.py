@@ -152,6 +152,10 @@ def _validate_tax_brackets(brackets):
 # balance. True: the legacy double count (capital credited with no debit, so loan cash
 # counts in net_worth twice).
 LOAN_CAPITAL_LEGACY = False
+# D26: net_worth subtracts the outstanding principal of business loans. No repayment is
+# modelled, so principal = cumulative loans issued to each business. False: legacy net_worth,
+# which counts loan-funded assets with no liability (gross-loan overstatement).
+NET_WORTH_NETS_LOANS = True
 
 
 def run_phase8(workers, retirees, businesses, seed, config):
@@ -400,6 +404,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
             return
         bal[fr] -= amt
         bal[to] += amt
+
+    biz_debt = {}  # D26: loan principal issued to each business (id -> amount)
 
     def _loan_to_capital(biz, amt):
         """D25: move a loan increment into business capital. The cash leaves the business
@@ -847,6 +853,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                     loan = lp * cs
                     if loan > 0 and bal['bank'] >= loan:
                         xf('bank', b_entity['id'], 'loan', loan)
+                        biz_debt[b_entity['id']] = biz_debt.get(b_entity['id'], 0.0) + loan
                         _loan_to_capital(b_entity, loan * 0.5)
                         credit_ext('bank', loan * 0.02)
 
@@ -872,6 +879,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                         loan = loan_pool * cs * 0.15  # spread across businesses
                         if loan > 0 and bal['bank'] >= loan:
                             xf('bank', b['id'], 'creative_loan', loan)
+                            biz_debt[b['id']] = biz_debt.get(b['id'], 0.0) + loan
                             _loan_to_capital(b, loan * 0.6)
                             # Loan recipient deposits flow back to bank
                             credit_ext('bank', loan * 0.02)  # bank profit
@@ -999,7 +1007,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
     for r in retirees:
         nw_map[r['id']] = bal.get(r['id'], 0) + rland.get(r['id'], 0)
     for b in businesses:
-        nw_map[b['id']] = bal.get(b['id'], 0) + bland.get(b['id'], 0) + b['capital']
+        nw_map[b['id']] = bal.get(b['id'], 0) + bland.get(b['id'], 0) + b['capital'] - (biz_debt.get(b['id'], 0.0) if NET_WORTH_NETS_LOANS else 0.0)
     for c in children:
         nw_map[c['id']] = bal.get(c['id'], 0) + c['land']
     nw_vals = list(nw_map.values())
@@ -1026,7 +1034,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
         'flow_violations': flow_violations,
         'declared_external_credit': round(float(ext_credit[0]), 2),
         # 'wealth' = total cash in ALL accounts (households, businesses, 'sys', trust, bank, escrow): headline, unchanged.
-        # Capital- and land-inclusive household/business net worth is the existing 'net_worth' key below (nw_map).
+        # Capital- and land-inclusive household/business net worth is the existing 'net_worth' key below (nw_map), net of business loan principal (D26).
         'wealth': sum(bal.values()),
         'gini': round(compute_gini(ww), 4) if ww else 0,
         'w_mean': round(np.mean(ww), 2) if ww else 0,
@@ -1042,6 +1050,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
         'net_worth': round(sum(nw_vals), 2),
         'net_worth_gini': round(nw_gini, 4),
         'net_worth_mean': round(nw_mean, 2),
+        'loan_principal_outstanding': round(float(sum(biz_debt.values())), 2),
         'wellbeing': wellbeing,
         'child_count': child_count,
         'family_gini': round(family_gini, 4),
