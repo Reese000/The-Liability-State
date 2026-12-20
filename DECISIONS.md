@@ -65,7 +65,7 @@ test_invariants.py: 420/420 invariants passed, exit 0. test_invariants_phase6.py
 
 The harberger bridge keeps its own cash dict and copies it into the LedgerEngine every step. The ledger's transfers do not reconcile with that dict. Probe run of test_harberger_bridge.py (instrumented adapters, S:/Temp/opencode/probe_adj.py):
 
-- adapter with 401 transfers: external_cash_adjustments = -15,142,988.85 against basis 507,568,627.52, so 3.0% of total money.
+- adapter with 401 transfers: external_cash_adjustments = -15,142,988.85 against that adapter's basis 492,249,861.75, so 3.1% of its basis. (The 507,568,627.52 basis belongs to the zero-external adapters, not this one.)
 - balanced reads True on that path only because the sync goes through set_cash. The external_cash_adjustments metric is the honest measure.
 
 Round 3 (partial fix, D11 status PARTIAL):
@@ -103,16 +103,16 @@ Round 3 (final tree, run after the round 3 edits):
 - Item 7 (INFO-level sale-failure logs): the log level is info, so the lines show under the default setup of the bridge. Visibility is now also in the counts, so the log is not the only record.
 - Item 7 (redundant penalty check in refuse_bid): left in place; behaviour unchanged. The D6 wording was updated.
 
-### D14 Attribution of the -15.1M external adjustment (cause found, not fixed)
+### D14 Attribution of the -15.1M external adjustment (candidate cause, not established)
 
-The earlier draft said boundary flows explained the -15.1M. That was wrong. The cause is `forced_reinvestment`.
+The earlier draft said boundary flows explained the -15.1M. That was wrong. The candidate cause is `forced_reinvestment`; this is not established (see the run-2 caveat below).
 
 Probe: each entry of `missing_mechanisms.MECHANISM_ORDER` wrapped to record its change to the cash dict total (S:/Temp/opencode/probe_mech2.py, probe_mech2.out). 401-transfer adapter, 480 steps:
 
 - forced_reinvestment: -16,345,679.30 (480 calls).
 - super_wealthy: +1,155,784.01 (480 calls).
-- Sum over apply_missing_mechanisms: -15,189,895.29 (matches the earlier wrapper, -15,189,895.3).
-- Observed external_cash_adjustments: -15,142,988.85. The residual +46,906.44 comes from outside apply_missing_mechanisms and is NOT attributed yet. The probe labels adapters by number: "run 3" is taken to be the 401-transfer adapter, because it is the only one with external_cash_adjustments of -15.14M (run 2 belongs to the 36,322-transfer adapter, external 0.0). This mapping is inferred, not labelled in the probe. The numbers are from probe_mech2.out; the rerun is in D15.
+- Sum over apply_missing_mechanisms: -15,189,895.29 (arithmetic from the two lines above; no saved output prints this sum).
+- Observed external_cash_adjustments: -15,142,988.85. The residual +46,906.44 comes from outside apply_missing_mechanisms and is NOT attributed yet. Run 2 (the 36,322-transfer adapter, external 0.0) also shows forced_reinvestment -15,865,596.04, so forced_reinvestment alone does not establish the external total on the 401-transfer adapter; that effect is not isolated. The probe labels adapters by number: "run 3" is taken to be the 401-transfer adapter, because it is the only one with external_cash_adjustments of -15.14M (run 2 belongs to the 36,322-transfer adapter, external 0.0). This mapping is inferred, not labelled in the probe. The numbers are from probe_mech2.out; the rerun is in D15.
 
 Mechanism: `missing_mechanisms.py` 1426-1428. Capital gains `reinvestment * (1 + reinvestment_boost)`, and the cash dict loses `reinvestment`. So cash moves into business capital, which neither the dict nor the ledger holds as cash. `reinvestment_boost` is 0.05, so about 5% of the reinvested amount (about 0.8M over the run) becomes capital from nothing.
 
@@ -128,4 +128,11 @@ Status:
 - Fix: module-level `_honesty_adjust = None` and `global _controller, _initialized, _honesty_adjust` in `_lazy_init`. The file was restored from HEAD and the fix reapplied, so the diff is 5 lines (+3, -2). Result on the fixed file: "FIXED OK ('harberger_gaming', 5426.24, 0.103)" (check_fixed.txt). test_cash_conservation.py: 20 passed, 0 failed out of 20, including t9a (choose_agent_strategy with a live controller).
 - Path: the hardcoded `/mnt/c/Users/.../simulation/src` in adversarial_bridge.py was replaced by a path relative to `__file__`. Reversible: revert that one line.
 - Earlier whole-file diff: not reproduced after restoring from HEAD. The committed diff is the 5-line change above.
+- Probe exit status: probe_mech2_rerun.out ends with the literal "MECH2_EXIT=%ERRORLEVEL%" (PowerShell did not expand it). The exit status is only what the shell job reported (exit 0 for both reruns).
 - Probe reruns: probe_mech2.py and probe_r3.py were rerun into probe_mech2_rerun.out and probe_r3_rerun.out. Both are identical to the saved outputs (same numbers, same run labels). The runs are deterministic, so the D14 numbers reproduce from the probe. This does not confirm the "run 3 = 401-transfer adapter" mapping, which is still inferred. The "net 0" in/out counter is also deterministic; its meaning is not independently checked.
+
+### D16 Round 4 critic verdict: 6/10, AC-11 OPEN
+
+- Critic (read-only, on 81ad838) verdict: AC-8 PASS (NameError fix and path fix verified by reading; execution of the critic's own check not run). AC-11 blockers 1 to 4 were factual errors in DECISIONS.md. Corrected in this commit: D11 basis and percentage (3.1% of 492,249,861.75), D14 relabelled as a candidate cause, the "earlier wrapper" reference removed, the run-2 caveat added, and the exit-status note added.
+- Blockers 5 to 7 are not fixed here. They are model work or open questions, recorded with reasons: D11 structural drift through set_cash (its own task, D11); the wealth metric that leaves out business capital (open question, D14); and the +0.51% vs 1% money-creation gap (D8, mechanism not changed). AC-11 stays OPEN until these are resolved or the bar is re-set by Reese.
+- Out of scope for this audit and not changed: hardcoded /mnt/c paths in scripts/validate_new_docs.py:15, scripts/verify_systemic_integrity.py:99, simulation/scripts/audit_consistency.py:10 and simulation/validate_new_models.py:14.
