@@ -180,3 +180,17 @@ Status:
 - Tests: `test_cash_conservation.py` (20) and `test_harberger_bridge.py` (17) unaffected by reading. The probes that call `check_cash_conservation()` (`probe_adj.py:20`, `probe_mech.py:53`, `probe_mech2.py:51`, `probe_trace.py:52`, `probe_split.py:56`, `probe_tot.py:39`, `probe_nl.py:41`, `probe_attr.py:44`) would change from True to False wherever Phase 8 moves money. Not executed.
 - Status: OPEN. This is a behaviour-changing refactor across about 70 call sites, and needs its own task and a probe where a dict balance changes outside the bridge path and the residual goes non-zero.
 
+### D21 Blocker 5 (D11 drift): declared-flow check inside Phase 8
+
+- Options: (a) route Phase 8 through the ledger (D20; changes `balanced`, ~70 call sites); (b) a declared-flow check inside `comparison_phase8.py` that does not change any balance.
+- Chosen: (b). `xf` (`:369-376`) already moves money zero-sum. The only external credits were three direct `bal['bank'] +=` lines (creative loan 2%, `new_money`, loan 2%). They now go through `credit_ext()`, which adds the same amount to `bal` and records it. Before each step, `_flow_check()` compares the change in total `bal` with the declared external credit since the last check. The residual is computed from the declarations, not from a dict diff, so it can fail.
+- Evidence (`S:/Temp/opencode`):
+  - `probe_flow_harb.out`: bridge on, no creation: residual max -0.0, 0 violations, wealth 507568627.52 (unchanged).
+  - `probe_flow_noharb.out`: bridge off: residual -0.0, 0 violations.
+  - `probe_flow_on.out`: money creation 1000/capita: residual -0.0, 0 violations, declared credit 2652337.74, which equals the wealth change 510220965.26 minus 507568627.52.
+  - `probe_flow_drift.out`: one injected unlogged `bal['sys'] += 1000` per step: residual 1000.0, 480 violations (480 steps). The check sees drift.
+- Behaviour: no balance changes. `credit_ext` writes the same amount that `bal[...] +=` wrote.
+- New committed test: `simulation/test_flow_conservation.py` (baseline, creation, injected drift).
+- Scope: this covers the Phase 8 path. The ledger (`ledger.py`) and the bridge's own sync are not changed. Phase 8 is not routed through the ledger; that remains the D20 option (a), a separate task.
+- Reverse: revert the `comparison_phase8.py` commit and delete `test_flow_conservation.py`.
+- Status: D11 drift is detected for Phase 8 declared flows. PASS pending test run.

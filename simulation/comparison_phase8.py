@@ -366,6 +366,20 @@ def run_phase8(workers, retirees, businesses, seed, config):
     educ_growth = educ_share * 0.08  # 8% return per GDP share
     disp_target = {}  # worker_id -> wage target for displacement recovery
 
+    # Declared flows (D20): every balance change is an xf transfer (zero-sum
+    # across bal) or an external credit declared through credit_ext. Before each
+    # step, the change in total bal since the last check must equal the declared
+    # external credits since then. The check uses the declarations, not a dict diff.
+    ext_credit = [0.0]
+    flow_resid_max = 0.0
+    flow_violations = 0
+
+    def credit_ext(to, amt):
+        if amt <= 0 or to not in bal:
+            return
+        bal[to] += amt
+        ext_credit[0] += amt
+
     def xf(fr, to, mech, amt):
         if amt <= 0 or fr not in bal or to not in bal:
             return
@@ -375,7 +389,21 @@ def run_phase8(workers, retirees, businesses, seed, config):
         bal[fr] -= amt
         bal[to] += amt
 
+    _prev_tot = sum(bal.values())
+    _prev_ext = ext_credit[0]
+
+    def _flow_check():
+        nonlocal _prev_tot, _prev_ext, flow_resid_max, flow_violations
+        tot = sum(bal.values())
+        resid = (tot - _prev_tot) - (ext_credit[0] - _prev_ext)
+        if abs(resid) > abs(flow_resid_max):
+            flow_resid_max = resid
+        if abs(resid) > 1.0:
+            flow_violations += 1
+        _prev_tot, _prev_ext = tot, ext_credit[0]
+
     for step in range(1, STEPS + 1):
+        _flow_check()
         try:
             dmult = 0.85 if (ue and step == STEPS // 4) else 1.0
 
@@ -798,7 +826,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                     if loan > 0 and bal['bank'] >= loan:
                         xf('bank', b_entity['id'], 'loan', loan)
                         b_entity['capital'] += loan * 0.5
-                        bal['bank'] += loan * 0.02
+                        credit_ext('bank', loan * 0.02)
 
             # ── Money creation (per-capita injection through bank lending) ──
             # Fixed per-capita injection (not proportional to wealth) so money
@@ -811,7 +839,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 monthly_per_capita = money_create / 12.0
                 new_money = monthly_per_capita * total_agents
                 # 100% goes to bank reserves for lending (phasing out direct injection)
-                bal['bank'] += new_money
+                credit_ext('bank', new_money)
                 # Bank lending: loans to businesses proportional to capital stock
                 # Lending active whenever there are bank reserves to lend
                 if bal['bank'] > 0:
@@ -824,7 +852,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                             xf('bank', b['id'], 'creative_loan', loan)
                             b['capital'] += loan * 0.6
                             # Loan recipient deposits flow back to bank
-                            bal['bank'] += loan * 0.02  # bank profit
+                            credit_ext('bank', loan * 0.02)  # bank profit
 
             # ── UK housing wealth concentration (top decile property appreciation) ──
             if housing_wealth > 0 and (step % 12 == 1):  # annual
@@ -969,8 +997,12 @@ def run_phase8(workers, retirees, businesses, seed, config):
     # CRRA welfare
     crra = compute_crra_utility(consumption_stream)
 
+    _flow_check()
     return {
         'name': name,
+        'flow_residual_max': round(float(flow_resid_max), 4),
+        'flow_violations': flow_violations,
+        'declared_external_credit': round(float(ext_credit[0]), 2),
         # 'wealth' = total cash in ALL accounts (households, businesses, 'sys', trust, bank, escrow): headline, unchanged.
         # Capital- and land-inclusive household/business net worth is the existing 'net_worth' key below (nw_map).
         'wealth': sum(bal.values()),
