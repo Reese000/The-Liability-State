@@ -86,8 +86,7 @@ Round 3 (partial fix, D11 status PARTIAL):
 
 Round 3 (final tree, run after the round 3 edits):
 
-- test_harberger_bridge.py: 17 passed, 0 failed out of 17 (exit 0).
-- test_cash_conservation.py: 19 passed, 0 failed out of 19 (exit 0).
+- Historical round-3 counts (at that time, not re-run at HEAD; current counts are at :180): test_harberger_bridge.py 17 of 17 (exit 0); test_cash_conservation.py 19 of 19 (exit 0, file not yet in ddff59e). Current run: test_harberger_bridge.py 17 of 17 at `S:/Temp/opencode/r14-bridge.out`; test_cash_conservation.py 20 of 20 (see :180).
 - test_invariants.py: 420/420 passed (exit 0).
 - test_invariants_phase6.py: 1063/1063 passed (exit 0).
 - test_money_creation.py: exit 0, wealth +0.51% (still below the 1% line, see D8).
@@ -128,7 +127,7 @@ Status:
 - Fix: module-level `_honesty_adjust = None` and `global _controller, _initialized, _honesty_adjust` in `_lazy_init`. The file was restored from HEAD and the fix reapplied, so the diff is 5 lines (+3, -2). Result on the fixed file: "FIXED OK ('harberger_gaming', 5426.24, 0.103)" (`S:/Temp/opencode/nameerr/check_fixed.txt`). test_cash_conservation.py: 20 passed, 0 failed out of 20, including t9a (choose_agent_strategy with a live controller).
 - Path: the hardcoded `/mnt/c/Users/.../simulation/src` in adversarial_bridge.py was replaced by a path relative to `__file__`. Reversible: revert that one line.
 - Earlier whole-file diff: not reproduced after restoring from HEAD. The committed diff is the 5-line change above.
-- Probe exit status: probe_mech2_rerun.out ends with the literal "MECH2_EXIT=%ERRORLEVEL%" (PowerShell did not expand it). The exit status is only what the shell job reported (exit 0 for both reruns).
+- Probe exit status: probe_mech2.out ends with the literal "MECH2_EXIT=%ERRORLEVEL%" (PowerShell did not expand it); probe_mech2_rerun.out ends at "MECH2_END" with no exit line. The exit status is only what the shell job reported (exit 0 for both reruns).
 - Probe reruns: probe_mech2.py and probe_r3.py were rerun into probe_mech2_rerun.out and probe_r3_rerun.out. Both are identical to the saved outputs (same numbers, same run labels). The runs are deterministic, so the D14 numbers reproduce from the probe. This does not confirm the "run 3 = 401-transfer adapter" mapping, which is still inferred. The "net 0" in/out counter is also deterministic; its meaning is not independently checked.
 
 ### D16 Round 4 critic verdict: 6/10, AC-11 OPEN
@@ -170,7 +169,7 @@ Status:
 - Private view, same probe: `net_worth` +4.6% (138.56M to 144.98M). This is not a clean measure of the injection. The digest reports that loans add to `capital` with no debit (`comparison_phase8.py:829` and `:854`). Not verified at the time. Verified by D23: the `:854` increment accounts for the gap (4.632% against 1.889%).
 - Not changed: the 1% target and the metric. Changing either to pass the test would be metric gaming. The mechanism is unchanged.
 - Status: OPEN. Needs a decision: (i) a sourced target for the metric the test uses, or (ii) a clean private measure (fix the capital double count at `comparison_phase8.py:829` and `:854` first, a model change). Superseded by D23: the `:854` effect is measured (2.7 points on `net_worth`); `:829` is not reached in this config. The test still exits 0 and reports "still too weak".
-- Doc drift found: `MECHANISMS.md:500-501` says 70% to bank reserves, 30% to 'sys'. The code sends all of it to `bank`. Not fixed here (docs).
+- Doc drift found: `simulation/MECHANISMS.md:500-501` says 70% to bank reserves, 30% to 'sys'. The code sends all of it to `bank`. Not fixed here (docs).
 
 ### D20 Blocker 5 (D11 structural drift): leading option retracted
 
@@ -233,7 +232,7 @@ Options for blocker 7:
 
 Chosen: (d). The 1% target has no source, so no target can be closed honestly here, and (b) would be gaming. (c) is recorded as a separate task, not done in this audit, because it needs a modelling decision outside the audit scope.
 
-Status: blocker 7 is a known shortfall (+0.51% or +0.52% against an unsourced 1%). It is OPEN against the target and is not gamed. AC-11 (critic at 9/10) is not met on this basis, and the critic verdict stays below 9/10.
+Status: blocker 7 is a known shortfall (+0.51% or +0.52% against an unsourced 1%). It is OPEN against the target and is not gamed. AC-11 is not met: the last critic verdict is below 9/10, and blocker 7 is OPEN against the 1% target.
 
 Reversal: (c) delete the increment at `comparison_phase8.py:854` (and `:829` where it runs), then rerun `test_money_creation.py`, `test_invariants.py` and `test_invariants_phase6.py`. For a sourced target, replace the 1% at `test_money_creation.py:50`.
 
