@@ -50,3 +50,30 @@ test_money_creation.py reports a wealth effect of +0.51% against a 1% target ("s
 ### D9 Test results on the final content
 
 test_invariants.py: 420/420 invariants passed, exit 0. test_invariants_phase6.py: 1063/1063 passed, exit 0. test_money_creation.py: exit 0, wealth +0.51%, the same as the baseline.
+
+### D10 Round 2: fixes from the critic (6/10 verdict)
+
+- ledger.py: check_zero_sum compared the flow matrix with itself, so it could never fail, and close_step always reported balanced. close_step now calls check_cash_conservation(): total cash must equal registered initial cash plus set_cash adjustments. A cash change made outside transfer() or set_cash() now shows as an imbalance. check_zero_sum is kept for reporting only, with a docstring that says so.
+- ledger.py: new set_cash(entity_id, amount) for authorised direct writes. It moves the cash basis and external_cash_adjustments, which close_step reports.
+- Direct cash writes moved to set_cash: harberger_bridge.py (_sync_to_ledger), comparison_phase5.py, comparison_phase6.py (_sync_to_ledger), validation/v4_harberger.py (buyer top-up).
+- controller.py and adversarial_bridge.py: the honesty discount is sign-aware. eV * (1 - theta) when eV >= 0, eV * (1 + theta) when eV < 0, so a more honest agent never prefers a losing strategy. Added _honesty_adjust in controller.py; adversarial_bridge.py has the same rule inline.
+- lvt.py AllianceSkim: class docstring now states the refund default and the keep-budget case. reset() raises ValueError if budget remains, so cash is not stranded.
+- harberger.py accept_bid: docstring lists the new ValueError.
+- harberger_bridge.py: rejected sales are counted in sale_failures {accept, refuse, bid} and logged at info, not debug. Counts are kept on the adapter; they are not yet included in run results.
+
+### D11 Open gap: bridge dual accounting (measured, not fixed)
+
+The harberger bridge keeps its own cash dict and copies it into the LedgerEngine every step. The ledger's transfers do not reconcile with that dict. Probe run of test_harberger_bridge.py (instrumented adapters, S:/Temp/opencode/probe_adj.py):
+
+- adapter with 401 transfers: external_cash_adjustments = -15,142,988.85 against basis 507,568,627.52, so 3.0% of total money.
+- balanced reads True on that path only because the sync goes through set_cash. The external_cash_adjustments metric is the honest measure.
+
+Status: OPEN. Fixing it needs one cash truth for the bridge (the ledger), which changes simulation behaviour. Not done in this audit. Reopen as its own task.
+
+### D12 Test results after round 2
+
+- test_harberger_bridge.py: 17 passed, 0 failed out of 17 (exit 0).
+- test_invariants.py: 420/420 passed, exit 0.
+- test_invariants_phase6.py: 1063/1063 passed, exit 0.
+- test_money_creation.py: exit 0, wealth +0.51% (unchanged; still below the 1% line, see D8).
+- Parse check of the four edited scripts: PARSE_OK. py_compile of the five core files: exit 0.

@@ -99,6 +99,8 @@ class HarbergerMarketAdapter:
         self.bid_probability = bid_probability
         self.buyer_fraction = buyer_fraction
         self.step = 0
+        # Sale-attempt rejections by kind, so they are visible in results.
+        self.sale_failures = {'accept': 0, 'refuse': 0, 'bid': 0}
 
         # Create LedgerEngine
         self.ledger = LedgerEngine(step_log=False)
@@ -158,7 +160,7 @@ class HarbergerMarketAdapter:
         """Copy cash from Phase 8's dict to LedgerEngine BalanceSheets."""
         for eid, cash in bal.items():
             if eid in self.ledger.balances:
-                self.ledger.balances[eid].cash = cash
+                self.ledger.set_cash(eid, cash)
 
     def _sync_from_ledger(self, bal: dict[str, float]):
         """Copy cash from LedgerEngine BalanceSheets to Phase 8's dict."""
@@ -229,14 +231,17 @@ class HarbergerMarketAdapter:
                                           sale['seller'], sale['buyer'],
                                           pid, sale['sale_price'])
                             except ValueError as e:
-                                _log.debug("Accept failed: %s", e)
+                                self.sale_failures['accept'] += 1
+                                _log.info("Accept failed: %s", e)
                         elif rng.random() < 0.1 and owner_cash > 0:
                             try:
                                 self.market.refuse_bid(pid, bid.bid_id)
                             except ValueError as e:
-                                _log.debug("Refuse failed: %s", e)
+                                self.sale_failures['refuse'] += 1
+                                _log.info("Refuse failed: %s", e)
                     except ValueError as e:
-                        _log.debug("Bid failed: %s", e)
+                        self.sale_failures['bid'] += 1
+                        _log.info("Bid failed: %s", e)
 
         # Sync LedgerEngine → Phase 8 dict (captures bond locks/unlocks, forced sales)
         self._sync_from_ledger(bal)

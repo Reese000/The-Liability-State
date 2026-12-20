@@ -2,7 +2,7 @@
 core/ledger.py — Double-entry accounting engine
 
 Every economic entity has a balance sheet. Every transfer is recorded.
-check_zero_sum compares the flow matrix with itself and does not test balance.
+close_step checks that total cash equals registered cash plus recorded set_cash adjustments.
 """
 from __future__ import annotations
 from dataclasses import dataclass, field
@@ -150,7 +150,11 @@ class FlowMatrix:
         return sum(row[self.idx[to_type]] for row in self.matrix)
 
     def check_zero_sum(self) -> tuple[bool, float]:
-        """Returns (is_balanced, total_imbalance)."""
+        """
+        Tautology: total_out and total_in both sum every cell, so this can
+        never fail. Kept for reporting only. The step invariant is
+        LedgerEngine.check_cash_conservation().
+        """
         total_out = sum(sum(row) for row in self.matrix)
         total_in = sum(sum(self.matrix[i][j] for i in range(len(self.TYPES)))
                        for j in range(len(self.TYPES)))
@@ -175,7 +179,7 @@ class FlowMatrix:
 class LedgerEngine:
     """
     Central accounting system.
-    Manages balance sheets, records transfers, enforces zero-sum.
+    Manages balance sheets, records transfers, checks cash conservation each step.
     """
 
     def __init__(self, step_log: bool = True):
@@ -198,6 +202,10 @@ class LedgerEngine:
         # Step metrics history
         self.step_metrics: list[dict] = []
 
+        # Cash basis: registered initial cash plus recorded set_cash adjustments
+        self._cash_basis: float = 0.0
+        self.external_cash_adjustments: float = 0.0
+
     # ─── Entity Management ─────────────────────────────────────────
 
     def register_entity(self, entity_id: str, entity_type: EntityType,
@@ -211,6 +219,7 @@ class LedgerEngine:
             compact_id=compact_id,
         )
         self.balances[entity_id] = bs
+        self._cash_basis += initial_cash
         return bs
 
     def get_balance(self, entity_id: str) -> BalanceSheet:
@@ -222,6 +231,31 @@ class LedgerEngine:
         return entity_id in self.balances
 
     # ─── Transfers ────────────────────────────────────────────────
+
+    def set_cash(self, entity_id: str, amount: float) -> None:
+        """
+        Set an entity's cash directly, for setup or an external injection.
+        The change moves the cash basis and external_cash_adjustments, so it
+        shows in close_step metrics instead of breaking conservation.
+        Use transfer() for any money that moves between entities.
+        """
+        bs = self.get_balance(entity_id)
+        delta = amount - bs.cash
+        bs.cash = amount
+        self._cash_basis += delta
+        self.external_cash_adjustments += delta
+
+    def check_cash_conservation(self) -> tuple[bool, float]:
+        """
+        Money conservation: total cash on all balance sheets must equal the
+        registered initial cash plus set_cash adjustments. A cash change made
+        outside transfer() or set_cash() shows up here as imbalance.
+        Returns (is_balanced, absolute_imbalance).
+        """
+        total = sum(bs.cash for bs in self.balances.values())
+        imbalance = abs(total - self._cash_basis)
+        tolerance = max(0.001, 1e-9 * abs(self._cash_basis))
+        return imbalance <= tolerance, imbalance
 
     def transfer(self, from_id: str, to_id: str, mechanism: str,
                  amount: float, description: str = '') -> Transfer:
@@ -302,12 +336,13 @@ class LedgerEngine:
         End the current step. Check zero-sum invariant. Record metrics.
         Returns step summary.
         """
-        balanced, imbalance = self.flow.check_zero_sum()
+        balanced, imbalance = self.check_cash_conservation()
 
         metrics = {
             'step': self.step,
             'balanced': balanced,
             'imbalance': round(imbalance, 4),
+            'external_cash_adjustments': round(self.external_cash_adjustments, 4),
             'transfer_count': sum(1 for t in self.transfers if t.step == self.step),
             'total_money': round(sum(bs.cash for bs in self.balances.values()), 4),
             'total_net_worth': round(sum(bs.net_worth for bs in self.balances.values()), 4),

@@ -143,7 +143,7 @@ def run_phase5(workers, retirees, businesses, seed, config):
     def _sync_to_ledger():
         for eid, amount in bal.items():
             if ledg.entity_exists(eid):
-                ledg.get_balance(eid).cash = amount
+                ledg.set_cash(eid, amount)
 
     def _sync_from_ledger():
         for eid, bs in ledg.balances.items():

@@ -341,7 +341,9 @@ class HarbergerMarket:
             sale_price, bid_id.
 
         Raises:
-            ValueError: If the bid is not in PENDING status.
+            ValueError: If the bid is not in PENDING status, or the buyer
+                lacks the cash for the balance above the bond. Both are
+                raised before any transfer, so no state changes.
         """
         parcel = self.get_parcel(parcel_id)
         bid = self._find_bid(parcel, bid_id)

@@ -224,7 +224,9 @@ class AllianceSkim:
        (not per capita)."
 
     The Alliance cannot carry unspent budget across fiscal periods unless
-    explicitly authorized — the default is full refund.
+    explicitly authorized. The default is a full proportional refund via
+    refund_unspent(). If no compact has contributed, the budget is kept,
+    because there is no attribution to refund against.
     """
 
     def __init__(self, ledger: LedgerEngine,
@@ -341,9 +343,17 @@ class AllianceSkim:
         return refunds
 
     def reset(self):
-        """Clear all compact tracking and budget (start a new fiscal period)."""
+        """
+        Clear compact tracking (start a new fiscal period).
+
+        Raises ValueError if budget remains: a reset would strand that cash in
+        the Alliance account with no record. Call refund_unspent() first.
+        """
+        if self.budget > 0:
+            raise ValueError(
+                f"AllianceSkim.reset() with budget {self.budget:.2f} left; "
+                "call refund_unspent() first")
         self.compact_contributions.clear()
-        self.budget = 0.0
         self.spending.clear()
 
 

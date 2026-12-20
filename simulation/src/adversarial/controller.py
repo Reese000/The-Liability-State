@@ -572,6 +572,19 @@ BUILTIN_STRATEGIES: list[AdversarialStrategy] = [
 # ═══════════════════════════════════════════════════════════════════════
 
 
+def _honesty_adjust(expected_value: float, honesty: float) -> float:
+    """
+    Apply the honesty discount theta to an adversarial expected value.
+
+    eV * (1 - theta) when eV >= 0: the discount shrinks the gain.
+    eV * (1 + theta) when eV < 0: the discount deepens the loss, so a more
+    honest agent never prefers a losing strategy to an honest baseline.
+    """
+    if expected_value >= 0:
+        return expected_value * (1.0 - honesty)
+    return expected_value * (1.0 + honesty)
+
+
 class StrategyController:
     """
     Evaluates each agent's available strategies each step and returns
@@ -584,7 +597,8 @@ class StrategyController:
             eV(S) = P(success) × reward(S) + P(detection) × penalty(S)
 
             Apply honesty discount:
-                eV_adjusted(S) = eV(S) * (1 - agent.honesty)    if S != 'honest'
+                eV_adjusted(S) = eV(S) * (1 - agent.honesty)    if S != 'honest' and eV(S) >= 0
+                eV_adjusted(S) = eV(S) * (1 + agent.honesty)    if S != 'honest' and eV(S) < 0
 
             If eV_adjusted(S) > eV(honest) × (1 + agent.inertia):
                 agent switches to strategy S
@@ -894,8 +908,8 @@ class StrategyController:
                 honest_ev = ev.expected_value
             elif not ev.is_honest and ev.prerequisites_met:
                 # Apply honesty discount to adversarial eV
-                adj_ev = ev.expected_value * (1.0 - ctx.honesty)
-                if best_adversarial is None or adj_ev > best_adversarial.expected_value * (1.0 - ctx.honesty):
+                adj_ev = _honesty_adjust(ev.expected_value, ctx.honesty)
+                if best_adversarial is None or adj_ev > _honesty_adjust(best_adversarial.expected_value, ctx.honesty):
                     best_adversarial = ev
 
         if best_adversarial is None:
@@ -904,7 +918,7 @@ class StrategyController:
         # Apply inertia threshold: adversarial must exceed honest baseline × (1 + inertia)
         threshold = honest_ev * (1.0 + ctx.inertia)
 
-        adj_best_ev = best_adversarial.expected_value * (1.0 - ctx.honesty)
+        adj_best_ev = _honesty_adjust(best_adversarial.expected_value, ctx.honesty)
 
         if adj_best_ev > threshold:
             return best_adversarial.strategy_name
@@ -993,7 +1007,7 @@ class StrategyController:
         if evaluation.is_honest or not evaluation.prerequisites_met:
             return evaluation.expected_value
         # Higher honesty → larger discount (adversarial less attractive)
-        return evaluation.expected_value * (1.0 - context.honesty)
+        return _honesty_adjust(evaluation.expected_value, context.honesty)
 
     @staticmethod
     def _empty_evaluation() -> StrategyEvaluation:

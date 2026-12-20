@@ -78,9 +78,9 @@ def choose_agent_strategy(controller, agent_dict, ledger, step, rng):
             continue
         
         ev = strategy.expected_value(ctx)
-        # Apply honesty discount: dishonest value * (1 - honesty)
+        # Apply honesty discount: dishonest value * (1 - honesty) if >= 0, else * (1 + honesty), so a loss deepens
         honesty = getattr(ctx, 'honesty', 0.5)
-        discounted_ev = ev * (1.0 - honesty)
+        discounted_ev = ev * (1.0 - honesty) if ev >= 0 else ev * (1.0 + honesty)
         
         if discounted_ev > best_ev:
             best_ev = discounted_ev

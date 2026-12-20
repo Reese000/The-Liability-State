@@ -185,7 +185,7 @@ def run_simulation(
                         # Replenish buyer and retry
                         buyer_bs = ledger.get_balance(BUYER_ID)
                         if buyer_bs.cash < bid_price:
-                            buyer_bs.cash += 1_000_000.0
+                            ledger.set_cash(BUYER_ID, buyer_bs.cash + 1_000_000.0)
                         try:
                             bid = market.post_bid(
                                 agent['parcel_id'], BUYER_ID,
