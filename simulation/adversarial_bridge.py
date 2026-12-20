@@ -12,7 +12,7 @@ Usage:
                                        ledger, step)
 """
 import sys, os
-sys.path.insert(0, '/mnt/c/Users/reese/OneDrive/Desktop/AI/The Liability State/simulation/src')
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src'))
 
 import random
 import numpy as np
@@ -20,9 +20,10 @@ import numpy as np
 # Late imports to avoid circular deps
 _controller = None
 _initialized = False
+_honesty_adjust = None  # bound by _lazy_init(), used by choose_agent_strategy()
 
 def _lazy_init():
-    global _controller, _initialized
+    global _controller, _initialized, _honesty_adjust
     if _initialized:
         return
     try:

@@ -272,6 +272,31 @@ check(
     guarded(t8c),
 )
 
+# ─── Adversarial choice path (regression: NameError on _honesty_adjust) ──
+
+from adversarial_bridge import setup_controller, choose_agent_strategy
+
+
+def t9a():
+    ctl = setup_controller(honesty_mean=0.7, seed=42)
+    if ctl is None:
+        return False
+    agent = {
+        "id": "w1",
+        "type": "worker",
+        "cash": 50000.0,
+        "land_value": 200000.0,
+        "property_count": 2,
+        "honesty": 0.2,
+        "income": 30000.0,
+        "risk_profile": 0.05,
+    }
+    r = choose_agent_strategy(ctl, agent, None, 1, np.random.RandomState(1))
+    return isinstance(r, tuple) and len(r) == 3
+
+
+check("choose_agent_strategy runs with a live controller (no NameError)", guarded(t9a))
+
 # ─── Summary ────────────────────────────────────────────────────────
 
 total = PASS + FAIL

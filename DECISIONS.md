@@ -74,7 +74,7 @@ Round 3 (partial fix, D11 status PARTIAL):
 - Boundary flows that enter or leave the dict through set_cash (Phase 8 wages, loans, bank money creation) are counted as external_flow_in and external_flow_out and reported by name.
 - Each step is opened and closed with ledger.begin_step() and close_step().
 - Still open: the bridge keeps its own cash dict and mirrors it with set_cash each step. The mirror still moves the cash basis, so check_cash_conservation() cannot see drift that goes through it. The structural fix (the ledger as the only cash truth for the bridge) changes simulation behaviour and is its own task.
-- Probe on the Phase 8 Pure Georgist run with Harberger on (seed 42, 480 steps): external_flow_in 126,878,201.24 and external_flow_out 126,878,201.24, net 0; market_checks 960; market_unbalanced_steps 0; sale_failures accept 9, refuse 0, bid 0. The -15.1M reading is the 401-transfer adapter run above. Its cause is recorded in D14 (a non-ledger cash-to-capital conversion, not a boundary flow).
+- Probe on the Phase 8 Pure Georgist run with Harberger on (seed 42, 480 steps): external_flow_in 126,878,201.24 and external_flow_out 126,878,201.24, net 0; market_checks 960; market_unbalanced_steps 0; sale_failures accept 9, refuse 0, bid 0. This is one saved run (probe_r3.out). The "net 0" value is the bridge counter, not an independent check; the rerun is in D15. The -15.1M reading is the 401-transfer adapter run above. Its cause is recorded in D14 (a non-ledger cash-to-capital conversion, not a boundary flow).
 
 ### D12 Test results after round 2
 
@@ -112,7 +112,7 @@ Probe: each entry of `missing_mechanisms.MECHANISM_ORDER` wrapped to record its 
 - forced_reinvestment: -16,345,679.30 (480 calls).
 - super_wealthy: +1,155,784.01 (480 calls).
 - Sum over apply_missing_mechanisms: -15,189,895.29 (matches the earlier wrapper, -15,189,895.3).
-- Observed external_cash_adjustments: -15,142,988.85. The residual +46,906.44 comes from outside apply_missing_mechanisms and is NOT attributed yet.
+- Observed external_cash_adjustments: -15,142,988.85. The residual +46,906.44 comes from outside apply_missing_mechanisms and is NOT attributed yet. The probe labels adapters by number: "run 3" is taken to be the 401-transfer adapter, because it is the only one with external_cash_adjustments of -15.14M (run 2 belongs to the 36,322-transfer adapter, external 0.0). This mapping is inferred, not labelled in the probe. The numbers are from probe_mech2.out; the rerun is in D15.
 
 Mechanism: `missing_mechanisms.py` 1426-1428. Capital gains `reinvestment * (1 + reinvestment_boost)`, and the cash dict loses `reinvestment`. So cash moves into business capital, which neither the dict nor the ledger holds as cash. `reinvestment_boost` is 0.05, so about 5% of the reinvested amount (about 0.8M over the run) becomes capital from nothing.
 
@@ -121,3 +121,11 @@ Status:
 - forced_reinvestment defaults to False (MISSING_MECH_DEFAULTS). The probe config turned it on.
 - Behaviour unchanged. The bridge still reports the conversion as external_cash_adjustments. That label is wrong for a cash-to-capital conversion. OPEN: relabel or route through the ledger (its own task, changes the bridge).
 - OPEN, changes reported numbers: `comparison_phase8.py` 899 and 974 report wealth as sum(bal.values()), which leaves out business capital. With forced_reinvestment on, reported wealth falls by about 16.3M while productive capital rises. Decide whether wealth should include capital before changing it.
+
+### D15 Round 4: NameError fix, relative src path, probe reruns
+
+- NameError (critic blocker, 5/10 verdict at 67e8622): reproduced on HEAD. A copy of HEAD's adversarial_bridge.py loaded with check_nameerr.py and run through choose_agent_strategy raised "NameError name '_honesty_adjust' is not defined" (S:/Temp/opencode/nameerr/check_head.txt).
+- Fix: module-level `_honesty_adjust = None` and `global _controller, _initialized, _honesty_adjust` in `_lazy_init`. The file was restored from HEAD and the fix reapplied, so the diff is 5 lines (+3, -2). Result on the fixed file: "FIXED OK ('harberger_gaming', 5426.24, 0.103)" (check_fixed.txt). test_cash_conservation.py: 20 passed, 0 failed out of 20, including t9a (choose_agent_strategy with a live controller).
+- Path: the hardcoded `/mnt/c/Users/.../simulation/src` in adversarial_bridge.py was replaced by a path relative to `__file__`. Reversible: revert that one line.
+- Earlier whole-file diff: not reproduced after restoring from HEAD. The committed diff is the 5-line change above.
+- Probe reruns: probe_mech2.py and probe_r3.py were rerun into probe_mech2_rerun.out and probe_r3_rerun.out. Result recorded below when read.
