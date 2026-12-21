@@ -440,3 +440,19 @@ Correction to the earlier figures: "+3.50%" (D25 branch, net_worth 138.56M to 14
 Reading: the gap is accounting, not a double count. Bank reserves and sys cash sit in wealth and outside net_worth by definition (D22). The principal term is larger than the capital credit because only half of each loan is converted to capital (`_loan_to_capital(b, loan*0.5)`, `:919`), and capital also grows from retained profit and investment. No loan repayment is modelled, so principal never runs off (already recorded).
 
 Status: open check CLOSED, no code change. Reverse: none needed (record only).
+## D36: blocker 7 ruled, 1% money-creation target kept as an open shortfall (decided 2026-12-21)
+
+Question: the 1% money-creation target (`simulation/test_money_creation.py:50`) has no source. Keep it, drop it, or source it?
+
+Facts: measured wealth effect of money creation is +0.51% (test) and +0.52% (probe). The test prints FAIL and exits 0.
+
+Options:
+- (a) Keep the 1% target. The FAIL is reported as a shortfall. No gate change.
+- (b) Drop or lower the target so the test passes. Rejected: it moves the goalpost after seeing the result (Goodhart).
+- (c) Source a target from the literature. Not done: no fetched source is available in this session, and a figure from memory is not accepted.
+
+Decision: (a). Blocker 7 closes as a recorded shortfall. The test still reports FAIL, and that is the honest status.
+AC-11 (critic 9/10) stays OPEN under D24: the critic score is not a target.
+
+Reverse: replace the threshold only with a fetched, cited source, in a new decision that names the source and the date.
+
