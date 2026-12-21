@@ -476,3 +476,21 @@ AC-2 is implemented as a joint per-draw filter: a draw is kept only if both syst
 ## D40: AC-3 coupled block matches HEAD; the coupled and decoupled slopes are both recorded (2026-12-21)
 
 The coupled sweep table printed by the branch is identical to the HEAD run (`S:/Temp/opencode/head_sens.txt`, EXIT 0). US_Style 0.10 to 0.50: 0.5820, 0.5806, 0.5779, 0.5439, 0.5376, 0.5197, 0.4953. Nordic 0.10 to 0.50: 0.3390, 0.3351, 0.3314, 0.3281, 0.3248, 0.3189, 0.3133. Least-squares slopes recomputed from the HEAD table: US_Style -0.2332, Nordic -0.0638, matching the branch's coupled slopes (-0.2332 and -0.0638). So the coupled numbers did not change. The decoupled sweep (D39) is the new output.
+
+## D41: top-1% wealth-share target is the Fed DFA series via FRED WFRBST01134 (2026-12-21)
+
+**Options.** (a) WID top-1% wealth share. The OWID page gives 34.8% for the US in 2024, citing WID. WID itself was not reached as data, only as a page shell, so that number is a secondary citation. (b) Fed DFA share of household net worth, FRED WFRBST01134, fetched as the primary data table (149 quarters, 1989Q3 to 2026Q3). (c) Saez and Zucman (2016, QJE). The PDF fetch returned binary, not text, so it is unverified.
+
+**Chosen.** (b), saved as `simulation/data/wealth_share_top1_fred_WFRBST01134.csv`. It is the only series fetched from a primary table, and its basis (net worth) matches the `net_worth` figure in D22. It is not the same basis as WID wealth, so any comparison must name the basis gap. Reversible: WID can be added as a second column once it is fetched as data.
+
+**Correction.** A web-search summary gave the Fed top-1% share for Q3 2025 as 31.7. The primary FRED table gives 28.3 (Q3 2025, 2025-07-01 row). The summary figure is wrong and must not be cited. Recent values: Q4 2025 28.5, Q1 2026 28.4, Q2 2026 29.1, Q3 2026 29.0.
+
+**Status of the backtest.** `top1-wealth-share-tail-backtest` stays OPEN. The metric is not implemented: `simulation/validate_backtest_historical.py` has no top-1% metric, forces `inheritance_rate` to 0.0 (lines 107-110), and reads `ihr` at line 169 without applying it. Wiring that is the next step, on its own branch. Reverse: delete the CSV; no code depends on it yet.
+
+## D42: AC-2 and AC-11 stay OPEN at this checkpoint (2026-12-21)
+
+**AC-2** (prior-predictive Gini filter) stays OPEN as a finding. Under the sourced band `[0.30, 0.48]`, 0 of 50 draws are kept (D38). Closing it by loosening the band would be gaming (D36, D38), so the band stays. Closing needs a model change to pull the Gini into band. That is a modelling task, not a check fix, and it is outside this branch.
+
+**AC-11** (critic 9/10) stays OPEN under D24 (Goodhart). It is not a target.
+
+**Citations.** The Fed DFA figure is now verified against the primary table (D41). Saez and Zucman remain unverified, since the PDF did not return text. The Saez citation in the stress digests is not used as a calibration target. Other digest citations were not re-verified; the 95 digest verdicts are still unchecked, and each must be checked before it drives a change.
