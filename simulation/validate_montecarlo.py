@@ -13,7 +13,7 @@ Output:
     output/montecarlo_results.json: full results
 """
 
-import sys, os, copy, json, time, math
+import sys, os, copy, json, time, math, random
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
@@ -28,6 +28,9 @@ from comparison_phase6 import run_phase6, gen_population, PHASE6_CONFIGS
 N_SAMPLES = 50
 SEED = 42
 STEPS = 120
+
+# Prior-predictive Gini band (post-fiscal), VALIDATION_FRAMEWORK.md. Sourced band, not loosened.
+GINI_BAND = (0.30, 0.48)
 
 # ─── All numeric Phase 6 parameters to vary ──────────────
 ALL_NUMERIC_PARAMS = [
@@ -53,9 +56,18 @@ ALL_NUMERIC_PARAMS = [
 # 'wire_lvt_evasion', 'use_families'
 
 
-def draw_random_config(base_config, rng):
-    """Create a new config by drawing each numeric param from
-    uniform [default×0.5, default×1.5].
+def draw_unit_factors(draw_index):
+    """Uniform [0.5, 1.5] factor per numeric param, one vector per draw.
+
+    Seeded by draw index, not by system, so LS_Full and US_Style get the
+    same factor vector for draw i.
+    """
+    rng = np.random.RandomState(SEED + 1000 + draw_index)
+    return {param: rng.uniform(0.5, 1.5) for param in ALL_NUMERIC_PARAMS}
+
+
+def draw_random_config(base_config, factors):
+    """Scale each numeric param's default by the draw's factor (default x [0.5, 1.5]).
 
     Non-numeric params are copied verbatim.
     """
@@ -68,12 +80,17 @@ def draw_random_config(base_config, rng):
             continue
         if default_val == 0:
             # If default is 0, range is also 0 to avoid degenerate [0, 0]
-            lo, hi = 0.0, 0.0
+            cfg[param] = 0.0
         else:
-            lo = default_val * 0.5
-            hi = default_val * 1.5
-        cfg[param] = rng.uniform(lo, hi)
+            cfg[param] = default_val * factors[param]
     return cfg
+
+
+def plausible(sample):
+    """Prior-predictive filter: True if the sample's Gini is inside GINI_BAND.
+    A failed simulation (gini = -1) is never plausible.
+    """
+    return GINI_BAND[0] <= sample['gini'] <= GINI_BAND[1]
 
 
 def run_montecarlo():
@@ -82,19 +99,20 @@ def run_montecarlo():
     Returns dict with results for LS_Full and US_Style.
     """
     t0 = time.time()
-    # RNG for parameter variation (separate from simulation seed)
-    mc_rng = np.random.RandomState(SEED + 1000)
 
     systems = ['LS_Full', 'US_Style']
     results = {sys_name: [] for sys_name in systems}
+    n_excluded = 0
+    filter_failures = {sys_name: 0 for sys_name in systems}
 
-    for sys_name in systems:
-        base_config = PHASE6_CONFIGS[sys_name]
-        print(f"\n  {sys_name}: running {N_SAMPLES} Monte Carlo samples...")
+    for i in range(N_SAMPLES):
+        # One factor vector per draw, shared by every system (common draws)
+        factors = draw_unit_factors(i)
+        draw_samples = {}
 
-        for i in range(N_SAMPLES):
-            # Draw random config
-            cfg = draw_random_config(base_config, mc_rng)
+        for sys_name in systems:
+            # Apply the shared factors to this system's own defaults
+            cfg = draw_random_config(PHASE6_CONFIGS[sys_name], factors)
             cfg['system_name'] = sys_name
 
             # Generate fresh population at seed
@@ -102,27 +120,61 @@ def run_montecarlo():
             # Deep copy to avoid mutation issues
             workers, retirees, businesses = copy.deepcopy(pop[:3])
 
+            # run_phase6 -> src/ modules draw from the global random module; seed it per draw
+            random.seed(SEED + 2000 + i)
             try:
                 r = run_phase6(workers, retirees, businesses, SEED, cfg)
                 # Ensure all expected keys exist
-                results[sys_name].append({
+                draw_samples[sys_name] = {
                     'wealth': float(r.get('wealth', 0)),
                     'gini': float(r.get('gini', 0)),
                     'net_worth': float(r.get('net_worth', 0)),
                     'net_worth_mean': float(r.get('net_worth_mean', 0)),
                     'wellbeing': float(r.get('wellbeing', 0)),
-                })
+                }
             except Exception as e:
-                print(f"    ✗ sample {i+1} failed: {e}")
-                results[sys_name].append({
+                print(f"    ✗ draw {i+1} {sys_name} failed: {e}")
+                draw_samples[sys_name] = {
                     'wealth': -1, 'gini': -1,
                     'net_worth': -1, 'net_worth_mean': -1,
                     'wellbeing': -1,
-                })
+                }
 
-            # Progress
-            if (i + 1) % 10 == 0:
-                print(f"    ... {i+1}/{N_SAMPLES} done")
+        # Joint prior-predictive filter: a draw is kept only if every system
+        # passes, so the pairs stay aligned
+        passes = {sys_name: plausible(draw_samples[sys_name]) for sys_name in systems}
+        if all(passes.values()):
+            for sys_name in systems:
+                results[sys_name].append(draw_samples[sys_name])
+        else:
+            n_excluded += 1
+            for sys_name in systems:
+                if not passes[sys_name]:
+                    filter_failures[sys_name] += 1
+
+        # Progress
+        if (i + 1) % 10 == 0:
+            print(f"    ... {i+1}/{N_SAMPLES} draws done")
+
+    n_kept = len(results[systems[0]])
+    print(f"  Draws kept: {n_kept}/{N_SAMPLES}, excluded: {n_excluded}  "
+          + "  ".join(f"{s} failures: {filter_failures[s]}" for s in systems))
+
+    if n_kept == 0:
+        # Sourced band excludes every draw: no comparison on zero draws
+        print("  OPEN FINDING: prior-predictive filter excludes 100% of draws under the sourced band; comparison not run.")
+        return {
+            'metadata': {
+                'n_samples': N_SAMPLES,
+                'n_draws_kept': 0,
+                'n_draws_excluded': n_excluded,
+                'filter_failures_by_system': filter_failures,
+                'gini_band': list(GINI_BAND),
+                'seed': SEED,
+                'steps': STEPS,
+            },
+            'status': 'open finding: filter excludes 100% of draws under sourced band; comparison not run',
+        }
 
     elapsed = time.time() - t0
 
@@ -213,6 +265,10 @@ def run_montecarlo():
     result = {
         'metadata': {
             'n_samples': N_SAMPLES,
+            'n_draws_kept': n_kept,
+            'n_draws_excluded': n_excluded,
+            'filter_failures_by_system': filter_failures,
+            'gini_band': list(GINI_BAND),
             'seed': SEED,
             'steps': STEPS,
             'n_params_varied': len(ALL_NUMERIC_PARAMS),

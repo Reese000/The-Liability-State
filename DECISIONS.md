@@ -456,3 +456,23 @@ AC-11 (critic 9/10) stays OPEN under D24: the critic score is not a target.
 
 Reverse: replace the threshold only with a fetched, cited source, in a new decision that names the source and the date.
 
+
+## D37: agricultural LVT rebate loop iterated a set in hash order (fixed, branch fix/stress-p4-20261221, 2026-12-21)
+
+Finding: `comparison_phase6.py` ran `for wid_ in list(agri_wids)` once per step. `agri_wids` is a Python set of string worker ids, so its iteration order depends on `PYTHONHASHSEED`. Each rebate draws down the shared `trust` balance with `min(refund, bal['trust'])`, so the order decided which rebates were paid. Repeat runs gave different LS_Full filter failure counts (46, 47, 48, 49) depending on the hash seed.
+
+Options: (a) sort the iteration; (b) keep the set and seed the hash; (c) use an ordered container when building `agri_wids`. Chosen: (a), `sorted(agri_wids)`, one line. It is reversible, leaves the draw RNG untouched (`rng.choice` still runs on the same list), and makes results reproducible for every hash seed. It can change reported numbers from earlier runs, since those depended on an arbitrary order. How to reverse: restore `for wid_ in list(agri_wids):`.
+
+Evidence: `git diff --stat -- simulation/comparison_phase6.py` gives 1 insertion, 1 deletion. Seed runs before the fix (`ac2_count.py`, PYTHONHASHSEED 0/1/2): LS_Full failures 49 / 48 / 47. Seed runs after the fix (`ac2_count.py`, PYTHONHASHSEED 0/1/2): LS_Full failures 49 / 49 / 49, US_Style 50 / 50 / 50, 0/50 draws kept. The seed dependence is gone.
+
+## D38: AC-2 prior-predictive filter excludes every draw under the sourced Gini band (open finding, not fixed, 2026-12-21)
+
+AC-2 is implemented as a joint per-draw filter: a draw is kept only if both systems pass the Gini band `[0.30, 0.48]` (`validate_montecarlo.py`). Result: 0 of 50 draws kept. US_Style fails all 50 draws; LS_Full fails 46 to 49. Options: (a) loosen the band to pass; (b) keep the sourced band and record the exclusion. Chosen: (b). Loosening the band to produce draws would be gaming the check (rejected). The comparison is not run on zero draws. This is a finding about the model's output under its own calibration, not a passing result. Open follow-up: decide with a source whether the band or the parameter ranges should move, on a separate branch.
+
+## D39: decoupled income-tax sweep flips the Nordic Gini sign (AC-3, recorded, 2026-12-21)
+
+`run_sensitivity.py` now holds welfare fixed while the income-tax rate varies (77 insertions, 10 deletions, no formatter noise). Gini slopes against the income-tax rate: US_Style -0.1314 / -0.0319 / -0.0297 for seeds 42 / 43 / 44. Nordic +0.0062 / +0.0019 / +0.0020. The coupled seed-42 Nordic slope was -0.0638, so the Nordic sign flips once the welfare confound is removed. Reading: the earlier Nordic income-tax result was partly the welfare change, not the tax. Log: `S:/Temp/opencode/run_sensitivity_ac3.log` (UTF-16). The coupled block is checked against a HEAD run in D40.
+
+## D40: AC-3 coupled block matches HEAD; the coupled and decoupled slopes are both recorded (2026-12-21)
+
+The coupled sweep table printed by the branch is identical to the HEAD run (`S:/Temp/opencode/head_sens.txt`, EXIT 0). US_Style 0.10 to 0.50: 0.5820, 0.5806, 0.5779, 0.5439, 0.5376, 0.5197, 0.4953. Nordic 0.10 to 0.50: 0.3390, 0.3351, 0.3314, 0.3281, 0.3248, 0.3189, 0.3133. Least-squares slopes recomputed from the HEAD table: US_Style -0.2332, Nordic -0.0638, matching the branch's coupled slopes (-0.2332 and -0.0638). So the coupled numbers did not change. The decoupled sweep (D39) is the new output.

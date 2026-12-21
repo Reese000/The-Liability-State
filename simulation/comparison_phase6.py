@@ -501,7 +501,7 @@ def run_phase6(workers, retirees, businesses, seed, config):
 
                 # Agricultural LVT rebate
                 if agri_lvt_r != lvt_r and agri_wids:
-                    for wid_ in list(agri_wids):
+                    for wid_ in sorted(agri_wids):
                         pid = f"wland_{wid_}"
                         if pid in harv.parcels:
                             p = harv.get_parcel(pid)
