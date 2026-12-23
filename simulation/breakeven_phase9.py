@@ -59,8 +59,9 @@ def joint_job(args):
 
 
 def crossings(steps, gaps):
-    """The steps at which a gap changes sign, in rising order."""
-    return [round(a + (b - a) * x / (x - y), 3) for a, b, x, y in zip(steps, steps[1:], gaps, gaps[1:]) if x * y < 0]
+    """The steps at which a gap changes sign, in rising order. A gap of exactly nothing is passed over."""
+    p = [(s, g) for s, g in zip(steps, gaps) if g]
+    return [round(a + (b - a) * x / (x - y), 3) for (a, x), (b, y) in zip(p, p[1:]) if x * y < 0]
 
 
 def main():
