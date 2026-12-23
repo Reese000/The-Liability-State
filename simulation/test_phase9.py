@@ -9,6 +9,7 @@ import os
 import subprocess
 import sys
 
+import catastrophe_phase9 as K
 import comparison_phase9 as M
 import numpy as np
 
@@ -19,6 +20,10 @@ SHOW = ('median_net_income', 'gini_net', 'output', 'consumption_tenth', 'harm_un
 
 def run(system, rules, seed=1, opts=None, years=YEARS, cal=CAL):
     return M.Economy(rules, M.Panel(seed, rules, cal['sigma'], years=years), system, cal, opts).run()
+
+
+def event(size, layers=('capital', 'levy', 'dividend'), stop=0, year=3, hurt=0.1):
+    return dict(year=year, size=size, hurt=hurt, layers=layers, stop=stop)
 
 
 def close(a, b, tol=1e-9):
@@ -32,7 +37,8 @@ def check_books():
         run(s, R)
     for opts in (dict(open_capital=True), dict(full_harm=True), dict(land_capitalised=False), dict(saving_elasticity=0.5),
                  dict(cartel=True), dict(unemployment_cover=False), dict(pensions_honoured=True), dict(rich_return=True),
-                 dict(inheritance_tax=0.5)):
+                 dict(inheritance_tax=0.5), dict(security='income'), dict(security='state'), dict(security='nobody'),
+                 dict(event=event(0.2)), dict(event=event(0.2, ('capital',), 6)), dict(event=event(2.0), open_capital=True)):
         for s in ('LS_A', 'LS_B', 'US'):
             run(s, R, opts=opts)
     # an old person whose income sits exactly at the drawdown target once kept this one from settling
@@ -133,6 +139,54 @@ def check_switches_do_something():
     for k in ('no_cover', 'cartel'):
         assert not close(r[k], r['main']), k + ' changes nothing'
     return 'unemployment cover, pensions, cartel, returns of the rich and estate tax all move the result'
+
+
+def check_large_accident():
+    """An accident too large for insurers: what must hold whatever the figures are."""
+    R = M.Rules()
+
+    def go(system, ev, **o):
+        E = M.Economy(R, M.Panel(1, R, CAL['sigma'], years=YEARS), system, CAL, dict(o, event=ev))
+        return E.run(), E.insurers
+    for s in ('LS_A', 'LS_B', 'US'):
+        none = run(s, R); zero, _ = go(s, event(0.0))
+        assert close(none, zero), f'{s}: an accident without harm changes the result'
+        small, x = go(s, event(1e-4))
+        assert x['claims_paid'] == 1 and x['levy'] == x['dividend_cut'] == 0, 'a small accident needs only capital'
+        paid = []
+        for layers in (('capital',), ('capital', 'levy'), ('capital', 'levy', 'dividend')):
+            r, x = go(s, event(0.2, layers)); paid.append(x['claims_paid'])
+            assert abs(x['from_capital'] + x['levy'] + x['dividend_cut'] - x['claims_paid'] * x['due']) < 1e-6 * x['due']
+            assert x['from_capital'] <= x['capital'] and x['dividend_cut'] <= x['dividend_before']
+            assert np.allclose(r['output'][:3], none['output'][:3]), 'the accident acts before it happens'
+        assert paid == sorted(paid) and paid[0] < paid[1], f'{s}: more layers must not pay less: {paid}'
+        assert (paid[2] > paid[1]) == (s != 'US'), 'only the book has a dividend to cut'
+        stopped, x = go(s, event(0.2, ('capital',), 6))
+        assert abs(stopped['output'][3] / none['output'][3] - (1 - x['stopped'])) < 0.02 and x['stopped'] == 0.5
+        assert go(s, dict(event(0.02, stop=6), fail='late'))[1]['stopped'] == 0, 'insurers that can pay do not fail'
+        thin, x = go(s, dict(event(0.2), pool='lines'))
+        assert x['claims_paid'] < paid[2] or paid[2] == 1, 'less capital must not pay more'
+        E = M.Economy(R, M.Panel(1, R, CAL['sigma'], years=YEARS), s, CAL)
+        ev = event(0.2, stop=3); [E.step(t) for t in range(3)]
+        F, G = K.branch(E, R, ev), K.branch(E, R, None)        # two futures of one economy, one after the other
+        f, g = [F.step(t) for t in range(3, YEARS)], [G.step(t) for t in range(3, YEARS)]
+        for whole, part in ((go(s, ev)[0], f), (none, g)):
+            assert all(np.array_equal(whole[k][3:], [r[k] for r in part]) for k in SHOW), 'a branch differs from a straight run'
+        assert np.isclose(go(s, event(0.2))[1]['harm'], 0.2 * M.Economy(R, M.Panel(1, R, CAL['sigma'], years=1),
+                                                                      s, CAL).gdp0), 'the same dollars everywhere'
+    return 'a large accident takes capital, levy and dividend in that order and leaves the rest unpaid'
+
+
+def check_police_bill():
+    """What private police cost shows up in income, and only under the book's rules."""
+    R = M.Rules(); price = R('security_per_citizen', 'LS')
+    for s in ('LS_A', 'LS_B'):
+        a, b = run(s, R, opts=dict(security='nobody'), years=1), run(s, R, years=1)
+        cost = (a['mean_net_income'] - b['mean_net_income'])[0]       # the poorer work a little more
+        cost = (cost + (b['output'] - a['output'])[0]) * R('adults_per_citizen')
+        assert abs(cost / price - 1) < 0.005, f'{s}: people lose {cost:.0f} a head, police cost {price:.0f}'
+    assert close(run('US', R), run('US', R, opts=dict(security='nobody'))), 'US taxes already pay for US police'
+    return 'police cost people their price under the book\'s rules and nothing extra in the US'
 
 
 def check_dividend_adds_up():

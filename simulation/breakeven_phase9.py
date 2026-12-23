@@ -29,9 +29,10 @@ HOURS = ('hours_elasticity_intensive', 'hours_elasticity_extensive', 'income_eff
 SCANS = {'hours_response': 'share of the published response of hours to taxes and other income',
          'service_value': 'worth of public services as a share of their cost'}
 JOINT = {
-    'against': ('hours_as_measured', 'police_paid', 'claims_as_us', 'open_capital_liability', 'rich_return', 'land_low',
+    'against': ('hours_as_measured', 'claims_as_us', 'open_capital_liability', 'rich_return', 'land_low',
                 'other_state_full', 'cartel'),
-    'for': ('hours_high', 'services_half', 'claims_full', 'saving_responds', 'land_price_fixed', 'pensions_honoured'),
+    'for': ('hours_high', 'services_half', 'claims_full', 'saving_responds', 'land_price_fixed', 'pensions_honoured',
+            'police_free'),
 }
 RIVALS = ('US', 'Nordic', 'Singapore', 'UBI_VAT')
 SHOW = ('median_net_income', 'median_less_effort', 'median_consumption', 'bottom_tenth', 'consumption_tenth',

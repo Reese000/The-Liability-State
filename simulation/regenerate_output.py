@@ -29,6 +29,7 @@ COUNTRIES = ('brazil', 'china', 'france', 'germany', 'india', 'japan', 'sk', 'uk
 WRITERS = {
     'compare_phase9': ('compare_phase9.py', 'compare_phase9.json phase9_tables.md'),
     'breakeven_phase9': ('breakeven_phase9.py', 'breakeven_phase9.json'),
+    'catastrophe_phase9': ('catastrophe_phase9.py', 'catastrophe_phase9.json'),
     'compare_systems': ('compare_systems.py', 'compare_systems.json'),
     'holdout': ('validate_holdout.py', 'holdout.json holdout_tables.md'),
     'top1_share': ('validate_top1_share.py', 'top1_share.json'),
