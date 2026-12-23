@@ -192,6 +192,24 @@ def check_police_bill():
     return 'police cost people their price under the book\'s rules and nothing extra in the US'
 
 
+def check_pensions():
+    """All public pension money is paid out, nobody old is below the legal minimum, and more pay never means less pension."""
+    R = M.Rules()
+    for s in ('US', 'Sweden', 'Denmark', 'UK', 'Brazil'):
+        e = M.Economy(R, M.Panel(1, R, CAL['sigma'], years=2), dict(budget=s, harm=s), CAL)
+        b, old = e.B, e.P.age[0] >= 65
+        pay = e.P.eff[0] * 60_000.0
+        low = b.pension_floor * e._pay(pay, 0)[0] / (1 + b.employer_tax)
+        p = e._pension(b, pay, 100_000.0, 0)
+        assert np.isclose(p.mean(), b.pension * 100_000), (s, p.mean())
+        assert (p[~old] == 0).all() and p[old].min() >= low * (1 - 1e-9), (s, p[old].min(), low)
+        poor = e._pension(b, pay, low * old.mean() / b.pension / 2, 0)      # half of what the minimum costs
+        assert np.allclose(poor[old], low / 2), 'the minimum is cut evenly when there is less money'
+        if s in ('US', 'Sweden'):
+            assert (np.diff(p[old][np.argsort(e.life[old])]) > -1e-6).all(), s
+    return 'public pensions add up to the money, and the legal minimum comes first'
+
+
 def check_dividend_adds_up():
     """Every citizen gets one dividend; what adults and their children get must equal the budget."""
     R = M.Rules()

@@ -264,6 +264,7 @@ class Budget:
         self.informal, self.forced = rules('informal_share', c), rules.get('forced_saving', c, 0.0)
         self.environment = rules('environment_tax', c)
         self.rates = [rules('pension_rate_%d' % x, c) for x in (50, 100, 200)]
+        self.pension_floor, self.employer_tax = rules('pension_floor', c), rules.get('employer_tax', c, 0.0)
 
 
 class Harm:
@@ -378,11 +379,21 @@ class Economy:
         w = self.P.age[t] < 65
         return e[w & (e > 0)].mean(), max(np.median(e[w]), 1.0)
 
-    def _pension_weight(self, b, t):
-        rel = self.life / self.life[self.P.age[t] < 65].mean()
-        rate = np.interp(rel, (0.5, 1.0, 2.0), b.rates)
-        w = np.where(self.P.age[t] >= 65, rate * np.minimum(rel, 4.0), 0.0)
-        return w / w.mean()
+    def _pension(self, b, e, Y, t, floor=True):
+        """Public pension of each adult: at least the legal minimum, the rest of the money by lifetime pay."""
+        rel, old = self.life / self.life[self.P.age[t] < 65].mean(), self.P.age[t] >= 65
+        r50, r100, r200 = b.rates
+        a = np.interp(rel, (0.0, 0.5, 1.0, 2.0), (0.0, 0.5 * r50, r100, 2 * r200))
+        a = (a + max(2 * r200 - r100, 0.0) * np.clip(rel - 2, 0.0, 2.0)) * old
+        low = (b.pension_floor * self._pay(e, t)[0] / (1 + b.employer_tax) if floor else 0.0) * old
+        money, up = b.pension * Y, old
+        if money <= low.mean():
+            return low * money / max(low.mean(), 1e-12)
+        while True:         # who falls below the minimum gets the minimum; the others share what is left
+            p = np.where(up, a * (money - low[~up].sum() / len(a)) / max(a[up].sum() / len(a), 1e-12), low)
+            if not (p < low - 1e-9).any():
+                return p
+            up = up & (p >= low)
 
     def _cash(self, b, e, Y, t):
         """Pensions; other cash; assistance at zero pay; cash per adult without a job.
@@ -397,7 +408,7 @@ class Economy:
         out, j = 1 - self.R('employment_rate'), self.R('jobless_share')
         each = b.jobless * Y / (out * w.mean())
         idle = np.where(w, np.where(e > 0, (out - j) / (1 - j), 1.0), 0.0)
-        pension = b.pension * Y * self._pension_weight(b, t)
+        pension = self._pension(b, e, Y, t)
         return pension, w * (b.family * Y / w.mean()) + full * need + b.jobless * Y * idle / idle.mean(), full, each
 
     def _save_rates(self, disp, old):
@@ -645,7 +656,7 @@ class Economy:
             dividend = land_tax + fee - state; div, kids = self._dividend(dividend, t)
             if o['pensions_honoured']:            # the share of a US pension earned before year 0
                 earned = np.clip((P.age[t] - t - 20) / 45, 0, 1)
-                legacy = np.maximum(self.US.pension * Y * self._pension_weight(self.US, t) * earned - div, 0)
+                legacy = np.maximum(self._pension(self.US, e, Y, t, floor=False) * earned - div, 0)
                 levy = r['levy'] = legacy.mean() / up.mean()
         lost = np.zeros(n); cut = 0.0             # what a large accident takes from owners and from the dividend
         if hit:

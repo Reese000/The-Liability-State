@@ -26,6 +26,8 @@ All are in `data/phase9_rules.csv` with their range. The sensitivity runs draw e
 | Yearly growth | 0.022 | 0.017 to 0.025 | Federal Reserve projection, December 2026. The same in every system, so no system can win or lose by growth. |
 | Singapore's state pension | 0.2 of the wage for low earners, 0 for the rest | 0 to 0.1 for average earners | assumption for a means-tested payment |
 
+Slow courts and injurers without money have no rule of their own in Phase 9. They can only lower the share of claims that is paid. The variant `claims_as_us` (the Liability State gets US claims and US deterrence) is the bad case for both. In the main run 15% of firms break the insurance rule (`mandate_compliance`, the share of US drivers without cover), and 49% of the claims against them are paid (`award_paid_in_full`, UK employment awards). Both are proxies.
+
 ## Checks that fail, kept as findings
 `run_checks.py` runs 46 checks. It marks each of these as known and still exits non-zero.
 
@@ -40,7 +42,7 @@ Checks against real data or a set target:
 - `validate_montecarlo.py` (AC-2): Phase 8 keeps 0 of 50 draws, Phase 6 keeps 50 of 50.
 - `validate_holdout.py`: no better than a naive forecast.
 - `validate_top1_share.py`: top-1% wealth share far too low.
-- `validate_phase9.py`: 4 of 7 targets missed, one of them drift.
+- `validate_phase9.py`: 3 of 7 targets missed: poverty in household surveys, and the drift of the top 10% and top 1% wealth shares. Inequality among the old was the fourth until the pension rule was corrected (D62).
 - `validate_backtest.py`, `validate_backtest_historical.py`, `validate_kuznets.py` (0 of 21), `validate_laffer.py` (peak at 0.55 to 0.70, band 0.25 to 0.45), `check_backtests_with_mechs.py` (7 of 9; France and India have the wrong trend).
 - V5 (3 of 6), V6 (3 of 5), V7 (4 of 6), V8 (4 of 6), V9 (3 of 10).
 
@@ -99,7 +101,7 @@ The chapters were not edited. Each row is a choice only Reese can make.
 | Subsidiaries | "Each subsidiary quarantines liability" (`2_Laws_and_Functions/01_economic_architecture.md:123`) | "No limited liability for controlling parties" (`1_Ideology/05_case_study_2008.md:48`) | Not modelled. |
 | Coverage limits | "Victims are paid immediately" (`1_Ideology/01_core_principles.md:31`) | "Every insurance policy has coverage limits" (`2_Laws_and_Functions/07_defense_military.md:379`) | The book names no payer above the limit when the injurer has no money. |
 | Who can join the assigned-risk pool | "Anyone can get basic coverage" (`4_Critiques_and_Risks/03_insurance_cartel.md:90`) | "denied coverage by 3 insurers" (`2_Laws_and_Functions/07_defense_military.md:439`) | Not modelled. |
-| Operating without insurance | "automatic license revocation" (`1_Ideology/01_core_principles.md:53`) | "Grace period before insurance required" (`4_Critiques_and_Risks/03_insurance_cartel.md:130`) | Phase 9 has every firm insured. |
+| Operating without insurance | "automatic license revocation" (`1_Ideology/01_core_principles.md:53`) | "Grace period before insurance required" (`4_Critiques_and_Risks/03_insurance_cartel.md:130`) | Phase 9 has 85% of firms insured, the share of US drivers who are. |
 | When insurers cannot pay | "proportional fraction of its face value" (`2_Laws_and_Functions/07_defense_military.md:381`) | "No layer is skippable" (`4_Critiques_and_Risks/16_insurer_cascade.md:49`) | Both are run in `catastrophe_phase9.py`. No text says how long a firm may work after its insurer has failed, and that decides more than who pays. |
 | First owners of land | "Homesteaded" (`5_Future_Ideas/05_theoretical_deep_dives.md:75`) | "one-time land redistribution" (`4_Critiques_and_Risks/15_class_warfare.md:57`) | Phase 9 keeps present ownership and compensates nobody. |
 | Refusing a land offer | "**15%** of offer price" (`2_Laws_and_Functions/10_taxation.md:77`) | "20% penalty to refuse" (`4_Critiques_and_Risks/07_mitigations.md:109`) | Not modelled. The patent rules differ the same way (2/03_investment_engine.md:165 against :177). |
