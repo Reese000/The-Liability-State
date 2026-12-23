@@ -708,3 +708,22 @@ The other nine stand, most with a limit. The important ones: the Liability State
 **Same results on every run.** `regenerate_output.py --check` writes the 21 quicker outputs under `PYTHONHASHSEED` 0, 1 and 2: all identical. The four long ones were checked in two ways. `compare_phase9`, `compare_systems` and `breakeven_phase9` ran under all three hash seeds with fewer runs: identical. `compare_phase9` and `compare_systems` ran again in full under hash seed 0, and `validate_holdout` under hash seed 2: byte for byte the committed files. The full break-even scan was not run a second time.
 
 **State of the checks.** 46 checks: 27 pass, 2 code checks fail, 17 miss their target. All 19 were known before and are listed in `simulation/LANE-NOTES.md`. The command exits 1.
+
+## D61: police cost something in the main run, and insurers can fail in one large accident (2026-12-23)
+
+**Police.** The book makes police, prisons and fire services private and gives no price. Until now the main run charged nothing for them, which favoured every system that lives from a land tax. Now each citizen pays what they cost in the United States, $1,540 a year, with parents paying for their children. A minimal state and a state with a basic income pay the same amount from taxes; before, theirs was free too. Free police stay as the variant `police_free`, and two other ways of paying were added (`police_by_income`, `police_by_land`).
+
+| Years 31 to 40 | Free | Paid | US |
+|---|---:|---:|---:|
+| Middle income, 3% rate | 86,860 | 84,660 | 67,930 |
+| Middle income, budget-first | 90,080 | 87,890 | 67,930 |
+| Poorest tenth, spending, 3% rate | 20,260 | 18,530 | 29,850 |
+| Poorest tenth, spending, budget-first | 24,310 | 22,680 | 29,850 |
+| Poor by spending, 3% rate | 12.5% | 14.0% | 7.0% |
+| Poor by spending, budget-first | 9.9% | 11.2% | 7.0% |
+
+An equal bill weighs most on those with least. Two answers against the United States changed: middle income under the budget-first rate, with and without the value of extra hours, goes from open to flips. If hours do not respond, the United States is now ahead of both land-tax rates, not of one.
+
+**One large accident.** `catastrophe_phase9.py` lets one accident of 1% to 20% of a year's US output happen in year 31. The book describes what follows an insurer's failure in ways that do not agree: a fund of last resort keeps every policy paying (`4_Critiques_and_Risks/16_insurer_cascade.md`), claims are cut in proportion (`2_Laws_and_Functions/07_defense_military.md`), and firms without cover may not work. All are run. The size of the funds matters less than whether firms may go on working after their insurer has failed. No rule in the book settles that, so it is in the list for Reese in `simulation/LANE-NOTES.md`. How often such accidents come is not known, so the yearly comparison has none.
+
+**Corrected after a review by readers who had not written it.** The Georgist systems paid no police. The label of `police_free` was wrong. The cost of victims' own cover was charged to liability insurers. With open capital the stop of work was counted twice. The largest accident paid in full was given too high for small sizes when firms stop.

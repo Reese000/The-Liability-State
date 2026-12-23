@@ -115,7 +115,7 @@ The United States has the first two payers and no stop.
 ## Running it
 
 ```
-python3 compare_phase9.py                    24 variants x 20 seeds and 200 random draws (about 30 minutes)
+python3 compare_phase9.py                    26 variants x 20 seeds and 200 random draws (about 30 minutes)
 python3 compare_phase9.py --seeds 2 --draws 0 --variants main hours_fixed
 python3 catastrophe_phase9.py                one accident larger than insurers can pay (about 1 minute)
 python3 breakeven_phase9.py                  where the answer against the US turns over, and all doubts at once
