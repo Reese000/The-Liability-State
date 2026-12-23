@@ -66,6 +66,8 @@ VARIANTS = {
     'no_pollution_fee': ({}, dict(price_pollution=False), 'the Liability State does not charge polluters'),
     'ls_costs_high': ({('state_cost_per_citizen', 'LS'): 'high'}, {}, 'defence and courts cost more'),
     'police_free': ({}, dict(security='nobody'), 'nobody pays for police, prisons and fire services in the systems without a real budget'),
+    'police_half': ({('security_per_citizen', 'LS'): 'low'}, {}, 'private police cost about half of what they cost in the US'),
+    'police_double': ({('security_per_citizen', 'LS'): 'high'}, {}, 'private police cost twice as much as in the US'),
     'police_by_income': ({}, dict(security='income'), 'people pay for private police in proportion to their income'),
     'police_by_land': ({}, dict(security='state'), 'the land tax pays for police, prisons and fire services'),
     'hours_as_measured': ({('hours_elasticity_intensive', 'all'): 0.18, ('hours_elasticity_extensive', 'all'): 0.156}, {},

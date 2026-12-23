@@ -23,7 +23,7 @@ Phase 8 could not carry a comparison (D43 to D55 and `LANE-NOTES.md`):
 5. **Injuries** happen at measured US rates. A legal system decides how many are claimed, how many are paid, what lawyers take, and how much injurers are deterred.
 6. **Savings** build up capital. Large differences in wealth come from skill, luck and inheritance.
 
-Every rule is one row in `data/phase9_rules.csv`: 600 rows, of which 265 have a fetched source, 173 are computed from sourced figures, 160 are labelled `assumption`, and 2 come from the book.
+Every rule is one row in `data/phase9_rules.csv`: 600 rows, of which 265 have a fetched source, 172 are computed from sourced figures, 161 are labelled `assumption`, and 2 come from the book.
 
 ## The systems
 
@@ -115,7 +115,7 @@ The United States has the first two payers and no stop.
 ## Running it
 
 ```
-python3 compare_phase9.py                    26 variants x 20 seeds and 200 random draws (about 30 minutes)
+python3 compare_phase9.py                    28 variants x 20 seeds and 200 random draws (about 30 minutes)
 python3 compare_phase9.py --seeds 2 --draws 0 --variants main hours_fixed
 python3 catastrophe_phase9.py                one accident larger than insurers can pay (about 1 minute)
 python3 breakeven_phase9.py                  where the answer against the US turns over, and all doubts at once

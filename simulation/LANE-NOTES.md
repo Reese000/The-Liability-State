@@ -21,7 +21,7 @@ All are in `data/phase9_rules.csv` with their range. The sensitivity runs draw e
 | Extra price while insurers form a cartel | 0.14 for 66 months | 0 to 0.233, 44 to 120 months | average cartel overcharge and duration |
 | Cost of the Liability State's own government | $3,547 per citizen | $2,811 to $3,927 | US defence and courts, 2025 |
 | Fewer injuries when the injurer pays | -0.2% injuries per 1% more of the harm paid | 0 to 0.5 | assumption. No fitting source. Harm avoided is therefore an assumption, not a finding. |
-| Price of private police, prisons and fire services | $1,540 per citizen a year | $750 to $2,310 | what the US pays for them today. The book gives no price. |
+| Price of private police, prisons and fire services | $1,540 per citizen a year | $750 to $3,080 | what the US pays for them today. The book gives no price. |
 | Months a firm waits after its insurer has failed | 0 and 3 | 1 and 6 tried | a guess. Used only for one very large accident. |
 | Yearly growth | 0.022 | 0.017 to 0.025 | Federal Reserve projection, December 2026. The same in every system, so no system can win or lose by growth. |
 | Singapore's state pension | 0.2 of the wage for low earners, 0 for the rest | 0 to 0.1 for average earners | assumption for a means-tested payment |
