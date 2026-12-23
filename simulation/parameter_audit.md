@@ -1,5 +1,7 @@
 # Parameter Audit: Empirically Grounded vs Vibes-Based
 
+> **Superseded on 2026-12-23** by [`data/parameter_sources.csv`](data/parameter_sources.csv) (Phase 1 to 8) and [`data/phase9_rules.csv`](data/phase9_rules.csv) (Phase 9). Each value there has a fetched source or the label `assumption`. The text below is kept for the record.
+
 **Date:** 2026-06-04  
 **Purpose:** Identify every parameter value in the simulation that was chosen for flavor ("vibes") rather than from empirical data, and document which ones materially affect results.
 

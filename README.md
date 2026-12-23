@@ -12,11 +12,11 @@ A governance model that replaces ex-ante regulation with ex-post strict liabilit
 | Directory | Description |
 |-----------|-------------|
 | `1_Ideology/` | Philosophical foundation — goals, principles, constitutional framework, 2008 case study |
-| `2_Laws_and_Functions/` | Complete operational mechanics — economics, finance, legal system, defense, infrastructure, taxation, monetary system (12 chapters) |
+| `2_Laws_and_Functions/` | Complete operational mechanics — economics, finance, legal system, defense, infrastructure, taxation, monetary system (`12_monetary_system.md`) (12 chapters) |
 | `3_Implementation/` | Transition pathway from current US system — Regency Period, institutional reform, pilot programs |
 | `4_Critiques_and_Risks/` | Self-assessed vulnerabilities — fiscal gap, capital formation, insurance cartel risk, justice access, military risks (16 chapters with mitigations) |
 | `5_Future_Ideas/` | Forward-looking concepts — AI auditors, post-scarcity, space frontier, Harberger patents |
-| `simulation/` | Full economic agent-based simulation (Python) — validates the model against historical data across 10+ countries |
+| `simulation/` | Economic simulation (Python) that compares the model with other systems and with real data. It does not validate the model; see `simulation/RESULTS.md` |
 | `Audiobook/` | Text-to-speech narrations of the complete document set |
 | `scripts/` | Validation and integrity-checking utilities |
 
@@ -24,25 +24,25 @@ A governance model that replaces ex-ante regulation with ex-post strict liabilit
 
 ## Simulation
 
-The `simulation/` directory is the most active development area. It contains a custom Python ABM (not Mesa) with:
+**Read [`simulation/RESULTS.md`](simulation/RESULTS.md) first:** one page on which results hold, which flip and which cannot be concluded.
 
-- **Double-entry accounting engine** — every dollar tracked, zero-balance invariant
-- **Agent types** — workers, businesses, insurers, guilds, courts
-- **Mechanics** — LVT, insurance pooling, Harberger property, tort liability, guild certification
-- **Validation** — 4 canonical micro-tests (adverse selection, LVT efficiency, tort deterrence, Harberger)
-- **Adversarial layer** — agents can switch to exploitative strategies (fraud, collusion, forum shopping)
-- **Cross-country backtesting** — US, UK, France, Germany, Japan, Brazil, India, China, South Korea
-- **50+ experiment outputs** — comparison results, sensitivity analyses, Pareto fronts
+- **Phase 9** ([`simulation/PHASE9.md`](simulation/PHASE9.md)) — the model used for the comparison. A closed economy with 19 systems, run under the fixed 3% land tax and under the budget-first rate.
+- **Phase 8** — the older month-by-month model with 13 systems, workers, businesses, courts and insurers. Kept with its results and its known faults.
+- **Checks against real data** — holdout predictions for 9 countries, the US top-1% wealth share, and the theory stages V1 to V9. Many targets are missed; `simulation/LANE-NOTES.md` lists them.
+- **Sources** — every value has a fetched source or is labelled an assumption (`simulation/data/parameter_sources.csv`, `simulation/data/phase9_rules.csv`).
 
-### Tech Stack
+```
+cd simulation
+pip install -r requirements.txt
+python3 run_checks.py             # all checks; exits non-zero if one fails
+python3 regenerate_output.py      # writes every file in output/ again
+```
 
-- Python 3.11+, NumPy, Pandas, Matplotlib, networkx
-- YAML configuration
-- SQLite for per-run storage
+Python 3.13 with NumPy, Matplotlib and PyYAML.
 
 ## Honest Status
 
-**The written document is mature** — 5 sections covering ideology, law, implementation, critiques, and future ideas, plus an audiobook narration. The **simulation is actively under development** with over 50 experiment runs completed and cross-country calibration ongoing. The simulation has identified several failure modes (adverse selection, court gridlock) and is being refined iteratively. Not yet ready for peer review but structurally complete.
+**The written document is mature** — 5 sections covering ideology, law, implementation, critiques, and future ideas, plus an audiobook narration. The **simulation is under development**. It does not predict other countries better than a simple guess, it misses the concentration of wealth at the top, and several of its inputs are assumptions. It has found weak points in the model (adverse selection, court gridlock, retired people without income). Not ready for peer review.
 
 ---
 

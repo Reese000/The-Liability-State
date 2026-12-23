@@ -648,3 +648,45 @@ Top-1% share: the model has 65 households, so one household is 1.5% of them; the
 25 validation and test scripts can be imported, return 0 or 1 by result (2 for a missed validation target in the new ones), and write to `output/` only with `--write`. No threshold changed. This made visible failures that used to exit 0: `validate_backtest.py`, `validate_backtest_historical.py` (US Gini falls, should rise), `validate_kuznets.py` (0 of 21), `validate_laffer.py` (peak at 0.55 to 0.70, band 0.25 to 0.45), `test_money_creation.py`, `test_pareto_validation.py` (10 of 11), `check_backtests_with_mechs.py` (7 of 9), `test_final_summary.py` (8 of 9).
 
 `check_backtests_with_mechs.py` guessed each country's expected trend by searching the script text for "RISING". It now has the trend each country's own script asserts.
+
+## D56: systems are now compared in a closed economy, Phase 9; Phase 8 no longer skips wages in silence (2026-12-23)
+
+Phase 8 pays wages and business returns from an outside account, its output does not react to work, land rent is nobody's income, courts pay at once, and retirees have no income. Most of the settings that make the Liability State different are never read. It can therefore not answer the question it was built for.
+
+`simulation/comparison_phase9.py` is a new model, described in `simulation/PHASE9.md`. Every payment has a payer. Output comes from hours, capital and land. Households spend, save, age, retire, die and leave estates. Taxes, benefits, injuries, insurance and courts follow each system's own rules. All systems start from the same people, the same wealth and the same technology, so a system can only win by its rules.
+
+Both land-tax rules of the book are run and shown next to each other: `LS_A` is the fixed 3% of the land price, `LS_B` the budget-first rate. This lane does not choose between them.
+
+Phase 8 stays, with its results. If its outside account cannot pay a wage, the run now counts it (`unpaid_from_sys`), warns, and `compare_systems.py` stops. Before, the wage was skipped without a message: with 200 workers, or after 960 months, median income fell to a few thousand dollars and nothing said why. The published runs (50 workers, 480 months) are not affected.
+
+Undo: the new model is separate files; the Phase 8 change is `sys_can_pay` in `comparison_phase8.py`.
+
+## D57: choices inside Phase 9 that decide a result (2026-12-23)
+
+`simulation/data/phase9_rules.csv` has 571 rows: 243 from a fetched source, 170 derived from one, 156 assumptions, 2 from the book. These choices matter most:
+
+- **Injured people do not all claim.** The book promises full compensation. The main run uses the claim rates of New Zealand's no-fault scheme (0.70 at work, 0.67 elsewhere), because nobody has measured claims against an injurer's insurer. Full payment is a variant. The deterrence effect follows the same rate: harm that is not claimed does not deter.
+- **Taxes and benefits change hours and whether people work,** by published estimates, up to a cap. This decides the median income gain, so the main run is also shown with hours held fixed, with a weaker and a stronger response, and as "income less the value of the extra effort".
+- **Unemployment cover** is compulsory in the book without an amount. 0.45 of the wage for one year is a guess.
+- **Old people** get the dividend only, unless the variant `pensions_honoured` is on. The book does not say what happens to people who are already retired.
+- **Growth is the same in every system.** The model cannot say which system grows faster.
+- Two parameters, the pull of savings and the spread of pay, were fitted to the US. Nothing was fitted to another country or to the Liability State.
+
+Faults found by workers who had not built the model, and fixed: the choice to work ignored benefits; money kept for daily use counted as wealth in means tests; deterrence did not depend on claims; people exactly at the savings target flipped between saving and spending, so the basic-income budget did not settle in 7 of 680 runs.
+
+## D58: results of superseded runners are deleted (2026-12-23)
+
+34 files in `simulation/output/` dated from before the accounting fixes and were written by runners nobody should quote, or by no script at all. They are deleted; git history has them. `simulation/regenerate_output.py` lists what writes each remaining file, and fails if a file in `output/` has no writer. With `--check` it runs each writer under `PYTHONHASHSEED` 0, 1 and 2 and compares the bytes.
+
+## D59: final AC-2 counts, Phase 8 conclusions after an attempt to break them, and a correction (2026-12-23)
+
+**AC-2**, post-fiscal income Gini band 0.30 to 0.48, unchanged. Phase 6 keeps 50 of 50 draws. Phase 8 keeps 0 of 50: LS_Full is inside the band in all 50 (median 0.474), US_Style is above it in all 50 (median 0.573). On the old basis (worker cash) the counts were 0 and 43.
+
+**Phase 8 conclusions.** Workers who had not built the comparison tried to break 12 conclusions. Three broke:
+- "Nordic has the highest median income" holds only if public services are counted at full cost. Without them its rank is between 2 and 12.
+- "Court quality explains the difference in uncompensated harm": it is half of it. Unequal information is the other half.
+- "LS_Full beats US_Style on income" depends on the length of the run and the number of workers (D56).
+
+The other nine stand, most with a limit. The important ones: the Liability State's income lead in Phase 8 comes from one setting, a smaller spread of wages, which is an assumption and not a rule of the system. With such settings made equal, LS_Full, Pure_Georgist and Mutualist_LS give the same results, and the Liability State is behind US_Style.
+
+**Correction to D55:** the count is 24 scripts, not 25.

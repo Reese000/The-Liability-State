@@ -1,5 +1,8 @@
 # Liability State — Economic Simulation
 
+> **This page is the original build plan, kept for the record.** For what exists now, read [RESULTS.md](RESULTS.md) (findings), [PHASE9.md](PHASE9.md) (the model used for the comparison) and [LANE-NOTES.md](LANE-NOTES.md) (open points and failing checks).
+> Run every check with `python3 run_checks.py`. Write every result file again with `python3 regenerate_output.py`.
+
 ## Purpose
 
 Build a full economic simulation of the Liability State to answer questions that theory alone cannot:
