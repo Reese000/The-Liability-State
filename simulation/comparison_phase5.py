@@ -285,7 +285,7 @@ def run_phase5(workers, retirees, businesses, seed, config):
 
                 # 5e. Agricultural LVT rebate (refund excess over agri rate)
                 if agri_lvt_r != lvt_r and agri_wids:
-                    for wid_ in list(agri_wids):
+                    for wid_ in sorted(agri_wids):  # set order depends on PYTHONHASHSEED (D37)
                         pid = f"wland_{wid_}"
                         if pid in harv.parcels:
                             p = harv.get_parcel(pid)

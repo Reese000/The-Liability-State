@@ -8,7 +8,6 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import Enum, auto
 from typing import Optional
-import uuid
 import json
 from pathlib import Path
 
@@ -281,7 +280,7 @@ class LedgerEngine:
 
         # Record transfer
         t = Transfer(
-            transfer_id=str(uuid.uuid4())[:12],
+            transfer_id=f"t{len(self.transfers):09d}",  # position in the log: unique and repeatable
             step=self.step,
             sub_step=self.sub_step,
             from_id=from_id,

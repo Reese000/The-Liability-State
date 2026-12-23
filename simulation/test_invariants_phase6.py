@@ -14,7 +14,7 @@ Invariants tested:
 
 Usage: python test_invariants_phase6.py [--system LS_Full] [--seed 42]
 """
-import sys, os, copy
+import argparse, copy, multiprocessing as mp, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 
@@ -28,129 +28,135 @@ def check(desc, cond, detail=''):
     if cond: PASS += 1
     else: FAIL += 1; print(f'  ✗ FAIL: {desc} {detail}')
 
-# Parse args
-target_system = None
-target_seed = None
-for i, a in enumerate(sys.argv):
-    if a == '--system' and i+1 < len(sys.argv):
-        target_system = sys.argv[i+1]
-    if a == '--seed' and i+1 < len(sys.argv):
-        target_seed = int(sys.argv[i+1])
-
-systems = [target_system] if target_system else list(PHASE6_CONFIGS.keys())
-seeds = [target_seed] if target_seed else [42, 43, 44]
-
-print(f'Testing {len(systems)} systems × {len(seeds)} seeds = {len(systems)*len(seeds)} runs')
-print('Invariants: Phase 4/5 + Phase 6 (net worth, wellbeing, families, evasion)\\n')
-
-for sys_name in systems:
-    if sys_name not in PHASE6_CONFIGS:
-        print(f'  Unknown system: {sys_name}')
-        continue
+def run_checks_for(job):
+    """All checks of one (system, seed). Returns (passed, failed, total) and prints failures."""
+    global PASS, FAIL, TOTAL_INV
+    PASS = FAIL = TOTAL_INV = 0
+    sys_name, seed = job
     cfg = PHASE6_CONFIGS[sys_name]
+    pop = gen_population(seed)
+    r = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg)
 
-    for seed in seeds:
-        pop = gen_population(seed)
-        r = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg)
+    # ── Phase 4/5 invariants ──────────────────────────
+    check(f'{sys_name} s{seed}: total wealth >= 0', r['wealth'] >= 0)
+    check(f'{sys_name} s{seed}: Gini in [0,1]', 0 <= r['gini'] <= 1,
+          f'gini={r["gini"]:.4f}')
+    check(f'{sys_name} s{seed}: min <= mean <= max',
+          r['w_min'] <= r['w_mean'] <= r['w_max'],
+          f'{r["w_min"]:.0f} <= {r["w_mean"]:.0f} <= {r["w_max"]:.0f}')
+    check(f'{sys_name} s{seed}: Dividend >= 0', r['div'] >= 0,
+          f'div={r["div"]:.2f}')
+    check(f'{sys_name} s{seed}: steps == 480', r['steps'] == 480,
+          f'steps={r["steps"]}')
+    check(f'{sys_name} s{seed}: mean wealth > 0', r['w_mean'] > 0,
+          f'${r["w_mean"]:,.0f}')
+    for k in ['name', 'wealth', 'gini', 'w_mean', 'w_min', 'w_max',
+              'div', 'steps', 'gini_by_decade', 'migration_count',
+              'policy_path']:
+        check(f'{sys_name} s{seed}: has key {k}', k in r)
 
-        # ── Phase 4/5 invariants ──────────────────────────
-        check(f'{sys_name} s{seed}: total wealth >= 0', r['wealth'] >= 0)
-        check(f'{sys_name} s{seed}: Gini in [0,1]', 0 <= r['gini'] <= 1,
-              f'gini={r["gini"]:.4f}')
-        check(f'{sys_name} s{seed}: min <= mean <= max',
-              r['w_min'] <= r['w_mean'] <= r['w_max'],
-              f'{r["w_min"]:.0f} <= {r["w_mean"]:.0f} <= {r["w_max"]:.0f}')
-        check(f'{sys_name} s{seed}: Dividend >= 0', r['div'] >= 0,
-              f'div={r["div"]:.2f}')
-        check(f'{sys_name} s{seed}: steps == 480', r['steps'] == 480,
-              f'steps={r["steps"]}')
-        check(f'{sys_name} s{seed}: mean wealth > 0', r['w_mean'] > 0,
-              f'${r["w_mean"]:,.0f}')
-        for k in ['name', 'wealth', 'gini', 'w_mean', 'w_min', 'w_max',
-                  'div', 'steps', 'gini_by_decade', 'migration_count',
-                  'policy_path']:
-            check(f'{sys_name} s{seed}: has key {k}', k in r)
+    # ── Phase 6 invariants ────────────────────────────
+    check(f'{sys_name} s{seed}: has net_worth', 'net_worth' in r,
+          f'net_worth={r.get("net_worth", "MISSING")}')
+    check(f'{sys_name} s{seed}: net_worth >= 0', r.get('net_worth', -1) >= 0,
+          f'${r.get("net_worth",0):,.0f}')
+    check(f'{sys_name} s{seed}: net_worth_gini in [0,1]',
+          0 <= r.get('net_worth_gini', -1) <= 1,
+          f'nw_gini={r.get("net_worth_gini", -1):.4f}')
+    check(f'{sys_name} s{seed}: net_worth_mean > 0',
+          r.get('net_worth_mean', 0) > 0,
+          f'${r.get("net_worth_mean",0):,.0f}')
+    check(f'{sys_name} s{seed}: has wellbeing', 'wellbeing' in r,
+          f'wellbeing={r.get("wellbeing", "MISSING")}')
+    check(f'{sys_name} s{seed}: wellbeing in [0,1]',
+          0 <= r.get('wellbeing', -1) <= 1,
+          f'wb={r.get("wellbeing", -1):.4f}')
+    check(f'{sys_name} s{seed}: child_count == 0 (default)',
+          r.get('child_count', -1) == 0,
+          f'children={r.get("child_count", -1)}')
+    check(f'{sys_name} s{seed}: family_gini == 0 (default)',
+          r.get('family_gini', -1) == 0.0,
+          f'family_gini={r.get("family_gini", -1):.4f}')
 
-        # ── Phase 6 invariants ────────────────────────────
-        check(f'{sys_name} s{seed}: has net_worth', 'net_worth' in r,
-              f'net_worth={r.get("net_worth", "MISSING")}')
-        check(f'{sys_name} s{seed}: net_worth >= 0', r.get('net_worth', -1) >= 0,
-              f'${r.get("net_worth",0):,.0f}')
-        check(f'{sys_name} s{seed}: net_worth_gini in [0,1]',
-              0 <= r.get('net_worth_gini', -1) <= 1,
-              f'nw_gini={r.get("net_worth_gini", -1):.4f}')
-        check(f'{sys_name} s{seed}: net_worth_mean > 0',
-              r.get('net_worth_mean', 0) > 0,
-              f'${r.get("net_worth_mean",0):,.0f}')
-        check(f'{sys_name} s{seed}: has wellbeing', 'wellbeing' in r,
-              f'wellbeing={r.get("wellbeing", "MISSING")}')
-        check(f'{sys_name} s{seed}: wellbeing in [0,1]',
-              0 <= r.get('wellbeing', -1) <= 1,
-              f'wb={r.get("wellbeing", -1):.4f}')
-        check(f'{sys_name} s{seed}: child_count == 0 (default)',
-              r.get('child_count', -1) == 0,
-              f'children={r.get("child_count", -1)}')
-        check(f'{sys_name} s{seed}: family_gini == 0 (default)',
-              r.get('family_gini', -1) == 0.0,
-              f'family_gini={r.get("family_gini", -1):.4f}')
+    # ── Family mode invariants (separate run) ─────────
+    cfg_f = copy.deepcopy(cfg)
+    cfg_f['use_families'] = True
+    r_f = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg_f)
+    check(f'{sys_name} s{seed} FAMILY: child_count == 20',
+          r_f.get('child_count', -1) == 20,
+          f'children={r_f.get("child_count", -1)}')
+    check(f'{sys_name} s{seed} FAMILY: family_gini in [0,1]',
+          0 <= r_f.get('family_gini', -1) <= 1,
+          f'family_gini={r_f.get("family_gini", -1):.4f}')
+    check(f'{sys_name} s{seed} FAMILY: has c* children IDs',
+          all(f'c{seed}_' in str(k) or f'c{seed}_' not in str(r_f.keys())
+              for k in []),  # structural check skipped, verify through child_count
+          '')
 
-        # ── Family mode invariants (separate run) ─────────
-        cfg_f = copy.deepcopy(cfg)
-        cfg_f['use_families'] = True
-        r_f = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg_f)
-        check(f'{sys_name} s{seed} FAMILY: child_count == 20',
-              r_f.get('child_count', -1) == 20,
-              f'children={r_f.get("child_count", -1)}')
-        check(f'{sys_name} s{seed} FAMILY: family_gini in [0,1]',
-              0 <= r_f.get('family_gini', -1) <= 1,
-              f'family_gini={r_f.get("family_gini", -1):.4f}')
-        check(f'{sys_name} s{seed} FAMILY: has c* children IDs',
-              all(f'c{seed}_' in str(k) or f'c{seed}_' not in str(r_f.keys())
-                  for k in []),  # structural check skipped, verify through child_count
-              '')
+    # ── Evasion mode runs without crash ───────────────
+    cfg_e = copy.deepcopy(cfg)
+    cfg_e['wire_lvt_evasion'] = True
+    r_e = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg_e)
+    check(f'{sys_name} s{seed} EVASION: runs without error',
+          r_e.get('steps', 0) == 480,
+          f'steps={r_e.get("steps", 0)}')
 
-        # ── Evasion mode runs without crash ───────────────
-        cfg_e = copy.deepcopy(cfg)
-        cfg_e['wire_lvt_evasion'] = True
-        r_e = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg_e)
-        check(f'{sys_name} s{seed} EVASION: runs without error',
-              r_e.get('steps', 0) == 480,
-              f'steps={r_e.get("steps", 0)}')
+    # ── Combined families + evasion ───────────────────
+    cfg_both = copy.deepcopy(cfg)
+    cfg_both['use_families'] = True
+    cfg_both['wire_lvt_evasion'] = True
+    r_both = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg_both)
+    check(f'{sys_name} s{seed} BOTH: runs without error',
+          r_both.get('steps', 0) == 480,
+          f'steps={r_both.get("steps", 0)}')
+    check(f'{sys_name} s{seed} BOTH: children present',
+          r_both.get('child_count', -1) == 20,
+          f'children={r_both.get("child_count", -1)}')
+    check(f'{sys_name} s{seed} BOTH: family_gini in [0,1]',
+          0 <= r_both.get('family_gini', -1) <= 1,
+          f'family_gini={r_both.get("family_gini", -1):.4f}')
+    return PASS, FAIL, TOTAL_INV
 
-        # ── Combined families + evasion ───────────────────
-        cfg_both = copy.deepcopy(cfg)
-        cfg_both['use_families'] = True
-        cfg_both['wire_lvt_evasion'] = True
-        r_both = run_phase6(*copy.deepcopy(pop[:3]), seed, cfg_both)
-        check(f'{sys_name} s{seed} BOTH: runs without error',
-              r_both.get('steps', 0) == 480,
-              f'steps={r_both.get("steps", 0)}')
-        check(f'{sys_name} s{seed} BOTH: children present',
-              r_both.get('child_count', -1) == 20,
-              f'children={r_both.get("child_count", -1)}')
-        check(f'{sys_name} s{seed} BOTH: family_gini in [0,1]',
-              0 <= r_both.get('family_gini', -1) <= 1,
-              f'family_gini={r_both.get("family_gini", -1):.4f}')
 
-# ── Cross-seed determinism (separate) ────────────────────────
-print('\n--- Cross-seed checks ---')
-# Determinism: two runs with same seed+config produce identical results
-pop_42 = gen_population(42)
-r_a = run_phase6(*copy.deepcopy(pop_42[:3]), 42,
-                 {'system_name': 'det_test', 'tax_type': 'lvt',
-                  'use_harberger': False, 'use_families': True,
-                  'wire_lvt_evasion': True})
-r_b = run_phase6(*copy.deepcopy(pop_42[:3]), 42,
-                 {'system_name': 'det_test', 'tax_type': 'lvt',
-                  'use_harberger': False, 'use_families': True,
-                  'wire_lvt_evasion': True})
-for key in ['gini', 'w_mean', 'net_worth', 'net_worth_gini', 'wellbeing',
-            'child_count', 'family_gini']:
-    check(f'Determinism: {key} matches',
-          r_a.get(key) == r_b.get(key),
-          f'{r_a.get(key)} vs {r_b.get(key)}')
+def main(argv=None):
+    global PASS, FAIL, TOTAL_INV
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--system', choices=sorted(PHASE6_CONFIGS))
+    ap.add_argument('--seed', type=int)
+    ap.add_argument('--jobs', type=int, default=3)
+    a = ap.parse_args(argv)
+    systems = [a.system] if a.system else list(PHASE6_CONFIGS)
+    seeds = [a.seed] if a.seed is not None else [42, 43, 44]
+    print(f'Testing {len(systems)} systems x {len(seeds)} seeds = {len(systems)*len(seeds)} runs')
+    print('Invariants: Phase 4/5 + Phase 6 (net worth, wellbeing, families, evasion)')
+    with mp.Pool(a.jobs) as pool:
+        parts = pool.map(run_checks_for, [(s, sd) for s in systems for sd in seeds], chunksize=1)
 
-print(f'\n{"="*60}')
-print(f'  {PASS}/{TOTAL_INV} invariants passed  {"✅ ALL OK" if FAIL==0 else f"❌ {FAIL} FAILED"}')
-print(f'{"="*60}')
-sys.exit(0 if FAIL == 0 else 1)
+    # ── Cross-seed determinism (separate) ────────────────────────
+    PASS = FAIL = TOTAL_INV = 0
+    print('\n--- Cross-seed checks ---')
+    # Determinism: two runs with same seed+config produce identical results
+    pop_42 = gen_population(42)
+    r_a = run_phase6(*copy.deepcopy(pop_42[:3]), 42,
+                     {'system_name': 'det_test', 'tax_type': 'lvt',
+                      'use_harberger': False, 'use_families': True,
+                      'wire_lvt_evasion': True})
+    r_b = run_phase6(*copy.deepcopy(pop_42[:3]), 42,
+                     {'system_name': 'det_test', 'tax_type': 'lvt',
+                      'use_harberger': False, 'use_families': True,
+                      'wire_lvt_evasion': True})
+    for key in ['gini', 'w_mean', 'net_worth', 'net_worth_gini', 'wellbeing',
+                'child_count', 'family_gini']:
+        check(f'Determinism: {key} matches',
+              r_a.get(key) == r_b.get(key),
+              f'{r_a.get(key)} vs {r_b.get(key)}')
+
+    PASS += sum(p[0] for p in parts); FAIL += sum(p[1] for p in parts); TOTAL_INV += sum(p[2] for p in parts)
+    print(f'\n{"="*60}')
+    print(f'  {PASS}/{TOTAL_INV} invariants passed  {"✅ ALL OK" if FAIL==0 else f"❌ {FAIL} FAILED"}')
+    print(f'{"="*60}')
+    return 0 if FAIL == 0 else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

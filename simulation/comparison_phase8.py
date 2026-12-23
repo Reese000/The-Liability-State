@@ -21,6 +21,7 @@ from comparison_phase6 import gen_population, PHASE6_CONFIGS, compute_wellbeing,
 from harberger_bridge import create_harberger_market, HARBERGER_ESCROW
 from src.core.ledger import LedgerEngine, EntityType
 from missing_mechanisms import MISSING_MECH_DEFAULTS, apply_missing_mechanisms
+from household_metrics import HouseholdLedger
 
 logging.basicConfig(level=logging.WARNING, format="%(levelname)s:%(name)s:%(message)s")
 
@@ -412,6 +413,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
     cum_tr = {a: 0.0 for a in all_c}
     hist = {'gini': [], 'wealth': [], 'wmin': [], 'wmean': [], 'div': []}
     pc = 0.0
+    run_error = None
     consumption_stream = []  # per-worker median consumption each step
     educ_growth = educ_share * 0.08  # 8% return per GDP share
     disp_target = {}  # worker_id -> wage target for displacement recovery
@@ -430,6 +432,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
             shadow.set_cash(to, shadow.get_balance(to).cash + amt)
             shadow_ext[0] += amt
 
+    hh = HouseholdLedger(wid + [r['id'] for r in retirees])  # D43: income and harm per adult
+
     def xf(fr, to, mech, amt):
         if amt <= 0 or fr not in bal or to not in bal:
             return
@@ -438,6 +442,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
             return
         bal[fr] -= amt
         bal[to] += amt
+        hh.flow(fr, to, mech, amt)
         if shadow is not None:
             shadow.transfer(fr, to, mech, amt)
             shadow_n[0] += 1
@@ -460,13 +465,16 @@ def run_phase8(workers, retirees, businesses, seed, config):
     def _shadow_replay():
         """D30: copy the Harberger market's new ledger transfers into the shadow. The market
         moves cash through its own ledger and copies that into bal, so each of its transfers
-        is a real movement, and the shadow records it the same way."""
-        if shadow is None or harberger_market is None:
+        is a real movement, and the shadow records it the same way. The household ledger
+        needs them too: without this the land tax of a Harberger system goes unseen."""
+        if harberger_market is None:
             return
         _tl = harberger_market.ledger.transfers
         for _t in _tl[hb_seen[0]:]:
-            shadow.transfer(_t.from_id, _t.to_id, _t.mechanism, _t.amount)
-            shadow_n[0] += 1
+            hh.flow(_t.from_id, _t.to_id, _t.mechanism, _t.amount)
+            if shadow is not None:
+                shadow.transfer(_t.from_id, _t.to_id, _t.mechanism, _t.amount)
+                shadow_n[0] += 1
         hb_seen[0] = len(_tl)
 
     def _flow_check():
@@ -670,6 +678,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                         xf(b['id'], 'sys', 'carbon_tax', ct)
                     rev -= ct
 
+                hh.produce(rev)
                 prof = rev - BUSINESS_WAGE_BILL
                 if prof > 0:
                     tax = prof * corp_tx if tx == 'income' and corp_tx > 0 else 0
@@ -746,14 +755,21 @@ def run_phase8(workers, retirees, businesses, seed, config):
             # ── 3. Insurance ────────────────────────────────────
             epm, tuf = 1 + inf * 0.5, 1 - inf * 0.3
             for w in workers:
+                insured = False
                 if rng.random() < tuf:
                     prem = w['monthly'] * 0.05 * epm
                     if bal.get(w['id'], 0) >= prem:
                         xf(w['id'], 'sys', 'prem', prem)
-                        if rng.random() < ACCIDENT_PROBABILITY:
-                            po = min(rng.uniform(1000, 20000), bal['sys'])
-                            if po > 0:
-                                xf('sys', w['id'], 'claim', po)
+                        insured = True
+                # D44: accidents do not depend on being insured. The loss is recorded
+                # for everyone; only the insured are paid.
+                if rng.random() < ACCIDENT_PROBABILITY:
+                    loss = rng.uniform(1000, 20000)
+                    hh.injury(w['id'], loss)
+                    if insured:
+                        po = min(loss, bal['sys'])
+                        if po > 0:
+                            xf('sys', w['id'], 'claim', po)
 
             if ua:
                 pass
@@ -853,10 +869,14 @@ def run_phase8(workers, retirees, businesses, seed, config):
             # ── 8. Courts ───────────────────────────────────────
             elt = ACCIDENT_PROBABILITY * enq
             for b in businesses:
-                if rng.random() < elt:
-                    pl = rng.choice(wid)
+                # D44: the injury happens at ACCIDENT_PROBABILITY whatever the courts do.
+                # It reaches a court with probability enq (u < elt) and wins with enq, as before.
+                u = rng.random()
+                if u < ACCIDENT_PROBABILITY:
+                    pl = str(rng.choice(wid))
                     amt = rng.uniform(1000, 20000)
-                    if rng.random() < enq:
+                    hh.injury(pl, amt)
+                    if u < elt and rng.random() < enq:
                         pay = min(amt, bal.get(b['id'], 0))
                         if pay > 0:
                             xf(b['id'], pl, 'judge', pay)
@@ -1004,7 +1024,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 rst, rng, workers, retirees, businesses, bal, 
                 {e['id']: wland.get(e['id'], rland.get(e['id'], bland.get(e['id'], 50000)))
                  for e in workers + retirees + businesses},
-                step, {'total_tax': tt},
+                step, {'total_tax': tt}, observer=hh.mechanism,
             )
 
             if _mm_before is not None:
@@ -1026,6 +1046,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
             consumption_stream.append(median_c)
 
             # Report
+            hh.end_step()
             if step % REPORT_INTERVAL == 0:
                 ww = [bal[i] for i in wid if i in bal]
                 if ww:
@@ -1037,6 +1058,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
 
         except Exception as e:
             _log.error("Step %d: %s", step, e)
+            run_error = f"step {step}: {type(e).__name__}: {e}"  # D45: a cut-short run says so
             break
 
     # Post-sim
@@ -1128,7 +1150,9 @@ def run_phase8(workers, retirees, businesses, seed, config):
         'w_max': round(max(ww), 2) if ww else 0,
         'div': round(pc, 2),
         'txns': 0,
-        'steps': STEPS,
+        'steps': hh.steps,
+        'completed': run_error is None and hh.steps == STEPS,
+        'run_error': run_error,
         'harberger': harberger_market.bridge_stats() if harberger_market is not None else None,
         'gini_by_decade': gbd,
         'migration_count': 0,
@@ -1142,6 +1166,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
         'family_gini': round(family_gini, 4),
         'crra_welfare': round(crra, 4),
         'consumption_steps': len(consumption_stream),
+        # D43: headline is median_net_income; 'wealth' above is kept as a side column.
+        **hh.results(nw_map),
     }
 
 

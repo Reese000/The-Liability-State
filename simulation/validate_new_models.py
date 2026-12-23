@@ -11,7 +11,7 @@ Usage:
 import sys, os
 import numpy as np
 
-SIM_DIR = '/mnt/c/Users/reese/OneDrive/Desktop/AI/The Liability State/simulation'
+SIM_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, SIM_DIR)
 sys.path.insert(0, os.path.join(SIM_DIR, 'src'))
 os.chdir(SIM_DIR)

@@ -1,79 +1,91 @@
 #!/usr/bin/env python3
-"""Property-based invariant tests for all Phase 4/5 comparison systems.
-Tests that core invariants hold across all system configs and seeds.
+"""Invariants that must hold for every system and seed, in Phase 4 and Phase 8.
+(Phase 6 has its own file, test_invariants_phase6.py.)
 
-Invariants tested:
-1. Money conservation — total wealth is constant within a single run
-2. Non-negative balances — no agent has negative cash
-3. Gini in [0, 1]
-4. Min ≤ Mean ≤ Max wealth (ordering invariant)
+Phase 4: total wealth >= 0, Gini in [0, 1], min <= mean <= max, dividend >= 0,
+         all 480 steps run, mean wealth > 0, result keys present.
+Phase 8: the same, and also
+         money conservation: the balance change of every step equals the declared
+           external credits (flow_violations == 0), and the shadow ledger agrees;
+         no run was cut short (completed, run_error);
+         every household cash flow has a class (unclassified_flows is empty);
+         harm shares and income Ginis in [0, 1]; finite headline metric;
+         the same seed gives the same result twice.
 
-Usage: python test_invariants.py [--system LS_Full] [--seed 42]
+Usage: python test_invariants.py [--system LS_Full] [--seed 42] [--jobs 3]
+Importing this file runs nothing.
 """
-import sys, os, copy
-sys.path.insert(0, os.path.dirname(__file__))
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
+import argparse, copy, logging, math, multiprocessing as mp, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src'))
 
-from comparison_phase4 import run_phase4, gen_population, SYSTEM_CONFIGS
-import numpy as np
+import comparison_phase4 as p4
+import comparison_phase8 as p8
 
-PASS = 0; FAIL = 0; TOTAL_INV = 0
-def check(desc, cond, detail=''):
-    global PASS, FAIL, TOTAL_INV
-    TOTAL_INV += 1
-    if cond: PASS += 1
-    else: FAIL += 1; print(f'  ✗ FAIL: {desc} {detail}')
+KEYS = ('name', 'wealth', 'gini', 'w_mean', 'w_min', 'w_max', 'div', 'steps')
 
-# Parse args
-target_system = None
-target_seed = None
-for i, a in enumerate(sys.argv):
-    if a == '--system' and i+1 < len(sys.argv):
-        target_system = sys.argv[i+1]
-    if a == '--seed' and i+1 < len(sys.argv):
-        target_seed = int(sys.argv[i+1])
 
-systems = [target_system] if target_system else list(SYSTEM_CONFIGS.keys())
-seeds = [target_seed] if target_seed else [42, 43, 44]
+def common(r):
+    yield 'total wealth >= 0', r['wealth'] >= 0, r['wealth']
+    yield 'Gini in [0,1]', 0 <= r['gini'] <= 1, r['gini']
+    yield 'min <= mean <= max', r['w_min'] <= r['w_mean'] <= r['w_max'], (r['w_min'], r['w_mean'], r['w_max'])
+    yield 'dividend >= 0', r['div'] >= 0, r['div']
+    yield 'steps == 480', r['steps'] == 480, r['steps']
+    yield 'mean wealth > 0', r['w_mean'] > 0, r['w_mean']
+    for k in KEYS:
+        yield f'has key {k}', k in r, ''
 
-print(f'Testing {len(systems)} systems × {len(seeds)} seeds = {len(systems)*len(seeds)} runs')
-print(f'Invariants: money conservation, non-negative balances, Gini∈[0,1], ordering\n')
 
-for sys_name in systems:
-    if sys_name not in SYSTEM_CONFIGS:
-        print(f'  Unknown system: {sys_name}'); continue
-    cfg = SYSTEM_CONFIGS[sys_name]
-    
-    for seed in seeds:
-        pop = gen_population(seed)
-        r = run_phase4(*copy.deepcopy(pop), seed, cfg)
-        
-        # Invariant 1: All wealth from the model is non-negative aggregate
-        check(f'{sys_name} s{seed}: total wealth >= 0', r['wealth'] >= 0)
-        
-        # Invariant 2: Gini in [0, 1]
-        check(f'{sys_name} s{seed}: Gini in [0,1]', 0 <= r['gini'] <= 1,
-              f'gini={r["gini"]:.4f}')
-        
-        # Invariant 3: Min ≤ Mean ≤ Max
-        check(f'{sys_name} s{seed}: min ≤ mean ≤ max',
-              r['w_min'] <= r['w_mean'] <= r['w_max'],
-              f'{r["w_min"]:.0f} ≤ {r["w_mean"]:.0f} ≤ {r["w_max"]:.0f}')
-        
-        # Invariant 4: Dividend is non-negative
-        check(f'{sys_name} s{seed}: Dividend >= 0', r['div'] >= 0, f'div={r["div"]:.2f}')
-        
-        # Invariant 5: Steps is correct
-        check(f'{sys_name} s{seed}: steps == 480', r['steps'] == 480, f'steps={r["steps"]}')
-        
-        # Invariant 6: Mean wealth is positive
-        check(f'{sys_name} s{seed}: mean wealth > 0', r['w_mean'] > 0, f'${r["w_mean"]:,.0f}')
-        
-        # Invariant 7: Result dict has all required keys
-        for k in ['name', 'wealth', 'gini', 'w_mean', 'w_min', 'w_max', 'div', 'steps']:
-            check(f'{sys_name} s{seed}: has key {k}', k in r)
+def phase8_only(r):
+    yield 'run completed', r['completed'] and r['run_error'] is None, r['run_error']
+    yield 'money conserved each step', r['flow_violations'] == 0, (r['flow_violations'], r['flow_residual_max'])
+    sh = r['shadow_ledger']
+    yield 'shadow ledger agrees', sh['drift_steps'] == 0 and sh['conservation_fail_steps'] == 0, sh
+    yield 'every household flow classified', not r['unclassified_flows'], r['unclassified_flows']
+    yield 'headline finite', math.isfinite(r['median_net_income']), r['median_net_income']
+    for k in ('gini_market_income', 'gini_post_fiscal_income', 'gini_final_income',
+              'harm_uncompensated_share', 'poverty_share', 'net_worth_top1_share'):
+        yield f'{k} in [0,1]', 0 <= r[k] <= 1, r[k]
 
-print(f'\n{"="*60}')
-print(f'  {PASS}/{TOTAL_INV} invariants passed  {"✅ ALL OK" if FAIL==0 else f"❌ {FAIL} FAILED"}')
-print(f'{"="*60}')
-sys.exit(0 if FAIL == 0 else 1)
+
+def job(a):
+    phase, system, seed = a
+    logging.disable(logging.CRITICAL)
+    if phase == 4:
+        r = p4.run_phase4(*copy.deepcopy(p4.gen_population(seed)), seed, p4.SYSTEM_CONFIGS[system])
+        checks = list(common(r))
+    else:
+        r = p8.run_phase8(*p8.gen_population(seed), seed, p8.PHASE8_CONFIGS[system])
+        checks = list(common(r)) + list(phase8_only(r))
+        if system in ('LS_Full', 'US_Style'):
+            again = p8.run_phase8(*p8.gen_population(seed), seed, p8.PHASE8_CONFIGS[system])
+            checks.append(('same seed, same result', repr(r) == repr(again), ''))
+    return a, [(n, bool(ok), str(d)) for n, ok, d in checks]
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--system')
+    ap.add_argument('--seed', type=int)
+    ap.add_argument('--jobs', type=int, default=3)
+    a = ap.parse_args(argv)
+    seeds = [a.seed] if a.seed is not None else [42, 43, 44]
+    jobs = [(ph, s, sd) for ph, cfgs in ((8, p8.PHASE8_CONFIGS), (4, p4.SYSTEM_CONFIGS))
+            for s in cfgs if a.system in (None, s) for sd in seeds]
+    if not jobs:
+        print(f'Unknown system: {a.system}')
+        return 1
+    total = failed = 0
+    with mp.Pool(a.jobs) as pool:
+        for (ph, s, sd), checks in pool.imap(job, jobs, chunksize=1):
+            for name, ok, detail in checks:
+                total += 1
+                if not ok:
+                    failed += 1
+                    print(f'  FAIL Phase {ph} {s} seed {sd}: {name} {detail}')
+    print(f'{total - failed}/{total} invariants passed over {len(jobs)} runs')
+    return 1 if failed else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -96,7 +96,7 @@ def analyze_file(filepath: str) -> bool:
         return True
 
 def main():
-    critique_dir = r"/mnt/c/Users/reese/OneDrive/Desktop/AI/The Liability State/4_Critiques_and_Risks"
+    critique_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "4_Critiques_and_Risks")
     logging.info("--- Liability State Final Systemic Audit ---")
     
     all_pass = True

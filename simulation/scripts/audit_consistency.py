@@ -7,7 +7,7 @@ import os
 import sys
 import re
 
-SPEC_DIR = "/mnt/c/Users/reese/OneDrive/Desktop/AI/The Liability State/simulation/specs"
+SPEC_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "specs")
 PASS = 0
 FAIL = 0
 

@@ -885,6 +885,7 @@ def apply_super_wealthy(config, rng, workers, retirees, businesses, bal, step, s
             initial_cash = w.get('cash', 50000)
             boost = initial_cash * mult
             bal[wid] = bal.get(wid, 0) + boost
+            bal['sys'] = bal.get('sys', 0) - boost  # D48: every payment has a payer
             total_boost += boost
             w['_super_wealthy'] = True
         _log.info("Super-wealthy initial boost: ${:>,.0f} to {} workers".format(total_boost, n_super))
@@ -951,7 +952,7 @@ def apply_real_trade(config, rng, workers, retirees, businesses, bal, step, step
     # Assign sectors on step 1 (random thirds)
     if step == 1:
         for i, w in enumerate(workers):
-            sector_idx = (i * 7 + hash(w['id']) % 100) % 3  # Deterministic
+            sector_idx = (i * 7 + sum(w['id'].encode()) % 100) % 3  # Deterministic
             w['_trade_sector'] = ['export', 'neutral', 'import'][sector_idx]
 
     # Sectoral wage effects
@@ -1063,6 +1064,7 @@ def apply_power_law_wealth(config, rng, workers, retirees, businesses, bal, step
 
         if premium > 0:
             bal[wid] = bal.get(wid, 0) + premium
+            bal['sys'] = bal.get('sys', 0) - premium  # D48: paid by sys, like all other capital income
             total_premium += premium
             n_tail += 1
 
@@ -1327,6 +1329,7 @@ def apply_structural_gap(config, rng, workers, retirees, businesses, bal, step, 
                 wid = w['id']
                 current_cash = bal.get(wid, w.get('cash', 50000))
                 bal[wid] = current_cash * multipliers[gi]
+                bal['sys'] = bal.get('sys', 0) + current_cash - bal[wid]  # D48
             assigned += n_in_group
 
         _log.info("Structural gap: %d groups, multipliers=%s", n_groups, multipliers)
@@ -1429,6 +1432,7 @@ def apply_forced_reinvestment(config, rng, workers, retirees, businesses, bal, s
         effective_investment = reinvestment * (1.0 + boost)
         b['capital'] = capital + effective_investment
         bal[bid] = cash - reinvestment
+        bal['sys'] = bal.get('sys', 0) + reinvestment  # D48: paid to the producers of the capital goods
 
         total_reinvested += reinvestment
         total_new_capital += effective_investment
@@ -1476,8 +1480,33 @@ MECHANISM_ORDER = [
 ]
 
 
+# The config key that switches each mechanism on.
+_PRIMARY_KEY = {
+    'public_goods': 'use_public_goods',
+    'inflation': 'inflation_rate',
+    'bankruptcy': 'bankruptcy_threshold',
+    'forced_savings_ext': 'cpf_liquidity_trap',
+    'endogenous_tfp': 'endogenous_tfp',
+    'gov_service_productivity': 'gov_service_productivity',
+    'occupational_mobility': 'mobility_cost',
+    'wage_competition': 'wage_competition',
+    'capital_ownership': 'capital_ownership_share',
+    'olg': 'use_olg',
+    'housing_market': 'use_housing_market',
+    'international_trade': 'use_international_trade',
+    'proper_olg': 'use_proper_olg',
+    'super_wealthy': 'use_super_wealthy',
+    'real_trade': 'use_real_trade',
+    'power_law_wealth': 'use_power_law_wealth',
+    'immigrant_wedge': 'use_immigrant_labor',
+    'inheritance_conc': 'inheritance_flow_fraction',
+    'structural_gap': 'use_structural_gap',
+    'forced_reinvestment': 'forced_reinvestment',
+}
+
+
 def apply_missing_mechanisms(config, rng, workers, retirees, businesses,
-                              bal, land_values, step, step_metrics):
+                              bal, land_values, step, step_metrics, observer=None):
     """Apply all enabled missing mechanisms in order. Returns combined metrics dict.
     
     Input validation: checks config is dict, rng has RandomState interface,
@@ -1507,32 +1536,8 @@ def apply_missing_mechanisms(config, rng, workers, retirees, businesses,
     
     combined = {}
     for name, func in MECHANISM_ORDER:
-        # Check if this mechanism has any config keys set
-        mech_prefix = name.split('_')[0]
-        has_config = any(k.startswith(mech_prefix) for k in config if isinstance(k, str))
-        # Or check if the mechanism's primary boolean toggle is True
-        primary_key = {
-            'public_goods': 'use_public_goods',
-            'inflation': 'inflation_rate',
-            'bankruptcy': 'bankruptcy_threshold',
-            'forced_savings_ext': 'cpf_liquidity_trap',
-            'endogenous_tfp': 'endogenous_tfp',
-            'gov_service_productivity': 'gov_service_productivity',
-            'occupational_mobility': 'mobility_cost',
-            'wage_competition': 'wage_competition',
-            'capital_ownership': 'capital_ownership_share',
-            'olg': 'use_olg',
-            'housing_market': 'use_housing_market',
-            'international_trade': 'use_international_trade',
-            'proper_olg': 'use_proper_olg',
-            'super_wealthy': 'use_super_wealthy',
-            'real_trade': 'use_real_trade',
-            'power_law_wealth': 'use_power_law_wealth',
-            'immigrant_wedge': 'use_immigrant_labor',
-            'inheritance_conc': 'inheritance_flow_fraction',
-            'structural_gap': 'use_structural_gap',
-            'forced_reinvestment': 'forced_reinvestment',
-        }.get(name, '')
+        # Check if the mechanism's primary boolean toggle is True
+        primary_key = _PRIMARY_KEY.get(name, '')
         
         if primary_key:
             val = config.get(primary_key, 0)
@@ -1543,9 +1548,12 @@ def apply_missing_mechanisms(config, rng, workers, retirees, businesses,
                 if val == 0:
                     continue
         
+        before = dict(bal) if observer is not None else None
         try:
             result = func(config, rng, workers, retirees, businesses,
                          bal, step, step_metrics)
+            if observer is not None:
+                observer(name, before, bal)
             if result:
                 combined[name] = result
                 if step % 60 == 0:  # Log every 5 years

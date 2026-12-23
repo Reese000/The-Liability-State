@@ -509,3 +509,39 @@ Why (a): D25 measured the cost of choosing `sys`. At money 1000 `net_worth` fall
 Known bias, not fixed: while converted cash sits in `sys`, `net_worth` (which excludes `sys`) is understated. Option (b) would remove that bias and is the first item in the D29 account model.
 
 Reverse: set `LOAN_CAPITAL_LEGACY = True` (`comparison_phase8.py:154`) to restore the old path, or change the counterparty argument at `:414` to a new account. Option (b) needs the entity added first.
+
+## D43: the headline metric is `median_net_income`; `wealth` stays as a side column (2026-12-23, branch cloud/liability-sim-20261223)
+
+**Problem.** `wealth` is the sum of every cash balance, including the fixed $500M `sys` account. Money is conserved, so the sum cannot change: 507,568,627.5184 with standard deviation 0.0 over 50 draws for both LS_Full and US_Style. Where it did differ between systems, the difference was money created or destroyed by four mechanisms (D48).
+
+**Chosen.** `median_net_income`: the median adult's yearly income in the last ten simulated years, from wages, capital, transfers and dividends, after every tax and after harm that nobody compensated. Adults are workers and retirees. `simulation/household_metrics.py` records every household cash flow by class and changes no result. An unknown flow tag is listed in `unclassified_flows`, and the invariant test fails if that list is not empty.
+
+**Also reported.** Median net worth, output per adult, uncompensated harm, four income Ginis (market, disposable, post-fiscal, final), wealth shares, share of adults in poverty. `median_final_income` adds an equal share of the tax revenue that the model collects and then never spends on anybody.
+
+**First version was wrong.** The Harberger land market pays through its own ledger, so land tax was missing and the land-tax systems looked untaxed (LS_Full income 43,983, fourth of 13). With the tax recorded it is 37,028, eighth of 13 (one seed). Both figures come from the model before the later fixes on this branch.
+
+**Reverse.** Remove the `hh` calls in `comparison_phase6.py` and `comparison_phase8.py`.
+
+## D44: injuries happen whether or not anyone is insured or the court works (2026-12-23)
+
+Earlier an injury existed only if a court award was paid, so a system with weak courts seemed to have few injuries. Injuries are now drawn first and at the same rate in every system. What differs is how much of the harm is paid for. This adds random draws, so every seeded result changed slightly.
+
+## D45: a run that stops early says so (2026-12-23)
+
+The step loop caught any exception, logged it and returned a normal-looking result with `steps` set to the full length. Results now carry `completed` and `run_error`, and `steps` is the number of steps that ran.
+
+## D46: the AC-2 band is applied to an income Gini; the band is unchanged (2026-12-23)
+
+The band [0.30, 0.48] in `simulation/specs/VALIDATION_FRAMEWORK.md` 7.4.2 is defined on income after taxes and transfers. `validate_montecarlo.py` applied it to a Gini of worker cash balances. It now uses `gini_post_fiscal_income`, and prints the count on the old basis beside it. A draw is kept only if both systems are inside.
+
+Result with the model as it was on this commit, 50 paired draws: Phase 6 keeps 42 (the 8 excluded are LS_Full); Phase 8 keeps 0 (US_Style is above the band in all 50, at 0.534 to 0.594; LS_Full is inside in all 50, at 0.470 to 0.478). On the old basis: Phase 6 keeps 0, Phase 8 keeps 45. AC-2 stays open for Phase 8.
+
+## D47: the four externality keys are read by Phase 7 only (2026-12-23)
+
+`run_phase6` ignores `liquidity_trap_elasticity` and the three keys next to it, so `test_phase6_externalities.py` compared a run with itself, and one of its checks ended in `or True`. The test now calls `run_phase7`, and that check now requires a different result.
+
+## D48: every mechanism has a payer; money is conserved in all 13 systems (2026-12-23)
+
+`flow_violations` was reported but never tested. Four mechanisms wrote one balance with no counterparty: `power_law_wealth` created $17.8M for US_Style over a run, `super_wealthy` created $1.2M for Laissez_Faire, `forced_reinvestment` destroyed $13.0M (Laissez_Faire), $18.5M (Harberger_Georgist) and $6.0M (China), and `structural_gap` destroyed up to $0.4M (seed 42). Each now pays from or to `sys`, the account that already pays wages and returns (same choice as D33). `test_invariants.py` fails on any unexplained balance change in any system.
+
+**Not changed.** Household results are the same. The mechanisms still favour whoever they favour; only the accounting is closed.

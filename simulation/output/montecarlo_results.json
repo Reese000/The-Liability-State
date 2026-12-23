@@ -1,710 +1,1453 @@
 {
-  "metadata": {
-    "n_samples": 50,
-    "seed": 42,
-    "steps": 120,
-    "n_params_varied": 25,
-    "varying_params": [
-      "lvt_rate",
-      "income_tax_rate",
-      "corp_tax_rate",
-      "welfare_rate",
-      "union_premium",
-      "cpf_rate",
-      "wage_ratio_cap",
-      "vat_rate",
-      "corruption_level",
-      "income_effect_labor",
-      "admin_overhead",
-      "economies_of_scale",
-      "monopoly_markup_max",
-      "banking_multiplier",
-      "interest_rate",
-      "inheritance_rate",
-      "enforcement_quality",
-      "detection_probability_base",
-      "information_asymmetry",
-      "harberger_buyer_frequency",
-      "harberger_learning_rate",
-      "agricultural_lvt_rate",
-      "minimum_wage",
-      "constitutional_amendment_rate",
-      "bank_initial_reserve"
-    ],
-    "elapsed_seconds": 4.5
-  },
-  "systems": {
-    "LS_Full": {
-      "wealth": {
-        "mean": 507568627.5184,
-        "ci_95_low": 507568627.5184,
-        "ci_95_high": 507568627.5184,
-        "std": 0.0,
-        "n": 50
-      },
+  "phase6": {
+    "all_draws": {
       "gini": {
-        "mean": 0.2552,
-        "ci_95_low": 0.2417,
-        "ci_95_high": 0.2687,
-        "std": 0.0487,
-        "n": 50
+        "ls_better": 0,
+        "ls_mean": 0.2204,
+        "ls_std": 0.0326,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.1228,
+        "us_std": 0.0137
+      },
+      "gini_market_income": {
+        "ls_better": 35,
+        "ls_mean": 0.3898,
+        "ls_std": 0.0003,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.3891,
+        "us_std": 0.0077
+      },
+      "gini_post_fiscal_income": {
+        "ls_better": 0,
+        "ls_mean": 0.4411,
+        "ls_std": 0.0332,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.3769,
+        "us_std": 0.0103
+      },
+      "harm_uncompensated_share": {
+        "ls_better": 50,
+        "ls_mean": 0.065,
+        "ls_std": 0.0452,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.188,
+        "us_std": 0.0576
+      },
+      "median_net_income": {
+        "ls_better": 50,
+        "ls_mean": 36775.3703,
+        "ls_std": 11643.7707,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 29953.3577,
+        "us_std": 8995.4143
+      },
+      "median_net_worth": {
+        "ls_better": 50,
+        "ls_mean": 556711.9996,
+        "ls_std": 121883.4288,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 461354.2526,
+        "us_std": 91206.8643
       },
       "net_worth": {
-        "mean": 43127064.1748,
-        "ci_95_low": 41131683.6891,
-        "ci_95_high": 45122444.6605,
-        "std": 7198709.5534,
-        "n": 50
+        "ls_better": 50,
+        "ls_mean": 44454130.5212,
+        "ls_std": 6563031.802,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 39918249.3516,
+        "us_std": 5591905.1688
+      },
+      "output_per_adult": {
+        "ls_better": 0,
+        "ls_mean": 547.7516,
+        "ls_std": 20.9707,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 581.3797,
+        "us_std": 31.5404
+      },
+      "wealth": {
+        "ls_better": 22,
+        "ls_mean": 507568627.5184,
+        "ls_std": 0.0,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 507568627.5184,
+        "us_std": 0.0
       },
       "wellbeing": {
-        "mean": 0.8846,
-        "ci_95_low": 0.883,
-        "ci_95_high": 0.8862,
-        "std": 0.0058,
-        "n": 50
+        "ls_better": 49,
+        "ls_mean": 0.8887,
+        "ls_std": 0.0039,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.8723,
+        "us_std": 0.0089
       }
     },
-    "US_Style": {
-      "wealth": {
-        "mean": 507568627.5184,
-        "ci_95_low": 507568627.5184,
-        "ci_95_high": 507568627.5184,
-        "std": 0.0,
-        "n": 50
+    "metadata": {
+      "band_metric": "gini_post_fiscal_income",
+      "band_metric_range": {
+        "LS_Full": {
+          "max": 0.5163,
+          "median": 0.4329,
+          "min": 0.3844
+        },
+        "US_Style": {
+          "max": 0.3899,
+          "median": 0.3789,
+          "min": 0.3399
+        }
       },
-      "gini": {
-        "mean": 0.1233,
-        "ci_95_low": 0.1181,
-        "ci_95_high": 0.1284,
-        "std": 0.0185,
-        "n": 50
+      "filter_failures_by_system": {
+        "LS_Full": 8,
+        "US_Style": 0
       },
-      "net_worth": {
-        "mean": 40657348.2618,
-        "ci_95_low": 39173029.9162,
-        "ci_95_high": 42141666.6074,
-        "std": 5354956.9776,
-        "n": 50
+      "gini_band": [
+        0.3,
+        0.48
+      ],
+      "n_draws_excluded": 8,
+      "n_draws_kept": 42,
+      "n_draws_kept_on_old_cash_basis": 0,
+      "n_failed_runs": 0,
+      "n_params_varied": 25,
+      "n_samples": 50,
+      "phase": 6,
+      "seed": 42,
+      "steps": 120,
+      "varying_params": [
+        "lvt_rate",
+        "income_tax_rate",
+        "corp_tax_rate",
+        "welfare_rate",
+        "union_premium",
+        "cpf_rate",
+        "wage_ratio_cap",
+        "vat_rate",
+        "corruption_level",
+        "income_effect_labor",
+        "admin_overhead",
+        "economies_of_scale",
+        "monopoly_markup_max",
+        "banking_multiplier",
+        "interest_rate",
+        "inheritance_rate",
+        "enforcement_quality",
+        "detection_probability_base",
+        "information_asymmetry",
+        "harberger_buyer_frequency",
+        "harberger_learning_rate",
+        "agricultural_lvt_rate",
+        "minimum_wage",
+        "constitutional_amendment_rate",
+        "bank_initial_reserve"
+      ]
+    },
+    "prob_LS_Full_better": {
+      "gini": 0.0,
+      "gini_market_income": 0.7381,
+      "gini_post_fiscal_income": 0.0,
+      "harm_uncompensated_share": 1.0,
+      "median_net_income": 1.0,
+      "median_net_worth": 1.0,
+      "net_worth": 1.0,
+      "output_per_adult": 0.0,
+      "wealth": 0.4524,
+      "wellbeing": 1.0
+    },
+    "samples": {
+      "LS_Full": [
+        {
+          "gini": 0.1994,
+          "gini_market_income": 0.39053731026521143,
+          "gini_post_fiscal_income": 0.4115580259648204,
+          "harm_uncompensated_share": 0.10594349097186884,
+          "median_net_income": 58236.39193179094,
+          "median_net_worth": 737422.9880310947,
+          "net_worth": 54503023.74,
+          "output_per_adult": 524.8544988766168,
+          "wealth": 507568627.51836836,
+          "wellbeing": 0.8914
+        },
+        {
+          "gini": 0.2099,
+          "gini_market_income": 0.38983175362510103,
+          "gini_post_fiscal_income": 0.4390582212020997,
+          "harm_uncompensated_share": 0.029273405440517375,
+          "median_net_income": 24702.52152391236,
+          "median_net_worth": 416683.55742538394,
+          "net_worth": 36681521.46,
+          "output_per_adult": 541.1475411118294,
+          "wealth": 507568627.5183774,
+          "wellbeing": 0.8912
+        },
+        {
+          "gini": 0.1959,
+          "gini_market_income": 0.3895524102742087,
+          "gini_post_fiscal_income": 0.41181139064399197,
+          "harm_uncompensated_share": 0.015891306815045247,
+          "median_net_income": 53382.227980334355,
+          "median_net_worth": 745107.2884835566,
+          "net_worth": 54457432.34,
+          "output_per_adult": 545.2568152822447,
+          "wealth": 507568627.51838535,
+          "wellbeing": 0.8898
+        },
+        {
+          "gini": 0.1596,
+          "gini_market_income": 0.3897125065373408,
+          "gini_post_fiscal_income": 0.38436450305165426,
+          "harm_uncompensated_share": 0.07151671910227975,
+          "median_net_income": 54180.11695459315,
+          "median_net_worth": 746904.4204790463,
+          "net_worth": 54455915.92,
+          "output_per_adult": 571.1987864407178,
+          "wealth": 507568627.51834273,
+          "wellbeing": 0.8968
+        },
+        {
+          "gini": 0.1983,
+          "gini_market_income": 0.389493139854342,
+          "gini_post_fiscal_income": 0.411072132079767,
+          "harm_uncompensated_share": 0.10531485477833225,
+          "median_net_income": 59163.07043383556,
+          "median_net_worth": 779202.6514093797,
+          "net_worth": 55930861.54,
+          "output_per_adult": 514.5090120165563,
+          "wealth": 507568627.5183773,
+          "wellbeing": 0.8893
+        },
+        {
+          "gini": 0.2162,
+          "gini_market_income": 0.38955241027429377,
+          "gini_post_fiscal_income": 0.4240234209310716,
+          "harm_uncompensated_share": 0.015891306815045247,
+          "median_net_income": 45261.323056377856,
+          "median_net_worth": 671547.7298712649,
+          "net_worth": 50511600.12,
+          "output_per_adult": 515.6645648268719,
+          "wealth": 507568627.5183726,
+          "wellbeing": 0.8886
+        },
+        {
+          "gini": 0.2077,
+          "gini_market_income": 0.38955241027426735,
+          "gini_post_fiscal_income": 0.4302261951903126,
+          "harm_uncompensated_share": 0.05333995359767807,
+          "median_net_income": 42738.172133092936,
+          "median_net_worth": 633543.5307871134,
+          "net_worth": 48324978.09,
+          "output_per_adult": 515.1989022204808,
+          "wealth": 507568627.51839745,
+          "wellbeing": 0.8886
+        },
+        {
+          "gini": 0.213,
+          "gini_market_income": 0.3895524102743726,
+          "gini_post_fiscal_income": 0.42238912598763356,
+          "harm_uncompensated_share": 0.059347773741651344,
+          "median_net_income": 46197.319012547756,
+          "median_net_worth": 657783.9716926889,
+          "net_worth": 49114865.36,
+          "output_per_adult": 593.672145518947,
+          "wealth": 507568627.51835483,
+          "wellbeing": 0.8873
+        },
+        {
+          "gini": 0.2252,
+          "gini_market_income": 0.38955241027415566,
+          "gini_post_fiscal_income": 0.43905207315697625,
+          "harm_uncompensated_share": 0.10527975614127028,
+          "median_net_income": 37413.72606250488,
+          "median_net_worth": 566593.8677771005,
+          "net_worth": 44960445.75,
+          "output_per_adult": 537.7598427660982,
+          "wealth": 507568627.5184023,
+          "wellbeing": 0.8879
+        },
+        {
+          "gini": 0.2242,
+          "gini_market_income": 0.3894931398541912,
+          "gini_post_fiscal_income": 0.4265683288095632,
+          "harm_uncompensated_share": 0.06340365443723273,
+          "median_net_income": 46132.281821408666,
+          "median_net_worth": 681105.8054785862,
+          "net_worth": 50491533.85,
+          "output_per_adult": 536.798275246684,
+          "wealth": 507568627.518368,
+          "wellbeing": 0.8873
+        },
+        {
+          "gini": 0.2003,
+          "gini_market_income": 0.389552410274163,
+          "gini_post_fiscal_income": 0.4216026512217057,
+          "harm_uncompensated_share": 0.11525524195295822,
+          "median_net_income": 51001.393464778856,
+          "median_net_worth": 728871.4600715182,
+          "net_worth": 53802871.2,
+          "output_per_adult": 513.0396466892128,
+          "wealth": 507568627.51841515,
+          "wellbeing": 0.8898
+        },
+        {
+          "gini": 0.2289,
+          "gini_market_income": 0.38949313985426515,
+          "gini_post_fiscal_income": 0.43544126021687224,
+          "harm_uncompensated_share": 0.02927096720859712,
+          "median_net_income": 39045.49363674609,
+          "median_net_worth": 572961.7153834548,
+          "net_worth": 45347907.57,
+          "output_per_adult": 533.3250846193188,
+          "wealth": 507568627.51836395,
+          "wellbeing": 0.886
+        },
+        {
+          "gini": 0.2216,
+          "gini_market_income": 0.3898067730761283,
+          "gini_post_fiscal_income": 0.45106637799089344,
+          "harm_uncompensated_share": 0.07601758205141396,
+          "median_net_income": 24635.33281232751,
+          "median_net_worth": 422644.3036852622,
+          "net_worth": 37045744.19,
+          "output_per_adult": 569.0043170929222,
+          "wealth": 507568627.5184055,
+          "wellbeing": 0.889
+        },
+        {
+          "gini": 0.2116,
+          "gini_market_income": 0.38949313985431133,
+          "gini_post_fiscal_income": 0.42393787489633694,
+          "harm_uncompensated_share": 0.06735600497569705,
+          "median_net_income": 50803.97457799215,
+          "median_net_worth": 726078.7584971241,
+          "net_worth": 53240323.75,
+          "output_per_adult": 565.5742160909593,
+          "wealth": 507568627.51839346,
+          "wellbeing": 0.8899
+        },
+        {
+          "gini": 0.1824,
+          "gini_market_income": 0.3900713205180517,
+          "gini_post_fiscal_income": 0.40070900280664246,
+          "harm_uncompensated_share": 0.13868433576036832,
+          "median_net_income": 54436.32894126652,
+          "median_net_worth": 709611.6083954119,
+          "net_worth": 54151385.74,
+          "output_per_adult": 523.2032191440784,
+          "wealth": 507568627.5183831,
+          "wellbeing": 0.8929
+        },
+        {
+          "gini": 0.1725,
+          "gini_market_income": 0.3900531298767842,
+          "gini_post_fiscal_income": 0.3994102279937015,
+          "harm_uncompensated_share": 0.015891306815045247,
+          "median_net_income": 48214.57910841839,
+          "median_net_worth": 644290.0440386003,
+          "net_worth": 50114279.45,
+          "output_per_adult": 553.8766083378955,
+          "wealth": 507568627.51838106,
+          "wellbeing": 0.8947
+        },
+        {
+          "gini": 0.1894,
+          "gini_market_income": 0.3895524102743202,
+          "gini_post_fiscal_income": 0.41654301781791325,
+          "harm_uncompensated_share": 0.029210864952794235,
+          "median_net_income": 56958.85943300383,
+          "median_net_worth": 773841.9602671517,
+          "net_worth": 55595522.67,
+          "output_per_adult": 555.3770057577224,
+          "wealth": 507568627.5183563,
+          "wellbeing": 0.8919
+        },
+        {
+          "gini": 0.2401,
+          "gini_market_income": 0.38955241027438414,
+          "gini_post_fiscal_income": 0.4774295767882595,
+          "harm_uncompensated_share": 0.015891306815045247,
+          "median_net_income": 25795.095747753014,
+          "median_net_worth": 449010.740739379,
+          "net_worth": 38958178.15,
+          "output_per_adult": 529.649963902057,
+          "wealth": 507568627.51838493,
+          "wellbeing": 0.8861
+        },
+        {
+          "gini": 0.2478,
+          "gini_market_income": 0.38955241027437926,
+          "gini_post_fiscal_income": 0.47349833260613683,
+          "harm_uncompensated_share": 0.112682527337161,
+          "median_net_income": 27950.62176625425,
+          "median_net_worth": 464393.60328404524,
+          "net_worth": 38938498.53,
+          "output_per_adult": 559.2263587357905,
+          "wealth": 507568627.51839,
+          "wellbeing": 0.8865
+        },
+        {
+          "gini": 0.2394,
+          "gini_market_income": 0.3895524102741723,
+          "gini_post_fiscal_income": 0.4603199647295706,
+          "harm_uncompensated_share": 0.02800000600154151,
+          "median_net_income": 29903.07529431521,
+          "median_net_worth": 475499.8861613618,
+          "net_worth": 40821035.19,
+          "output_per_adult": 573.7391622338987,
+          "wealth": 507568627.5183998,
+          "wellbeing": 0.8874
+        },
+        {
+          "gini": 0.1777,
+          "gini_market_income": 0.38986931985051654,
+          "gini_post_fiscal_income": 0.40883097939242163,
+          "harm_uncompensated_share": 0.10554480790771681,
+          "median_net_income": 27911.1552375109,
+          "median_net_worth": 438420.154356285,
+          "net_worth": 37941411.98,
+          "output_per_adult": 550.2280862075047,
+          "wealth": 507568627.5183972,
+          "wellbeing": 0.8949
+        },
+        {
+          "gini": 0.2181,
+          "gini_market_income": 0.3901180391956538,
+          "gini_post_fiscal_income": 0.42802972053494925,
+          "harm_uncompensated_share": 0.015925330117004144,
+          "median_net_income": 39735.645237942204,
+          "median_net_worth": 578017.3566293961,
+          "net_worth": 45706257.86,
+          "output_per_adult": 577.847682907291,
+          "wealth": 507568627.518385,
+          "wellbeing": 0.8893
+        },
+        {
+          "gini": 0.1672,
+          "gini_market_income": 0.3897888951460817,
+          "gini_post_fiscal_income": 0.3939172472252137,
+          "harm_uncompensated_share": 0.05333995359767807,
+          "median_net_income": 35996.02080218533,
+          "median_net_worth": 514938.8101417137,
+          "net_worth": 42342007.75,
+          "output_per_adult": 530.4460439630963,
+          "wealth": 507568627.5183736,
+          "wellbeing": 0.8956
+        },
+        {
+          "gini": 0.2257,
+          "gini_market_income": 0.3904151961282205,
+          "gini_post_fiscal_income": 0.44934028886629185,
+          "harm_uncompensated_share": 0.17685081238945888,
+          "median_net_income": 30824.37851956533,
+          "median_net_worth": 532947.5619061748,
+          "net_worth": 42253731.28,
+          "output_per_adult": 549.542068755101,
+          "wealth": 507568627.5183867,
+          "wellbeing": 0.8861
+        },
+        {
+          "gini": 0.2102,
+          "gini_market_income": 0.39052483043844766,
+          "gini_post_fiscal_income": 0.4303234373462692,
+          "harm_uncompensated_share": 0.015891306815045247,
+          "median_net_income": 38246.95707431533,
+          "median_net_worth": 568248.9697847723,
+          "net_worth": 45020371.67,
+          "output_per_adult": 521.7756040093747,
+          "wealth": 507568627.51839733,
+          "wellbeing": 0.8904
+        },
+        {
+          "gini": 0.2037,
+          "gini_market_income": 0.3901389762054144,
+          "gini_post_fiscal_income": 0.4217884941824821,
+          "harm_uncompensated_share": 0.02893794836207353,
+          "median_net_income": 48749.76209751192,
+          "median_net_worth": 660591.2327739835,
+          "net_worth": 49902042.43,
+          "output_per_adult": 547.7871442839194,
+          "wealth": 507568627.5183924,
+          "wellbeing": 0.8914
+        },
+        {
+          "gini": 0.244,
+          "gini_market_income": 0.3894931398543586,
+          "gini_post_fiscal_income": 0.463774647190627,
+          "harm_uncompensated_share": 0.061322611418308415,
+          "median_net_income": 30220.78019120962,
+          "median_net_worth": 502508.4546570135,
+          "net_worth": 41317627.91,
+          "output_per_adult": 542.4299442011661,
+          "wealth": 507568627.51838964,
+          "wellbeing": 0.8864
+        },
+        {
+          "gini": 0.2292,
+          "gini_market_income": 0.38955241027424337,
+          "gini_post_fiscal_income": 0.4460136297693511,
+          "harm_uncompensated_share": 0.02836888888642397,
+          "median_net_income": 32693.36047947134,
+          "median_net_worth": 517527.52071959985,
+          "net_worth": 42655316.62,
+          "output_per_adult": 539.5572287429197,
+          "wealth": 507568627.5183757,
+          "wellbeing": 0.8865
+        },
+        {
+          "gini": 0.2168,
+          "gini_market_income": 0.38955241027417586,
+          "gini_post_fiscal_income": 0.4302071019462863,
+          "harm_uncompensated_share": 0.11727283328080729,
+          "median_net_income": 44742.56822681078,
+          "median_net_worth": 624663.0931848768,
+          "net_worth": 48558923.26,
+          "output_per_adult": 524.244588609713,
+          "wealth": 507568627.51838285,
+          "wellbeing": 0.8897
+        },
+        {
+          "gini": 0.2261,
+          "gini_market_income": 0.38955241027413345,
+          "gini_post_fiscal_income": 0.4571915504868098,
+          "harm_uncompensated_share": 0.059523663802952265,
+          "median_net_income": 29155.63378449088,
+          "median_net_worth": 477368.98305470665,
+          "net_worth": 40961983.63,
+          "output_per_adult": 563.8218952546025,
+          "wealth": 507568627.5183828,
+          "wellbeing": 0.887
+        },
+        {
+          "gini": 0.1984,
+          "gini_market_income": 0.390861914392582,
+          "gini_post_fiscal_income": 0.4423724936514877,
+          "harm_uncompensated_share": 0.07279581754462683,
+          "median_net_income": 22174.160270737168,
+          "median_net_worth": 403327.50831176195,
+          "net_worth": 35895641.97,
+          "output_per_adult": 540.7875473208707,
+          "wealth": 507568627.5183728,
+          "wellbeing": 0.8918
+        },
+        {
+          "gini": 0.2373,
+          "gini_market_income": 0.38955241027427645,
+          "gini_post_fiscal_income": 0.44952740287950155,
+          "harm_uncompensated_share": 0.027940186038498793,
+          "median_net_income": 35151.01089414858,
+          "median_net_worth": 547451.6574859787,
+          "net_worth": 44319977.76,
+          "output_per_adult": 585.3848237113793,
+          "wealth": 507568627.5183931,
+          "wellbeing": 0.8874
+        },
+        {
+          "gini": 0.1873,
+          "gini_market_income": 0.3902588824380506,
+          "gini_post_fiscal_income": 0.41432759282520304,
+          "harm_uncompensated_share": 0.0596511040198483,
+          "median_net_income": 41413.61589697353,
+          "median_net_worth": 580006.3762263044,
+          "net_worth": 45938991.1,
+          "output_per_adult": 545.7750350892713,
+          "wealth": 507568627.5183661,
+          "wellbeing": 0.8924
+        },
+        {
+          "gini": 0.2353,
+          "gini_market_income": 0.38955241027412946,
+          "gini_post_fiscal_income": 0.4648554233641755,
+          "harm_uncompensated_share": 0.027940186038498793,
+          "median_net_income": 28595.447405770545,
+          "median_net_worth": 470510.9677352982,
+          "net_worth": 40624967.08,
+          "output_per_adult": 565.2631619787603,
+          "wealth": 507568627.51838696,
+          "wellbeing": 0.887
+        },
+        {
+          "gini": 0.1945,
+          "gini_market_income": 0.39034756914829827,
+          "gini_post_fiscal_income": 0.4173871871037209,
+          "harm_uncompensated_share": 0.15181437339526593,
+          "median_net_income": 44866.01931692713,
+          "median_net_worth": 652958.5316300502,
+          "net_worth": 50154685.62,
+          "output_per_adult": 568.4632906518076,
+          "wealth": 507568627.51836175,
+          "wellbeing": 0.8925
+        },
+        {
+          "gini": 0.1676,
+          "gini_market_income": 0.38974582078831244,
+          "gini_post_fiscal_income": 0.38713686127436886,
+          "harm_uncompensated_share": 0.11727283328080729,
+          "median_net_income": 47308.792906620976,
+          "median_net_worth": 667075.6947776484,
+          "net_worth": 49788895.11,
+          "output_per_adult": 521.8500748055118,
+          "wealth": 507568627.51839215,
+          "wellbeing": 0.8954
+        },
+        {
+          "gini": 0.2238,
+          "gini_market_income": 0.389493139854326,
+          "gini_post_fiscal_income": 0.43942017687602797,
+          "harm_uncompensated_share": 0.10370271515514884,
+          "median_net_income": 38715.802034484295,
+          "median_net_worth": 589000.8320102477,
+          "net_worth": 46548644.58,
+          "output_per_adult": 555.3164234837026,
+          "wealth": 507568627.5183874,
+          "wellbeing": 0.8887
+        },
+        {
+          "gini": 0.2073,
+          "gini_market_income": 0.38955241027419873,
+          "gini_post_fiscal_income": 0.42526975708740533,
+          "harm_uncompensated_share": 0.035310685917632756,
+          "median_net_income": 45023.81559993063,
+          "median_net_worth": 669426.100258267,
+          "net_worth": 50315231.63,
+          "output_per_adult": 548.6597965195301,
+          "wealth": 507568627.51838315,
+          "wellbeing": 0.8887
+        },
+        {
+          "gini": 0.1851,
+          "gini_market_income": 0.3898440436462991,
+          "gini_post_fiscal_income": 0.40992570295670405,
+          "harm_uncompensated_share": 0.02893794836207353,
+          "median_net_income": 24660.878178449755,
+          "median_net_worth": 399808.3425043097,
+          "net_worth": 35269328.95,
+          "output_per_adult": 577.5723044056,
+          "wealth": 507568627.5184145,
+          "wellbeing": 0.8935
+        },
+        {
+          "gini": 0.2347,
+          "gini_market_income": 0.38949313985424605,
+          "gini_post_fiscal_income": 0.43994595012549276,
+          "harm_uncompensated_share": 0.01664820413307233,
+          "median_net_income": 38681.9540184248,
+          "median_net_worth": 590481.751717618,
+          "net_worth": 46240326.8,
+          "output_per_adult": 537.5146700588977,
+          "wealth": 507568627.5183774,
+          "wellbeing": 0.8877
+        },
+        {
+          "gini": 0.2101,
+          "gini_market_income": 0.39018929192118845,
+          "gini_post_fiscal_income": 0.4270039851929188,
+          "harm_uncompensated_share": 0.15770853972859344,
+          "median_net_income": 34608.08301797544,
+          "median_net_worth": 535042.9419800388,
+          "net_worth": 43456146.11,
+          "output_per_adult": 576.1857746309579,
+          "wealth": 507568627.5183664,
+          "wellbeing": 0.891
+        },
+        {
+          "gini": 0.2311,
+          "gini_market_income": 0.3901040978504393,
+          "gini_post_fiscal_income": 0.4518966057141769,
+          "harm_uncompensated_share": 0.059523663802952265,
+          "median_net_income": 25978.24946309121,
+          "median_net_worth": 439032.9745186303,
+          "net_worth": 38212365.26,
+          "output_per_adult": 569.4399525191634,
+          "wealth": 507568627.51835364,
+          "wellbeing": 0.8882
+        }
+      ],
+      "US_Style": [
+        {
+          "gini": 0.134,
+          "gini_market_income": 0.39448181640468416,
+          "gini_post_fiscal_income": 0.3896329161089167,
+          "harm_uncompensated_share": 0.23618317260325328,
+          "median_net_income": 44307.07471026296,
+          "median_net_worth": 646183.688596782,
+          "net_worth": 49966440.68,
+          "output_per_adult": 546.5329206370659,
+          "wealth": 507568627.5183889,
+          "wellbeing": 0.8823
+        },
+        {
+          "gini": 0.1066,
+          "gini_market_income": 0.37615456507959655,
+          "gini_post_fiscal_income": 0.36520918456091356,
+          "harm_uncompensated_share": 0.21987396304313367,
+          "median_net_income": 20054.84647332385,
+          "median_net_worth": 389828.5036027102,
+          "net_worth": 34493647.96,
+          "output_per_adult": 568.5176596936224,
+          "wealth": 507568627.5183879,
+          "wellbeing": 0.8779
+        },
+        {
+          "gini": 0.1359,
+          "gini_market_income": 0.3915881145466522,
+          "gini_post_fiscal_income": 0.37506004937287085,
+          "harm_uncompensated_share": 0.08315246877109561,
+          "median_net_income": 43682.01690494037,
+          "median_net_worth": 591682.6225198025,
+          "net_worth": 47442921.04,
+          "output_per_adult": 583.505704155695,
+          "wealth": 507568627.5184103,
+          "wellbeing": 0.8704
+        },
+        {
+          "gini": 0.1241,
+          "gini_market_income": 0.39220264750018385,
+          "gini_post_fiscal_income": 0.3821263599703044,
+          "harm_uncompensated_share": 0.21111098102147385,
+          "median_net_income": 45613.667279879955,
+          "median_net_worth": 643880.2721792561,
+          "net_worth": 50768337.05,
+          "output_per_adult": 611.8686955951391,
+          "wealth": 507568627.51839083,
+          "wellbeing": 0.8833
+        },
+        {
+          "gini": 0.1254,
+          "gini_market_income": 0.3928823667889205,
+          "gini_post_fiscal_income": 0.375678753101792,
+          "harm_uncompensated_share": 0.18647916270229292,
+          "median_net_income": 42956.127855138046,
+          "median_net_worth": 556272.7435799727,
+          "net_worth": 45520588.75,
+          "output_per_adult": 527.2846273210619,
+          "wealth": 507568627.51836985,
+          "wellbeing": 0.8599
+        },
+        {
+          "gini": 0.1482,
+          "gini_market_income": 0.39237002655158704,
+          "gini_post_fiscal_income": 0.37521568276970596,
+          "harm_uncompensated_share": 0.039113052200209775,
+          "median_net_income": 37066.065147677,
+          "median_net_worth": 531162.7047256931,
+          "net_worth": 44026029.59,
+          "output_per_adult": 529.1335118175667,
+          "wealth": 507568627.51840365,
+          "wellbeing": 0.8688
+        },
+        {
+          "gini": 0.1196,
+          "gini_market_income": 0.392940515819713,
+          "gini_post_fiscal_income": 0.3775961058783852,
+          "harm_uncompensated_share": 0.26198171735417564,
+          "median_net_income": 33926.737882615955,
+          "median_net_worth": 451170.20225241856,
+          "net_worth": 40706427.55,
+          "output_per_adult": 528.3884516473413,
+          "wealth": 507568627.51839614,
+          "wellbeing": 0.8627
+        },
+        {
+          "gini": 0.1468,
+          "gini_market_income": 0.39469357246595216,
+          "gini_post_fiscal_income": 0.3885776471773448,
+          "harm_uncompensated_share": 0.14597526543750883,
+          "median_net_income": 36244.18132537003,
+          "median_net_worth": 552529.9987397494,
+          "net_worth": 45143087.26,
+          "output_per_adult": 648.947316400586,
+          "wealth": 507568627.51838386,
+          "wellbeing": 0.8813
+        },
+        {
+          "gini": 0.1366,
+          "gini_market_income": 0.3919846604585533,
+          "gini_post_fiscal_income": 0.38543148396499594,
+          "harm_uncompensated_share": 0.18919678352917013,
+          "median_net_income": 31786.30344803201,
+          "median_net_worth": 498285.52665668883,
+          "net_worth": 42179582.55,
+          "output_per_adult": 572.621166975134,
+          "wealth": 507568627.5183547,
+          "wellbeing": 0.884
+        },
+        {
+          "gini": 0.1405,
+          "gini_market_income": 0.39282519303682406,
+          "gini_post_fiscal_income": 0.38578019065373237,
+          "harm_uncompensated_share": 0.2742747535040352,
+          "median_net_income": 39233.323292786066,
+          "median_net_worth": 551812.7084526387,
+          "net_worth": 45407891.22,
+          "output_per_adult": 568.5813794629132,
+          "wealth": 507568627.51835304,
+          "wellbeing": 0.8745
+        },
+        {
+          "gini": 0.1311,
+          "gini_market_income": 0.391973432190198,
+          "gini_post_fiscal_income": 0.3858256156729658,
+          "harm_uncompensated_share": 0.17849942619623826,
+          "median_net_income": 43991.17326150865,
+          "median_net_worth": 643008.7682806992,
+          "net_worth": 49583667.77,
+          "output_per_adult": 531.2096328912803,
+          "wealth": 507568627.5183782,
+          "wellbeing": 0.8835
+        },
+        {
+          "gini": 0.1365,
+          "gini_market_income": 0.39347181800638875,
+          "gini_post_fiscal_income": 0.38775628570838405,
+          "harm_uncompensated_share": 0.1612366254031894,
+          "median_net_income": 32387.005399405025,
+          "median_net_worth": 462328.0006890766,
+          "net_worth": 41750562.85,
+          "output_per_adult": 559.3920311037595,
+          "wealth": 507568627.5183887,
+          "wellbeing": 0.8789
+        },
+        {
+          "gini": 0.1183,
+          "gini_market_income": 0.39165267999749087,
+          "gini_post_fiscal_income": 0.3814035279930994,
+          "harm_uncompensated_share": 0.26198171735417564,
+          "median_net_income": 21010.006437278527,
+          "median_net_worth": 392659.8430221181,
+          "net_worth": 35494075.4,
+          "output_per_adult": 607.0173644881884,
+          "wealth": 507568627.5183822,
+          "wellbeing": 0.8851
+        },
+        {
+          "gini": 0.1299,
+          "gini_market_income": 0.39376130440031964,
+          "gini_post_fiscal_income": 0.38462835039276877,
+          "harm_uncompensated_share": 0.1505731942295775,
+          "median_net_income": 41739.40957630484,
+          "median_net_worth": 598297.5937645487,
+          "net_worth": 48327170.04,
+          "output_per_adult": 611.4382996030225,
+          "wealth": 507568627.5183578,
+          "wellbeing": 0.8801
+        },
+        {
+          "gini": 0.1361,
+          "gini_market_income": 0.39108765042298343,
+          "gini_post_fiscal_income": 0.3678471123359579,
+          "harm_uncompensated_share": 0.207300444300745,
+          "median_net_income": 42753.36805323877,
+          "median_net_worth": 581723.5472553113,
+          "net_worth": 46420943.99,
+          "output_per_adult": 549.4546170788142,
+          "wealth": 507568627.51839554,
+          "wellbeing": 0.8635
+        },
+        {
+          "gini": 0.1193,
+          "gini_market_income": 0.39362135560724476,
+          "gini_post_fiscal_income": 0.3815961492857718,
+          "harm_uncompensated_share": 0.14794425104031916,
+          "median_net_income": 37503.541714402396,
+          "median_net_worth": 522708.1435399719,
+          "net_worth": 45005979.61,
+          "output_per_adult": 585.4124991659176,
+          "wealth": 507568627.5183756,
+          "wellbeing": 0.8761
+        },
+        {
+          "gini": 0.1228,
+          "gini_market_income": 0.39414053445529396,
+          "gini_post_fiscal_income": 0.3899000229174918,
+          "harm_uncompensated_share": 0.19662869625036872,
+          "median_net_income": 45840.462994570626,
+          "median_net_worth": 663826.4992480446,
+          "net_worth": 51438575.73,
+          "output_per_adult": 596.373750834606,
+          "wealth": 507568627.5183676,
+          "wellbeing": 0.8876
+        },
+        {
+          "gini": 0.1028,
+          "gini_market_income": 0.38800613794340966,
+          "gini_post_fiscal_income": 0.3746101534017052,
+          "harm_uncompensated_share": 0.11906749680316575,
+          "median_net_income": 21676.101157305635,
+          "median_net_worth": 395805.7013088857,
+          "net_worth": 35866856.22,
+          "output_per_adult": 551.5101503378628,
+          "wealth": 507568627.5183649,
+          "wellbeing": 0.8786
+        },
+        {
+          "gini": 0.1133,
+          "gini_market_income": 0.3797929724475022,
+          "gini_post_fiscal_income": 0.37451849323264885,
+          "harm_uncompensated_share": 0.23618317260325328,
+          "median_net_income": 22413.52072527556,
+          "median_net_worth": 401711.89756079874,
+          "net_worth": 36255722.43,
+          "output_per_adult": 592.8288403151922,
+          "wealth": 507568627.51838374,
+          "wellbeing": 0.8817
+        },
+        {
+          "gini": 0.1233,
+          "gini_market_income": 0.3906663520556579,
+          "gini_post_fiscal_income": 0.3654657436443951,
+          "harm_uncompensated_share": 0.12833726478693208,
+          "median_net_income": 24643.619087867803,
+          "median_net_worth": 400313.8466116238,
+          "net_worth": 35524115.24,
+          "output_per_adult": 617.1169431981654,
+          "wealth": 507568627.5183719,
+          "wellbeing": 0.8606
+        },
+        {
+          "gini": 0.1242,
+          "gini_market_income": 0.3895926733850126,
+          "gini_post_fiscal_income": 0.3738380853737404,
+          "harm_uncompensated_share": 0.1743599165067241,
+          "median_net_income": 21114.776717332985,
+          "median_net_worth": 400351.45955636876,
+          "net_worth": 35005607.52,
+          "output_per_adult": 584.4351460265786,
+          "wealth": 507568627.5183612,
+          "wellbeing": 0.8725
+        },
+        {
+          "gini": 0.1342,
+          "gini_market_income": 0.39226696250184845,
+          "gini_post_fiscal_income": 0.37911244689287327,
+          "harm_uncompensated_share": 0.13829220848492718,
+          "median_net_income": 32027.645795859207,
+          "median_net_worth": 438933.32614961243,
+          "net_worth": 40630279.11,
+          "output_per_adult": 625.0065681533991,
+          "wealth": 507568627.51839936,
+          "wellbeing": 0.8696
+        },
+        {
+          "gini": 0.1214,
+          "gini_market_income": 0.38720971431993445,
+          "gini_post_fiscal_income": 0.36898921164495846,
+          "harm_uncompensated_share": 0.19109166288854773,
+          "median_net_income": 26791.82471713768,
+          "median_net_worth": 408863.62908695044,
+          "net_worth": 36708629.65,
+          "output_per_adult": 559.0562469578522,
+          "wealth": 507568627.51843643,
+          "wellbeing": 0.8584
+        },
+        {
+          "gini": 0.1107,
+          "gini_market_income": 0.3848066722853334,
+          "gini_post_fiscal_income": 0.37451930069703576,
+          "harm_uncompensated_share": 0.24001358056025612,
+          "median_net_income": 25826.674331074944,
+          "median_net_worth": 404231.8111744412,
+          "net_worth": 36148435.81,
+          "output_per_adult": 592.8465651040163,
+          "wealth": 507568627.51838934,
+          "wellbeing": 0.8612
+        },
+        {
+          "gini": 0.1259,
+          "gini_market_income": 0.3940747961825297,
+          "gini_post_fiscal_income": 0.3849371119516585,
+          "harm_uncompensated_share": 0.05183200944499011,
+          "median_net_income": 30161.112015085244,
+          "median_net_worth": 439568.1645075686,
+          "net_worth": 39583110.65,
+          "output_per_adult": 538.9111745095714,
+          "wealth": 507568627.51835847,
+          "wellbeing": 0.8691
+        },
+        {
+          "gini": 0.119,
+          "gini_market_income": 0.3936638996850237,
+          "gini_post_fiscal_income": 0.38544978126147633,
+          "harm_uncompensated_share": 0.19662869625036872,
+          "median_net_income": 38394.56896512265,
+          "median_net_worth": 563014.1944944095,
+          "net_worth": 46574392.52,
+          "output_per_adult": 576.1338592452117,
+          "wealth": 507568627.5184159,
+          "wellbeing": 0.8854
+        },
+        {
+          "gini": 0.106,
+          "gini_market_income": 0.3741187481751105,
+          "gini_post_fiscal_income": 0.3487087268480178,
+          "harm_uncompensated_share": 0.16201349467516668,
+          "median_net_income": 23653.081283533975,
+          "median_net_worth": 403524.705869993,
+          "net_worth": 35789634.27,
+          "output_per_adult": 579.8864871860222,
+          "wealth": 507568627.5183685,
+          "wellbeing": 0.8598
+        },
+        {
+          "gini": 0.117,
+          "gini_market_income": 0.3810678522952957,
+          "gini_post_fiscal_income": 0.3710853593469834,
+          "harm_uncompensated_share": 0.16304018763145667,
+          "median_net_income": 26920.68609912957,
+          "median_net_worth": 411658.9294970731,
+          "net_worth": 37109137.51,
+          "output_per_adult": 567.3617740832431,
+          "wealth": 507568627.518365,
+          "wellbeing": 0.8637
+        },
+        {
+          "gini": 0.1415,
+          "gini_market_income": 0.3924722037657331,
+          "gini_post_fiscal_income": 0.38514293461039717,
+          "harm_uncompensated_share": 0.19930573361102233,
+          "median_net_income": 36215.52734804694,
+          "median_net_worth": 526103.2478317783,
+          "net_worth": 44195529.01,
+          "output_per_adult": 547.7592581578995,
+          "wealth": 507568627.5183946,
+          "wellbeing": 0.877
+        },
+        {
+          "gini": 0.1113,
+          "gini_market_income": 0.3918824465330377,
+          "gini_post_fiscal_income": 0.3747160126504143,
+          "harm_uncompensated_share": 0.22346326720136434,
+          "median_net_income": 24806.236804232838,
+          "median_net_worth": 407877.9750715756,
+          "net_worth": 36141188.41,
+          "output_per_adult": 611.7732981641403,
+          "wealth": 507568627.51843107,
+          "wellbeing": 0.8655
+        },
+        {
+          "gini": 0.0831,
+          "gini_market_income": 0.3502607863817455,
+          "gini_post_fiscal_income": 0.3398993191323034,
+          "harm_uncompensated_share": 0.21111098102147385,
+          "median_net_income": 18931.049584724286,
+          "median_net_worth": 348902.98872342845,
+          "net_worth": 33114761.69,
+          "output_per_adult": 569.1862680261476,
+          "wealth": 507568627.51831686,
+          "wellbeing": 0.87
+        },
+        {
+          "gini": 0.1287,
+          "gini_market_income": 0.3934035398217839,
+          "gini_post_fiscal_income": 0.3858173714150166,
+          "harm_uncompensated_share": 0.1612366254031894,
+          "median_net_income": 29692.249311202228,
+          "median_net_worth": 425351.1291414916,
+          "net_worth": 39068776.76,
+          "output_per_adult": 637.6261576196582,
+          "wealth": 507568627.5183675,
+          "wellbeing": 0.8686
+        },
+        {
+          "gini": 0.1193,
+          "gini_market_income": 0.3923475821010669,
+          "gini_post_fiscal_income": 0.3879222463094878,
+          "harm_uncompensated_share": 0.22346326720136434,
+          "median_net_income": 32930.23410677847,
+          "median_net_worth": 499348.4418342184,
+          "net_worth": 43184435.91,
+          "output_per_adult": 582.0198718314124,
+          "wealth": 507568627.5183774,
+          "wellbeing": 0.8854
+        },
+        {
+          "gini": 0.1159,
+          "gini_market_income": 0.3879541646407805,
+          "gini_post_fiscal_income": 0.37918656304256726,
+          "harm_uncompensated_share": 0.1619069728705026,
+          "median_net_income": 25139.80214506838,
+          "median_net_worth": 409769.67649816454,
+          "net_worth": 36525917.31,
+          "output_per_adult": 602.5265279447307,
+          "wealth": 507568627.51838547,
+          "wellbeing": 0.8708
+        },
+        {
+          "gini": 0.1228,
+          "gini_market_income": 0.39163204072222757,
+          "gini_post_fiscal_income": 0.37086568988990853,
+          "harm_uncompensated_share": 0.3019761970326994,
+          "median_net_income": 37006.20059362545,
+          "median_net_worth": 485143.3929757301,
+          "net_worth": 42126718.09,
+          "output_per_adult": 617.5864914534545,
+          "wealth": 507568627.51841116,
+          "wellbeing": 0.8611
+        },
+        {
+          "gini": 0.142,
+          "gini_market_income": 0.39236130176208084,
+          "gini_post_fiscal_income": 0.3799986957662893,
+          "harm_uncompensated_share": 0.19252748513174023,
+          "median_net_income": 37341.60235560552,
+          "median_net_worth": 515461.49012551445,
+          "net_worth": 43508995.65,
+          "output_per_adult": 539.0303277833901,
+          "wealth": 507568627.5184107,
+          "wellbeing": 0.8661
+        },
+        {
+          "gini": 0.1394,
+          "gini_market_income": 0.3933717469070923,
+          "gini_post_fiscal_income": 0.3791611021617025,
+          "harm_uncompensated_share": 0.20551706762606026,
+          "median_net_income": 31718.971316051473,
+          "median_net_worth": 465218.37049227464,
+          "net_worth": 40599548.41,
+          "output_per_adult": 595.4450087336004,
+          "wealth": 507568627.518406,
+          "wellbeing": 0.8674
+        },
+        {
+          "gini": 0.1287,
+          "gini_market_income": 0.3923728590175022,
+          "gini_post_fiscal_income": 0.3786269124788346,
+          "harm_uncompensated_share": 0.20991350713986112,
+          "median_net_income": 36579.79777552748,
+          "median_net_worth": 471687.61184171,
+          "net_worth": 41824508.46,
+          "output_per_adult": 580.6138851596463,
+          "wealth": 507568627.51841146,
+          "wellbeing": 0.8595
+        },
+        {
+          "gini": 0.1076,
+          "gini_market_income": 0.3940983523639561,
+          "gini_post_fiscal_income": 0.3850292040596097,
+          "harm_uncompensated_share": 0.15613827746033215,
+          "median_net_income": 18359.216437548886,
+          "median_net_worth": 347739.36048688996,
+          "net_worth": 32526887.91,
+          "output_per_adult": 624.7334215259569,
+          "wealth": 507568627.51838225,
+          "wellbeing": 0.8693
+        },
+        {
+          "gini": 0.1387,
+          "gini_market_income": 0.38973989295357137,
+          "gini_post_fiscal_income": 0.37560765832472764,
+          "harm_uncompensated_share": 0.08958391101342311,
+          "median_net_income": 32182.098694364664,
+          "median_net_worth": 456319.2047052318,
+          "net_worth": 40829967.87,
+          "output_per_adult": 564.0936801888079,
+          "wealth": 507568627.51839614,
+          "wellbeing": 0.8673
+        },
+        {
+          "gini": 0.1387,
+          "gini_market_income": 0.39210697442296594,
+          "gini_post_fiscal_income": 0.38511565035200723,
+          "harm_uncompensated_share": 0.3150330052994542,
+          "median_net_income": 30270.37080240369,
+          "median_net_worth": 479438.0389238372,
+          "net_worth": 41283783.46,
+          "output_per_adult": 626.5751616875244,
+          "wealth": 507568627.51837987,
+          "wellbeing": 0.8857
+        },
+        {
+          "gini": 0.1292,
+          "gini_market_income": 0.3897462246295351,
+          "gini_post_fiscal_income": 0.38320377899464075,
+          "harm_uncompensated_share": 0.22346326720136434,
+          "median_net_income": 21774.043229792187,
+          "median_net_worth": 397816.860505159,
+          "net_worth": 35034951.25,
+          "output_per_adult": 615.8670141819367,
+          "wealth": 507568627.5183969,
+          "wellbeing": 0.8723
+        }
+      ]
+    },
+    "systems": {
+      "LS_Full": {
+        "gini": {
+          "ci_95_high": 0.2167,
+          "ci_95_low": 0.2031,
+          "mean": 0.2099,
+          "n": 42,
+          "std": 0.0226
+        },
+        "gini_market_income": {
+          "ci_95_high": 0.3899,
+          "ci_95_low": 0.3897,
+          "mean": 0.3898,
+          "n": 42,
+          "std": 0.0004
+        },
+        "gini_post_fiscal_income": {
+          "ci_95_high": 0.4367,
+          "ci_95_low": 0.4232,
+          "mean": 0.43,
+          "n": 42,
+          "std": 0.0223
+        },
+        "harm_uncompensated_share": {
+          "ci_95_high": 0.0797,
+          "ci_95_low": 0.0525,
+          "mean": 0.0661,
+          "n": 42,
+          "std": 0.0449
+        },
+        "median_net_income": {
+          "ci_95_high": 42753.6879,
+          "ci_95_low": 36370.4072,
+          "mean": 39562.0475,
+          "n": 42,
+          "std": 10553.16
+        },
+        "median_net_worth": {
+          "ci_95_high": 618765.9425,
+          "ci_95_low": 550874.8056,
+          "mean": 584820.374,
+          "n": 42,
+          "std": 112241.0342
+        },
+        "net_worth": {
+          "ci_95_high": 47798466.5699,
+          "ci_95_low": 44147857.2858,
+          "mean": 45973161.9279,
+          "n": 42,
+          "std": 6035370.4495
+        },
+        "output_per_adult": {
+          "ci_95_high": 554.3565,
+          "ci_95_low": 541.4515,
+          "mean": 547.904,
+          "n": 42,
+          "std": 21.3353
+        },
+        "wealth": {
+          "ci_95_high": 507568627.5184,
+          "ci_95_low": 507568627.5184,
+          "mean": 507568627.5184,
+          "n": 42,
+          "std": 0.0
+        },
+        "wellbeing": {
+          "ci_95_high": 0.8907,
+          "ci_95_low": 0.889,
+          "mean": 0.8899,
+          "n": 42,
+          "std": 0.0029
+        }
       },
-      "wellbeing": {
-        "mean": 0.8716,
-        "ci_95_low": 0.8693,
-        "ci_95_high": 0.874,
-        "std": 0.0085,
-        "n": 50
+      "US_Style": {
+        "gini": {
+          "ci_95_high": 0.1292,
+          "ci_95_low": 0.1211,
+          "mean": 0.1252,
+          "n": 42,
+          "std": 0.0133
+        },
+        "gini_market_income": {
+          "ci_95_high": 0.3919,
+          "ci_95_low": 0.3872,
+          "mean": 0.3895,
+          "n": 42,
+          "std": 0.0078
+        },
+        "gini_post_fiscal_income": {
+          "ci_95_high": 0.3809,
+          "ci_95_low": 0.3748,
+          "mean": 0.3779,
+          "n": 42,
+          "std": 0.0101
+        },
+        "harm_uncompensated_share": {
+          "ci_95_high": 0.2043,
+          "ci_95_low": 0.1685,
+          "mean": 0.1864,
+          "n": 42,
+          "std": 0.0592
+        },
+        "median_net_income": {
+          "ci_95_high": 34549.622,
+          "ci_95_low": 29577.3457,
+          "mean": 32063.4839,
+          "n": 42,
+          "std": 8220.4167
+        },
+        "median_net_worth": {
+          "ci_95_high": 506647.8914,
+          "ci_95_low": 454376.7192,
+          "mean": 480512.3053,
+          "n": 42,
+          "std": 86417.3248
+        },
+        "net_worth": {
+          "ci_95_high": 42737488.8333,
+          "ci_95_low": 39588121.6505,
+          "mean": 41162805.2419,
+          "n": 42,
+          "std": 5206691.8561
+        },
+        "output_per_adult": {
+          "ci_95_high": 591.3341,
+          "ci_95_low": 571.7902,
+          "mean": 581.5621,
+          "n": 42,
+          "std": 32.3109
+        },
+        "wealth": {
+          "ci_95_high": 507568627.5184,
+          "ci_95_low": 507568627.5184,
+          "mean": 507568627.5184,
+          "n": 42,
+          "std": 0.0
+        },
+        "wellbeing": {
+          "ci_95_high": 0.8752,
+          "ci_95_low": 0.8698,
+          "mean": 0.8725,
+          "n": 42,
+          "std": 0.0089
+        }
       }
     }
   },
-  "prob_LS_Full_better": {
-    "wealth": 0.44,
-    "gini": 0.0,
-    "net_worth": 0.58,
-    "wellbeing": 0.86
-  },
-  "samples": {
-    "LS_Full": [
-      {
-        "wealth": 507568627.5183678,
-        "gini": 0.1976,
-        "net_worth": 54785635.81,
-        "wellbeing": 0.8915
+  "phase8": {
+    "all_draws": {
+      "gini": {
+        "ls_better": 50,
+        "ls_mean": 0.3102,
+        "ls_std": 0.0069,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.4426,
+        "us_std": 0.0221
       },
-      {
-        "wealth": 507568627.5183785,
-        "gini": 0.1867,
-        "net_worth": 55123609.55,
-        "wellbeing": 0.892
+      "gini_market_income": {
+        "ls_better": 50,
+        "ls_mean": 0.4717,
+        "ls_std": 0.0004,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.5885,
+        "us_std": 0.012
       },
-      {
-        "wealth": 507568627.5183754,
-        "gini": 0.2898,
-        "net_worth": 36430501.28,
-        "wellbeing": 0.881
+      "gini_post_fiscal_income": {
+        "ls_better": 50,
+        "ls_mean": 0.4742,
+        "ls_std": 0.0022,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.5755,
+        "us_std": 0.0141
       },
-      {
-        "wealth": 507568627.5183835,
-        "gini": 0.3106,
-        "net_worth": 38160663.14,
-        "wellbeing": 0.8783
+      "harm_uncompensated_share": {
+        "ls_better": 50,
+        "ls_mean": 0.0658,
+        "ls_std": 0.0449,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.2163,
+        "us_std": 0.0527
       },
-      {
-        "wealth": 507568627.5183914,
-        "gini": 0.2407,
-        "net_worth": 40319792.84,
-        "wellbeing": 0.8867
+      "median_net_income": {
+        "ls_better": 31,
+        "ls_mean": 32859.2964,
+        "ls_std": 10041.3068,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 31719.4778,
+        "us_std": 8749.6438
       },
-      {
-        "wealth": 507568627.51838493,
-        "gini": 0.2444,
-        "net_worth": 33670675.93,
-        "wellbeing": 0.8876
+      "median_net_worth": {
+        "ls_better": 42,
+        "ls_mean": 528416.682,
+        "ls_std": 101191.1811,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 453932.8385,
+        "us_std": 51139.6574
       },
-      {
-        "wealth": 507568627.51841414,
-        "gini": 0.3553,
-        "net_worth": 34105810.61,
-        "wellbeing": 0.873
+      "net_worth": {
+        "ls_better": 0,
+        "ls_mean": 51054425.1086,
+        "ls_std": 7895165.5034,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 58515042.3852,
+        "us_std": 11197389.9656
       },
-      {
-        "wealth": 507568627.51838,
-        "gini": 0.2641,
-        "net_worth": 49686237.78,
-        "wellbeing": 0.8821
+      "output_per_adult": {
+        "ls_better": 46,
+        "ls_mean": 14030.4622,
+        "ls_std": 645.2055,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 13909.8778,
+        "us_std": 624.3085
       },
-      {
-        "wealth": 507568627.51839185,
-        "gini": 0.1615,
-        "net_worth": 41314446.62,
-        "wellbeing": 0.8966
+      "wealth": {
+        "ls_better": 22,
+        "ls_mean": 507568627.5184,
+        "ls_std": 0.0,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 507568627.5183,
+        "us_std": 0.0009
       },
-      {
-        "wealth": 507568627.5183968,
-        "gini": 0.2279,
-        "net_worth": 48414433.96,
-        "wellbeing": 0.887
-      },
-      {
-        "wealth": 507568627.5183907,
-        "gini": 0.2926,
-        "net_worth": 39407272.45,
-        "wellbeing": 0.8791
-      },
-      {
-        "wealth": 507568627.51838577,
-        "gini": 0.2623,
-        "net_worth": 42217144.07,
-        "wellbeing": 0.883
-      },
-      {
-        "wealth": 507568627.51836467,
-        "gini": 0.226,
-        "net_worth": 51029908.03,
-        "wellbeing": 0.8868
-      },
-      {
-        "wealth": 507568627.51840377,
-        "gini": 0.2418,
-        "net_worth": 44028951.46,
-        "wellbeing": 0.8869
-      },
-      {
-        "wealth": 507568627.51839024,
-        "gini": 0.1764,
-        "net_worth": 37747544.43,
-        "wellbeing": 0.8946
-      },
-      {
-        "wealth": 507568627.5183824,
-        "gini": 0.2309,
-        "net_worth": 53223599.24,
-        "wellbeing": 0.8863
-      },
-      {
-        "wealth": 507568627.51839364,
-        "gini": 0.3151,
-        "net_worth": 39716428.58,
-        "wellbeing": 0.8774
-      },
-      {
-        "wealth": 507568627.5183819,
-        "gini": 0.253,
-        "net_worth": 40807237.65,
-        "wellbeing": 0.8851
-      },
-      {
-        "wealth": 507568627.5183949,
-        "gini": 0.3251,
-        "net_worth": 36383716.14,
-        "wellbeing": 0.8779
-      },
-      {
-        "wealth": 507568627.5183611,
-        "gini": 0.2274,
-        "net_worth": 53725652.58,
-        "wellbeing": 0.8859
-      },
-      {
-        "wealth": 507568627.5183527,
-        "gini": 0.3144,
-        "net_worth": 38665818.53,
-        "wellbeing": 0.877
-      },
-      {
-        "wealth": 507568627.51839185,
-        "gini": 0.2405,
-        "net_worth": 41150168.93,
-        "wellbeing": 0.8854
-      },
-      {
-        "wealth": 507568627.5183472,
-        "gini": 0.2821,
-        "net_worth": 40008362.92,
-        "wellbeing": 0.8817
-      },
-      {
-        "wealth": 507568627.51837885,
-        "gini": 0.2735,
-        "net_worth": 43845339.66,
-        "wellbeing": 0.881
-      },
-      {
-        "wealth": 507568627.5183949,
-        "gini": 0.2378,
-        "net_worth": 35105280.76,
-        "wellbeing": 0.8878
-      },
-      {
-        "wealth": 507568627.51839584,
-        "gini": 0.2986,
-        "net_worth": 40546705.49,
-        "wellbeing": 0.8797
-      },
-      {
-        "wealth": 507568627.518394,
-        "gini": 0.2322,
-        "net_worth": 56338897.61,
-        "wellbeing": 0.8863
-      },
-      {
-        "wealth": 507568627.518376,
-        "gini": 0.2391,
-        "net_worth": 42663099.75,
-        "wellbeing": 0.8863
-      },
-      {
-        "wealth": 507568627.518372,
-        "gini": 0.2106,
-        "net_worth": 52382364.75,
-        "wellbeing": 0.8884
-      },
-      {
-        "wealth": 507568627.5183791,
-        "gini": 0.2076,
-        "net_worth": 44681384.05,
-        "wellbeing": 0.8915
-      },
-      {
-        "wealth": 507568627.5183888,
-        "gini": 0.3392,
-        "net_worth": 35302173.33,
-        "wellbeing": 0.8745
-      },
-      {
-        "wealth": 507568627.5183808,
-        "gini": 0.2837,
-        "net_worth": 47398464.16,
-        "wellbeing": 0.8805
-      },
-      {
-        "wealth": 507568627.51838535,
-        "gini": 0.3258,
-        "net_worth": 37501400.61,
-        "wellbeing": 0.8761
-      },
-      {
-        "wealth": 507568627.51838416,
-        "gini": 0.3389,
-        "net_worth": 34044741.01,
-        "wellbeing": 0.8753
-      },
-      {
-        "wealth": 507568627.51839936,
-        "gini": 0.2007,
-        "net_worth": 53739200.04,
-        "wellbeing": 0.8914
-      },
-      {
-        "wealth": 507568627.5183533,
-        "gini": 0.3309,
-        "net_worth": 33728555.61,
-        "wellbeing": 0.877
-      },
-      {
-        "wealth": 507568627.5183668,
-        "gini": 0.1822,
-        "net_worth": 32731499.26,
-        "wellbeing": 0.8941
-      },
-      {
-        "wealth": 507568627.51837176,
-        "gini": 0.297,
-        "net_worth": 37600751.69,
-        "wellbeing": 0.8803
-      },
-      {
-        "wealth": 507568627.5184155,
-        "gini": 0.2518,
-        "net_worth": 41483769.86,
-        "wellbeing": 0.886
-      },
-      {
-        "wealth": 507568627.5183431,
-        "gini": 0.3138,
-        "net_worth": 35315512.47,
-        "wellbeing": 0.8782
-      },
-      {
-        "wealth": 507568627.51839787,
-        "gini": 0.2086,
-        "net_worth": 54900715.27,
-        "wellbeing": 0.8898
-      },
-      {
-        "wealth": 507568627.518362,
-        "gini": 0.197,
-        "net_worth": 54834091.78,
-        "wellbeing": 0.8919
-      },
-      {
-        "wealth": 507568627.5183826,
-        "gini": 0.2197,
-        "net_worth": 36093675.31,
-        "wellbeing": 0.8896
-      },
-      {
-        "wealth": 507568627.51838773,
-        "gini": 0.2496,
-        "net_worth": 46311896.58,
-        "wellbeing": 0.8842
-      },
-      {
-        "wealth": 507568627.5183855,
-        "gini": 0.1845,
-        "net_worth": 40358177.84,
-        "wellbeing": 0.8934
-      },
-      {
-        "wealth": 507568627.51840174,
-        "gini": 0.2945,
-        "net_worth": 39293780.29,
-        "wellbeing": 0.8798
-      },
-      {
-        "wealth": 507568627.5183593,
-        "gini": 0.2626,
-        "net_worth": 37096119.12,
-        "wellbeing": 0.8851
-      },
-      {
-        "wealth": 507568627.51838356,
-        "gini": 0.2415,
-        "net_worth": 53494729.79,
-        "wellbeing": 0.8856
-      },
-      {
-        "wealth": 507568627.5183885,
-        "gini": 0.2338,
-        "net_worth": 49470912.25,
-        "wellbeing": 0.886
-      },
-      {
-        "wealth": 507568627.51837945,
-        "gini": 0.2395,
-        "net_worth": 49966357.87,
-        "wellbeing": 0.8865
+      "wellbeing": {
+        "ls_better": 50,
+        "ls_mean": 0.8797,
+        "ls_std": 0.0015,
+        "pairs": 50,
+        "ties": 0,
+        "us_mean": 0.8403,
+        "us_std": 0.0087
       }
-    ],
-    "US_Style": [
-      {
-        "wealth": 507568627.51843804,
-        "gini": 0.1221,
-        "net_worth": 37253713.4,
-        "wellbeing": 0.8695
+    },
+    "metadata": {
+      "band_metric": "gini_post_fiscal_income",
+      "band_metric_range": {
+        "LS_Full": {
+          "max": 0.4783,
+          "median": 0.4735,
+          "min": 0.47
+        },
+        "US_Style": {
+          "max": 0.5942,
+          "median": 0.5784,
+          "min": 0.5342
+        }
       },
-      {
-        "wealth": 507568627.51837516,
-        "gini": 0.1199,
-        "net_worth": 42376043.63,
-        "wellbeing": 0.8673
+      "filter_failures_by_system": {
+        "LS_Full": 0,
+        "US_Style": 50
       },
-      {
-        "wealth": 507568627.5183779,
-        "gini": 0.1326,
-        "net_worth": 43675322.91,
-        "wellbeing": 0.8835
-      },
-      {
-        "wealth": 507568627.518392,
-        "gini": 0.1302,
-        "net_worth": 43063194.64,
-        "wellbeing": 0.8706
-      },
-      {
-        "wealth": 507568627.5183964,
-        "gini": 0.1412,
-        "net_worth": 39346892.22,
-        "wellbeing": 0.8636
-      },
-      {
-        "wealth": 507568627.5183948,
-        "gini": 0.1496,
-        "net_worth": 44790165.34,
-        "wellbeing": 0.8572
-      },
-      {
-        "wealth": 507568627.5183924,
-        "gini": 0.133,
-        "net_worth": 39524352.91,
-        "wellbeing": 0.8801
-      },
-      {
-        "wealth": 507568627.51839703,
-        "gini": 0.1159,
-        "net_worth": 42150245.25,
-        "wellbeing": 0.8682
-      },
-      {
-        "wealth": 507568627.51839304,
-        "gini": 0.1554,
-        "net_worth": 49128260.01,
-        "wellbeing": 0.8775
-      },
-      {
-        "wealth": 507568627.5183934,
-        "gini": 0.1034,
-        "net_worth": 34226382.33,
-        "wellbeing": 0.8839
-      },
-      {
-        "wealth": 507568627.5183926,
-        "gini": 0.1367,
-        "net_worth": 42246188.71,
-        "wellbeing": 0.866
-      },
-      {
-        "wealth": 507568627.5183791,
-        "gini": 0.1445,
-        "net_worth": 42561562.68,
-        "wellbeing": 0.8621
-      },
-      {
-        "wealth": 507568627.518409,
-        "gini": 0.0947,
-        "net_worth": 32744110.74,
-        "wellbeing": 0.8821
-      },
-      {
-        "wealth": 507568627.51831406,
-        "gini": 0.1013,
-        "net_worth": 32806745.13,
-        "wellbeing": 0.8622
-      },
-      {
-        "wealth": 507568627.5183578,
-        "gini": 0.1293,
-        "net_worth": 41551047.44,
-        "wellbeing": 0.8648
-      },
-      {
-        "wealth": 507568627.51838005,
-        "gini": 0.1168,
-        "net_worth": 45805599.59,
-        "wellbeing": 0.8779
-      },
-      {
-        "wealth": 507568627.51835644,
-        "gini": 0.1468,
-        "net_worth": 47779288.79,
-        "wellbeing": 0.8845
-      },
-      {
-        "wealth": 507568627.51838505,
-        "gini": 0.0963,
-        "net_worth": 35131160.16,
-        "wellbeing": 0.877
-      },
-      {
-        "wealth": 507568627.5183515,
-        "gini": 0.1225,
-        "net_worth": 41023475.62,
-        "wellbeing": 0.8649
-      },
-      {
-        "wealth": 507568627.518375,
-        "gini": 0.1431,
-        "net_worth": 49727130.08,
-        "wellbeing": 0.8851
-      },
-      {
-        "wealth": 507568627.5184129,
-        "gini": 0.12,
-        "net_worth": 36873095.52,
-        "wellbeing": 0.8613
-      },
-      {
-        "wealth": 507568627.51841336,
-        "gini": 0.1294,
-        "net_worth": 45962139.43,
-        "wellbeing": 0.87
-      },
-      {
-        "wealth": 507568627.5183705,
-        "gini": 0.1314,
-        "net_worth": 39569273.81,
-        "wellbeing": 0.8745
-      },
-      {
-        "wealth": 507568627.5183582,
-        "gini": 0.1174,
-        "net_worth": 42922095.06,
-        "wellbeing": 0.8595
-      },
-      {
-        "wealth": 507568627.51838565,
-        "gini": 0.1577,
-        "net_worth": 50670223.58,
-        "wellbeing": 0.8829
-      },
-      {
-        "wealth": 507568627.5183902,
-        "gini": 0.1224,
-        "net_worth": 38504011.38,
-        "wellbeing": 0.8813
-      },
-      {
-        "wealth": 507568627.5184555,
-        "gini": 0.0786,
-        "net_worth": 31680843.86,
-        "wellbeing": 0.8634
-      },
-      {
-        "wealth": 507568627.518381,
-        "gini": 0.1021,
-        "net_worth": 30927500.85,
-        "wellbeing": 0.8661
-      },
-      {
-        "wealth": 507568627.5184024,
-        "gini": 0.1405,
-        "net_worth": 44345405.03,
-        "wellbeing": 0.8647
-      },
-      {
-        "wealth": 507568627.5184132,
-        "gini": 0.1421,
-        "net_worth": 44484468.44,
-        "wellbeing": 0.8791
-      },
-      {
-        "wealth": 507568627.51837504,
-        "gini": 0.1159,
-        "net_worth": 33811285.55,
-        "wellbeing": 0.8751
-      },
-      {
-        "wealth": 507568627.5184219,
-        "gini": 0.1195,
-        "net_worth": 46794765.5,
-        "wellbeing": 0.8628
-      },
-      {
-        "wealth": 507568627.51837707,
-        "gini": 0.1216,
-        "net_worth": 43614644.38,
-        "wellbeing": 0.8747
-      },
-      {
-        "wealth": 507568627.51838464,
-        "gini": 0.1378,
-        "net_worth": 36329547.48,
-        "wellbeing": 0.8854
-      },
-      {
-        "wealth": 507568627.5183603,
-        "gini": 0.0926,
-        "net_worth": 34827066.47,
-        "wellbeing": 0.8738
-      },
-      {
-        "wealth": 507568627.51837873,
-        "gini": 0.1407,
-        "net_worth": 49247802.32,
-        "wellbeing": 0.8725
-      },
-      {
-        "wealth": 507568627.5183624,
-        "gini": 0.1199,
-        "net_worth": 36458508.29,
-        "wellbeing": 0.8686
-      },
-      {
-        "wealth": 507568627.5183916,
-        "gini": 0.1189,
-        "net_worth": 40949781.17,
-        "wellbeing": 0.8603
-      },
-      {
-        "wealth": 507568627.51838416,
-        "gini": 0.1303,
-        "net_worth": 40454586.25,
-        "wellbeing": 0.8573
-      },
-      {
-        "wealth": 507568627.5183877,
-        "gini": 0.1091,
-        "net_worth": 41436445.55,
-        "wellbeing": 0.886
-      },
-      {
-        "wealth": 507568627.5183981,
-        "gini": 0.1151,
-        "net_worth": 40177319.76,
-        "wellbeing": 0.8612
-      },
-      {
-        "wealth": 507568627.51838326,
-        "gini": 0.1148,
-        "net_worth": 33881850.52,
-        "wellbeing": 0.8639
-      },
-      {
-        "wealth": 507568627.51838064,
-        "gini": 0.1404,
-        "net_worth": 43284125.47,
-        "wellbeing": 0.8746
-      },
-      {
-        "wealth": 507568627.518417,
-        "gini": 0.1065,
-        "net_worth": 37636394.94,
-        "wellbeing": 0.8792
-      },
-      {
-        "wealth": 507568627.51833475,
-        "gini": 0.0782,
-        "net_worth": 32849123.51,
-        "wellbeing": 0.8708
-      },
-      {
-        "wealth": 507568627.51836854,
-        "gini": 0.1323,
-        "net_worth": 45576537.15,
-        "wellbeing": 0.8759
-      },
-      {
-        "wealth": 507568627.5184002,
-        "gini": 0.1282,
-        "net_worth": 49803087.41,
-        "wellbeing": 0.8775
-      },
-      {
-        "wealth": 507568627.5183804,
-        "gini": 0.1385,
-        "net_worth": 39998351.82,
-        "wellbeing": 0.8669
-      },
-      {
-        "wealth": 507568627.5183541,
-        "gini": 0.1332,
-        "net_worth": 41764103.98,
-        "wellbeing": 0.881
-      },
-      {
-        "wealth": 507568627.518396,
-        "gini": 0.0924,
-        "net_worth": 31122147.03,
-        "wellbeing": 0.8626
-      }
-    ]
+      "gini_band": [
+        0.3,
+        0.48
+      ],
+      "n_draws_excluded": 50,
+      "n_draws_kept": 0,
+      "n_draws_kept_on_old_cash_basis": 45,
+      "n_failed_runs": 0,
+      "n_samples": 50,
+      "phase": 8,
+      "seed": 42,
+      "steps": 120
+    },
+    "status": "open finding: filter excludes 100% of draws under sourced band; comparison on kept draws not run"
   }
 }

@@ -11,8 +11,9 @@ Tests:
 import os
 import re
 import sys
+from pathlib import Path
 
-BASE = "/mnt/c/Users/reese/OneDrive/Desktop/AI/The Liability State"
+BASE = str(Path(__file__).resolve().parent.parent)
 PASS = 0
 FAIL = 0
 ERRORS = []

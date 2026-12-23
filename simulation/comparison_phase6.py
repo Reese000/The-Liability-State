@@ -15,6 +15,7 @@ import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 
+from household_metrics import HouseholdLedger
 from comparison_phase5 import (
     run_phase5, PHASE5_CONFIGS, PHASE5_OVERRIDES,
 )
@@ -275,6 +276,10 @@ def run_phase6(workers, retirees, businesses, seed, config):
         for i, r in enumerate(retirees):
             compact_assignment[r['id']] = 'A' if i % 2 == 0 else 'B'
 
+    hh = HouseholdLedger(wid + [r['id'] for r in retirees])  # D43: income and harm per adult
+
+    run_error = None
+
     def xf(fr, to, mech, amt):
         if amt <= 0 or fr not in bal or to not in bal:
             return
@@ -283,10 +288,12 @@ def run_phase6(workers, retirees, businesses, seed, config):
             return
         bal[fr] -= amt
         bal[to] += amt
+        hh.flow(fr, to, mech, amt)
 
     # ─── Harberger setup ────────────────────────────────────
     harv = None
     ledg = None
+    hb_seen = [0]
     agri_wids = set()
     if use_harberger:
         from src.mechanics.harberger import HarbergerMarket
@@ -312,6 +319,9 @@ def run_phase6(workers, retirees, businesses, seed, config):
     def _sync_from_ledger():
         for eid, bs in ledg.balances.items():
             bal[eid] = bs.cash
+        for t in ledg.transfers[hb_seen[0]:]:   # the market pays through its own ledger
+            hh.flow(t.from_id, t.to_id, t.mechanism, t.amount)
+        hb_seen[0] = len(ledg.transfers)
 
     # ─── Main loop ──────────────────────────────────────────
     for step in range(1, STEPS + 1):
@@ -345,6 +355,7 @@ def run_phase6(workers, retirees, businesses, seed, config):
                 ms = b['capital'] / tc
                 mm = 1 + (mmm - 1) * ms
                 rev = etfp * (b['capital'] ** 0.3) * (8 ** 0.7) * mm * dmult
+                hh.produce(rev)
                 prof = rev - BUSINESS_WAGE_BILL
                 if prof > 0:
                     tax = prof * corp_tx if tx == 'income' and corp_tx > 0 else 0
@@ -376,16 +387,22 @@ def run_phase6(workers, retirees, businesses, seed, config):
             epm, tuf = 1 + inf * 0.5, 1 - inf * 0.3
             has_insurance_any = False
             for w in workers:
+                insured = False
                 if rng.random() < tuf:
                     prem = w['monthly'] * 0.05 * epm
                     if bal.get(w['id'], 0) >= prem:
                         xf(w['id'], 'sys', 'prem', prem)
                         has_insurance_any = True
-                        if rng.random() < ACCIDENT_PROBABILITY:
-                            cl = rng.uniform(1000, 20000)
-                            po = min(cl, bal['sys'])
-                            if po > 0:
-                                xf('sys', w['id'], 'claim', po)
+                        insured = True
+                # D44: accidents do not depend on being insured. The loss is recorded
+                # for everyone; only the insured are paid.
+                if rng.random() < ACCIDENT_PROBABILITY:
+                    loss = rng.uniform(1000, 20000)
+                    hh.injury(w['id'], loss)
+                    if insured:
+                        po = min(loss, bal['sys'])
+                        if po > 0:
+                            xf('sys', w['id'], 'claim', po)
 
             # ── 4. Adversarial (placeholder) ──────────────
             if ua:
@@ -557,10 +574,14 @@ def run_phase6(workers, retirees, businesses, seed, config):
             # ── 8. Courts + enforcement ───────────────────────
             elt = ACCIDENT_PROBABILITY * enq
             for b in businesses:
-                if rng.random() < elt:
-                    pl = rng.choice(wid)
+                # D44: the injury happens at ACCIDENT_PROBABILITY whatever the courts do.
+                # It reaches a court with probability enq (u < elt) and wins with enq, as before.
+                u = rng.random()
+                if u < ACCIDENT_PROBABILITY:
+                    pl = str(rng.choice(wid))
                     amt = rng.uniform(1000, 20000)
-                    if rng.random() < enq:
+                    hh.injury(pl, amt)
+                    if u < elt and rng.random() < enq:
                         pay = min(amt, bal.get(b['id'], 0))
                         if pay > 0:
                             xf(b['id'], pl, 'judge', pay)
@@ -679,6 +700,7 @@ def run_phase6(workers, retirees, businesses, seed, config):
                         corr = max(0.0, min(1.0, corr + delta))
 
             # ── Report ────────────────────────────────────────
+            hh.end_step()
             if step % REPORT_INTERVAL == 0:
                 ww = [bal[i] for i in wid if i in bal]
                 if ww:
@@ -690,6 +712,7 @@ def run_phase6(workers, retirees, businesses, seed, config):
 
         except Exception as e:
             _log.error("Step %d: %s", step, e)
+            run_error = f"step {step}: {type(e).__name__}: {e}"  # D45: a cut-short run says so
             break
 
     # ─── Post-sim: Inheritance ─────────────────────────────
@@ -767,7 +790,9 @@ def run_phase6(workers, retirees, businesses, seed, config):
         'w_max': round(max(ww), 2) if ww else 0,
         'div': round(pc, 2),
         'txns': 0,
-        'steps': STEPS,
+        'steps': hh.steps,
+        'completed': run_error is None and hh.steps == STEPS,
+        'run_error': run_error,
         'gini_by_decade': gini_by_decade,
         'migration_count': migration_count,
         'policy_path': policy_path,
@@ -778,6 +803,7 @@ def run_phase6(workers, retirees, businesses, seed, config):
         'wellbeing': wellbeing,
         'child_count': child_count,
         'family_gini': round(family_gini, 4),
+        **hh.results(net_worths),  # D43
     }
     return result
 

@@ -1,16 +1,23 @@
 #!/usr/bin/env python3
-"""Monte Carlo uncertainty quantification for Phase 6.
+"""Monte Carlo uncertainty quantification (AC-2) for Phase 6 and Phase 8.
 
-Draws ALL numeric Phase 6 parameters from uniform [default×0.5, default×1.5],
-runs 50 samples each for LS_Full and US_Style, reports means, 95% CI,
-and probability that LS_Full outperforms US_Style.
+Draws the numeric policy parameters from uniform [default×0.5, default×1.5],
+runs 50 paired samples each for LS_Full and US_Style, and reports means, 95% CI
+and the share of draws in which LS_Full beats US_Style.
+
+The prior-predictive band (0.30 to 0.48) is defined in
+specs/VALIDATION_FRAMEWORK.md 7.4.2 on income after LVT and dividend. Until D46
+it was applied to the Gini of worker cash balances. It is now applied to
+gini_post_fiscal_income; the old count is still printed next to it.
 
 Usage:
-    python validate_montecarlo.py
+    python validate_montecarlo.py            # both phases
+    python validate_montecarlo.py 8          # one phase
 
 Output:
     stdout: text report
     output/montecarlo_results.json: full results
+Exit code: 0 if at least one draw is kept in every phase, 2 if a phase keeps none.
 """
 
 import sys, os, copy, json, time, math, random
@@ -20,17 +27,35 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 sys.path.insert(0, os.path.dirname(__file__))
 
 # ─── Reduce steps for speed ───────────────────────────────
-import comparison_phase6 as _cp6
-_cp6.STEPS = 120
+from multiprocessing import Pool
 
-from comparison_phase6 import run_phase6, gen_population, PHASE6_CONFIGS
+import comparison_phase6 as _cp6
+import comparison_phase8 as _cp8
+_cp6.STEPS = 120
+_cp8.STEPS = 120
+
+from comparison_phase6 import gen_population
+RUNNERS = {
+    6: (_cp6.run_phase6, _cp6.PHASE6_CONFIGS),
+    8: (_cp8.run_phase8, _cp8.PHASE8_CONFIGS),
+}
 
 N_SAMPLES = 50
 SEED = 42
 STEPS = 120
 
-# Prior-predictive Gini band (post-fiscal), VALIDATION_FRAMEWORK.md. Sourced band, not loosened.
+# Prior-predictive Gini band (post-fiscal income), VALIDATION_FRAMEWORK.md 7.4.2. Not loosened.
 GINI_BAND = (0.30, 0.48)
+BAND_METRIC = 'gini_post_fiscal_income'   # same concept as the band (D46)
+OLD_BAND_METRIC = 'gini'                  # worker cash balances, what AC-2 used before
+
+# The first metric is the headline (D43). 'wealth' stays as a side column.
+METRICS = ['median_net_income', 'median_net_worth', 'gini_post_fiscal_income',
+           'gini_market_income', 'harm_uncompensated_share', 'output_per_adult',
+           'gini', 'net_worth', 'wellbeing', 'wealth']
+LOWER_IS_BETTER = {'gini_post_fiscal_income', 'gini_market_income',
+                   'harm_uncompensated_share', 'gini'}
+SYSTEMS = ['LS_Full', 'US_Style']
 
 # ─── All numeric Phase 6 parameters to vary ──────────────
 ALL_NUMERIC_PARAMS = [
@@ -86,63 +111,49 @@ def draw_random_config(base_config, factors):
     return cfg
 
 
-def plausible(sample):
-    """Prior-predictive filter: True if the sample's Gini is inside GINI_BAND.
-    A failed simulation (gini = -1) is never plausible.
-    """
-    return GINI_BAND[0] <= sample['gini'] <= GINI_BAND[1]
+def in_band(sample, metric=BAND_METRIC):
+    """True if the sample completed and its Gini is inside GINI_BAND."""
+    return sample is not None and GINI_BAND[0] <= sample[metric] <= GINI_BAND[1]
 
 
-def run_montecarlo():
-    """Run Monte Carlo uncertainty quantification.
+def one_draw(job):
+    """Run every system on draw i with the same factors, population and seed."""
+    phase, i = job
+    run, configs = RUNNERS[phase]
+    factors = draw_unit_factors(i)
+    out = {}
+    for sys_name in SYSTEMS:
+        cfg = draw_random_config(configs[sys_name], factors)
+        cfg['system_name'] = sys_name
+        workers, retirees, businesses = gen_population(SEED)[:3]
+        # the runner -> src/ modules draw from the global random module; seed it per draw
+        random.seed(SEED + 2000 + i)
+        r = run(workers, retirees, businesses, SEED, cfg)
+        if not r.get('completed'):
+            print(f"    draw {i+1} {sys_name} did not complete: {r.get('run_error')}")
+            out[sys_name] = None
+            continue
+        out[sys_name] = {m: float(r[m]) for m in METRICS}
+    return out
 
-    Returns dict with results for LS_Full and US_Style.
-    """
+
+def run_montecarlo(phase):
+    """Run the paired draws for one phase and return the result dict."""
     t0 = time.time()
 
-    systems = ['LS_Full', 'US_Style']
+    systems = SYSTEMS
     results = {sys_name: [] for sys_name in systems}
     n_excluded = 0
     filter_failures = {sys_name: 0 for sys_name in systems}
 
-    for i in range(N_SAMPLES):
-        # One factor vector per draw, shared by every system (common draws)
-        factors = draw_unit_factors(i)
-        draw_samples = {}
-
-        for sys_name in systems:
-            # Apply the shared factors to this system's own defaults
-            cfg = draw_random_config(PHASE6_CONFIGS[sys_name], factors)
-            cfg['system_name'] = sys_name
-
-            # Generate fresh population at seed
-            pop = gen_population(SEED)
-            # Deep copy to avoid mutation issues
-            workers, retirees, businesses = copy.deepcopy(pop[:3])
-
-            # run_phase6 -> src/ modules draw from the global random module; seed it per draw
-            random.seed(SEED + 2000 + i)
-            try:
-                r = run_phase6(workers, retirees, businesses, SEED, cfg)
-                # Ensure all expected keys exist
-                draw_samples[sys_name] = {
-                    'wealth': float(r.get('wealth', 0)),
-                    'gini': float(r.get('gini', 0)),
-                    'net_worth': float(r.get('net_worth', 0)),
-                    'net_worth_mean': float(r.get('net_worth_mean', 0)),
-                    'wellbeing': float(r.get('wellbeing', 0)),
-                }
-            except Exception as e:
-                print(f"    ✗ draw {i+1} {sys_name} failed: {e}")
-                draw_samples[sys_name] = {
-                    'wealth': -1, 'gini': -1,
-                    'net_worth': -1, 'net_worth_mean': -1,
-                    'wellbeing': -1,
-                }
-
+    with Pool(min(4, os.cpu_count() or 1)) as pool:
+        draws = pool.map(one_draw, [(phase, i) for i in range(N_SAMPLES)], chunksize=1)
+    n_failed_runs = sum(1 for d in draws for s in systems if d[s] is None)
+    old_kept = sum(1 for d in draws if all(in_band(d[s], OLD_BAND_METRIC) for s in systems))
+    for draw_samples in draws:
         # Joint prior-predictive filter: a draw is kept only if every system
         # passes, so the pairs stay aligned
-        passes = {sys_name: plausible(draw_samples[sys_name]) for sys_name in systems}
+        passes = {sys_name: in_band(draw_samples[sys_name]) for sys_name in systems}
         if all(passes.values()):
             for sys_name in systems:
                 results[sys_name].append(draw_samples[sys_name])
@@ -152,42 +163,57 @@ def run_montecarlo():
                 if not passes[sys_name]:
                     filter_failures[sys_name] += 1
 
-        # Progress
-        if (i + 1) % 10 == 0:
-            print(f"    ... {i+1}/{N_SAMPLES} draws done")
-
     n_kept = len(results[systems[0]])
     print(f"  Draws kept: {n_kept}/{N_SAMPLES}, excluded: {n_excluded}  "
-          + "  ".join(f"{s} failures: {filter_failures[s]}" for s in systems))
+          + "  ".join(f"{s} outside the band: {filter_failures[s]}" for s in systems))
+    print(f"  Same band on worker cash balances (the pre-D46 basis): {old_kept}/{N_SAMPLES} kept")
+    ranges = {}
+    for sys_name in systems:
+        vals = [d[sys_name][BAND_METRIC] for d in draws if d[sys_name]]
+        ranges[sys_name] = {'min': round(min(vals), 4), 'median': round(float(np.median(vals)), 4),
+                            'max': round(max(vals), 4)}
+        print(f"  {sys_name} {BAND_METRIC}: {ranges[sys_name]}")
+    # Every draw, kept or not: the comparison without the filter.
+    all_draws = {}
+    for metric in METRICS:
+        pairs = [(d['LS_Full'][metric], d['US_Style'][metric]) for d in draws
+                 if d['LS_Full'] and d['US_Style']]
+        wins = sum((a < b) if metric in LOWER_IS_BETTER else (a > b) for a, b in pairs)
+        ties = sum(a == b for a, b in pairs)
+        all_draws[metric] = {
+            'ls_mean': round(float(np.mean([a for a, _ in pairs])), 4),
+            'us_mean': round(float(np.mean([b for _, b in pairs])), 4),
+            'ls_std': round(float(np.std([a for a, _ in pairs], ddof=1)), 4),
+            'us_std': round(float(np.std([b for _, b in pairs], ddof=1)), 4),
+            'ls_better': wins, 'ties': ties, 'pairs': len(pairs)}
+    meta = {
+        'phase': phase, 'n_samples': N_SAMPLES, 'n_draws_kept': n_kept,
+        'n_draws_excluded': n_excluded, 'filter_failures_by_system': filter_failures,
+        'n_failed_runs': n_failed_runs, 'gini_band': list(GINI_BAND),
+        'band_metric': BAND_METRIC, 'band_metric_range': ranges,
+        'n_draws_kept_on_old_cash_basis': old_kept, 'seed': SEED, 'steps': STEPS,
+    }
 
     if n_kept == 0:
         # Sourced band excludes every draw: no comparison on zero draws
         print("  OPEN FINDING: prior-predictive filter excludes 100% of draws under the sourced band; comparison not run.")
         return {
-            'metadata': {
-                'n_samples': N_SAMPLES,
-                'n_draws_kept': 0,
-                'n_draws_excluded': n_excluded,
-                'filter_failures_by_system': filter_failures,
-                'gini_band': list(GINI_BAND),
-                'seed': SEED,
-                'steps': STEPS,
-            },
-            'status': 'open finding: filter excludes 100% of draws under sourced band; comparison not run',
+            'metadata': meta,
+            'all_draws': all_draws,
+            'status': 'open finding: filter excludes 100% of draws under sourced band; comparison on kept draws not run',
         }
 
     elapsed = time.time() - t0
 
     # ─── Compute statistics ──────────────────────────────────
-    metrics = ['wealth', 'gini', 'net_worth', 'wellbeing']
+    metrics = METRICS
     stats = {}
 
     for sys_name in systems:
         sys_results = results[sys_name]
         stats[sys_name] = {}
         for metric in metrics:
-            vals = [r[metric] for r in sys_results
-                    if r[metric] >= 0]
+            vals = [r[metric] for r in sys_results]
             if not vals:
                 stats[sys_name][metric] = {
                     'mean': 0, 'ci_95_low': 0, 'ci_95_high': 0,
@@ -212,16 +238,13 @@ def run_montecarlo():
     # ─── Probability LS_Full > US_Style for each metric ──────
     prob_ls_better = {}
     for metric in metrics:
-        ls_vals = [r[metric] for r in results['LS_Full']
-                   if r[metric] >= 0]
-        us_vals = [r[metric] for r in results['US_Style']
-                   if r[metric] >= 0]
+        ls_vals = [r[metric] for r in results['LS_Full']]
+        us_vals = [r[metric] for r in results['US_Style']]
         n_pairs = min(len(ls_vals), len(us_vals))
         if n_pairs == 0:
             prob_ls_better[metric] = 0.5
             continue
-        # For Gini, lower is better → invert logic
-        if metric == 'gini':
+        if metric in LOWER_IS_BETTER:
             better_count = sum(1 for i in range(n_pairs)
                                if ls_vals[i] < us_vals[i])
         else:
@@ -232,7 +255,7 @@ def run_montecarlo():
     # ─── Print report ────────────────────────────────────────
     print()
     print("=" * 90)
-    print("  MONTE CARLO UNCERTAINTY QUANTIFICATION — Phase 6")
+    print(f"  MONTE CARLO UNCERTAINTY QUANTIFICATION — Phase {phase}")
     print("=" * 90)
     print(f"  Systems: LS_Full, US_Style")
     print(f"  Samples per system: {N_SAMPLES}")
@@ -244,37 +267,30 @@ def run_montecarlo():
 
     for sys_name in systems:
         print(f"  ── {sys_name} ──")
-        print(f"  {'Metric':<16} {'Mean':>10} {'95% CI Low':>12} {'95% CI High':>13} {'Std':>10} {'N':>5}")
-        print(f"  {'-'*16} {'-'*10} {'-'*12} {'-'*13} {'-'*10} {'-'*5}")
+        print(f"  {'Metric':<26} {'Mean':>10} {'95% CI Low':>12} {'95% CI High':>13} {'Std':>10} {'N':>5}")
+        print(f"  {'-'*26} {'-'*10} {'-'*12} {'-'*13} {'-'*10} {'-'*5}")
         for metric in metrics:
             s = stats[sys_name][metric]
-            print(f"  {metric:<16} {s['mean']:>10.4f} {s['ci_95_low']:>12.4f} {s['ci_95_high']:>13.4f} {s['std']:>10.4f} {s['n']:>5}")
+            print(f"  {metric:<26} {s['mean']:>10.4f} {s['ci_95_low']:>12.4f} {s['ci_95_high']:>13.4f} {s['std']:>10.4f} {s['n']:>5}")
         print()
 
     print(f"  ── Probability LS_Full outperforms US_Style ──")
-    print(f"  {'Metric':<16} {'P(LS > US)':>12}")
-    print(f"  {'-'*16} {'-'*12}")
+    print(f"  {'Metric':<26} {'P(LS > US)':>12}")
+    print(f"  {'-'*26} {'-'*12}")
     for metric in metrics:
         p = prob_ls_better[metric]
-        direction = "lower is better" if metric == 'gini' else "higher is better"
-        label = f"P(LS < US)" if metric == 'gini' else f"P(LS > US)"
-        print(f"  {metric:<16} {p:>10.4f}  ({direction})")
+        direction = "lower is better" if metric in LOWER_IS_BETTER else "higher is better"
+        print(f"  {metric:<26} {p:>10.4f}  ({direction})")
     print()
 
     # ─── Build output ────────────────────────────────────────
     result = {
         'metadata': {
-            'n_samples': N_SAMPLES,
-            'n_draws_kept': n_kept,
-            'n_draws_excluded': n_excluded,
-            'filter_failures_by_system': filter_failures,
-            'gini_band': list(GINI_BAND),
-            'seed': SEED,
-            'steps': STEPS,
+            **meta,
             'n_params_varied': len(ALL_NUMERIC_PARAMS),
             'varying_params': ALL_NUMERIC_PARAMS,
-            'elapsed_seconds': round(elapsed, 1),
         },
+        'all_draws': all_draws,
         'systems': {
             sys_name: {
                 metric: stats[sys_name][metric]
@@ -297,28 +313,22 @@ def run_montecarlo():
 
 
 def main():
-    print("=" * 90)
-    print("  MONTE CARLO UNCERTAINTY QUANTIFICATION")
-    print("  Phase 6 — LS_Full vs US_Style")
-    print(f"  {N_SAMPLES} samples × 2 systems = {N_SAMPLES * 2} simulations")
-    print(f"  {STEPS} steps each (reduced from 480 for speed)")
-    print(f"  Varying {len(ALL_NUMERIC_PARAMS)} config parameters")
-    print("=" * 90)
+    phases = [int(a) for a in sys.argv[1:]] or [6, 8]
+    print(f"  LS_Full vs US_Style, {N_SAMPLES} paired draws, {STEPS} steps, "
+          f"{len(ALL_NUMERIC_PARAMS)} parameters x [0.5, 1.5]")
+    result = {}
+    for phase in phases:
+        print(f"\n  Phase {phase}")
+        result[f'phase{phase}'] = run_montecarlo(phase)
 
-    result = run_montecarlo()
-
-    # Save
-    sim_dir = os.path.dirname(os.path.abspath(__file__))
-    output_dir = os.path.join(sim_dir, 'output')
+    output_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output')
     os.makedirs(output_dir, exist_ok=True)
     outpath = os.path.join(output_dir, 'montecarlo_results.json')
     with open(outpath, 'w') as f:
-        json.dump(result, f, indent=2)
-    print(f"  Saved: {outpath}")
-    print()
-    print("  Done.")
-
-    return 0
+        json.dump(result, f, indent=2, sort_keys=True)
+        f.write('\n')
+    print("  Saved: output/montecarlo_results.json")
+    return 0 if all(r['metadata']['n_draws_kept'] for r in result.values()) else 2
 
 
 if __name__ == '__main__':
