@@ -66,10 +66,13 @@ class BalanceSheet:
     outstanding_liability: float = 0.0   # Unpaid court judgments against
     outstanding_claims: float = 0.0      # Unpaid claims owed to entity
     compact_id: str = ''
+    loan_debt: float = 0.0          # Loan principal this entity still owes
+    loans_receivable: float = 0.0   # Loan principal still owed to this entity
 
     @property
     def net_worth(self) -> float:
-        return self.cash + self.land_value - self.outstanding_liability
+        return (self.cash + self.land_value - self.outstanding_liability
+                - self.loan_debt + self.loans_receivable)
 
     def to_dict(self) -> dict:
         return {
@@ -80,6 +83,8 @@ class BalanceSheet:
             'property_count': self.property_count,
             'outstanding_liability': round(self.outstanding_liability, 4),
             'outstanding_claims': round(self.outstanding_claims, 4),
+            'loan_debt': round(self.loan_debt, 4),
+            'loans_receivable': round(self.loans_receivable, 4),
             'net_worth': round(self.net_worth, 4),
             'compact_id': self.compact_id,
         }
@@ -205,6 +210,12 @@ class LedgerEngine:
         self._cash_basis: float = 0.0
         self.external_cash_adjustments: float = 0.0
 
+        # Loan record: running totals, and who lent to each borrower
+        self.loans_issued: float = 0.0
+        self.loans_repaid: float = 0.0
+        self.loans_written_off: float = 0.0
+        self._lenders: dict[tuple[str, str], float] = {}  # (borrower, lender) -> principal
+
     # ─── Entity Management ─────────────────────────────────────────
 
     def register_entity(self, entity_id: str, entity_type: EntityType,
@@ -321,6 +332,46 @@ class LedgerEngine:
 
         self.sub_step += 1
         return t
+
+    # ─── Liabilities ──────────────────────────────────────────────
+    # These record debt only. Cash moves separately, through transfer().
+
+    def borrow(self, borrower_id: str, amount: float, lender_id: str) -> None:
+        """Record new loan principal owed by borrower to lender."""
+        if amount < 0:
+            raise ValueError(f"Negative loan amount: {amount}")
+        borrower, lender = self.get_balance(borrower_id), self.get_balance(lender_id)
+        borrower.loan_debt += amount
+        lender.loans_receivable += amount
+        key = (borrower_id, lender_id)
+        self._lenders[key] = self._lenders.get(key, 0.0) + amount
+        self.loans_issued += amount
+
+    def _reduce_debt(self, borrower_id: str, amount: float, lender_id: str) -> None:
+        """Lower the principal owed; refuses to go below zero."""
+        key = (borrower_id, lender_id)
+        owed = self._lenders.get(key, 0.0)
+        if amount < 0 or amount > owed + 1e-6:
+            raise ValueError(f"Bad loan reduction {amount}: {borrower_id} owes {owed}")
+        self._lenders[key] = owed - amount
+        self.get_balance(borrower_id).loan_debt -= amount
+        self.get_balance(lender_id).loans_receivable -= amount
+
+    def repay(self, borrower_id: str, amount: float, lender_id: str) -> None:
+        """Record principal paid back."""
+        self._reduce_debt(borrower_id, amount, lender_id)
+        self.loans_repaid += amount
+
+    def write_off(self, borrower_id: str, amount: float, lender_id: str) -> None:
+        """Record principal the lender gives up on."""
+        self._reduce_debt(borrower_id, amount, lender_id)
+        self.loans_written_off += amount
+
+    def outstanding(self, borrower_id: Optional[str] = None) -> float:
+        """Principal still owed by one borrower, or by all of them."""
+        if borrower_id is not None:
+            return self.get_balance(borrower_id).loan_debt
+        return sum(bs.loan_debt for bs in self.balances.values())
 
     # ─── Step Management ──────────────────────────────────────────
 

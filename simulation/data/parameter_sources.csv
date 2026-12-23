@@ -921,6 +921,84 @@ system,labor_supply_elasticity,Dual_Compact_LS,model run,0.2,assumption,,,,,,"Co
 system,labor_supply_elasticity,Harberger_Georgist,model run,0.2,assumption,,,,,,"Code: hours multiplier = (1-t)^e, only if tax_type=='income', so e acts as an uncompensated intensive-margin elasticity to the net-of-tax rate. MECHANISMS.md:216-224 calls it Frisch (different concept) and says a 10% tax increase cuts supply 2%. Same value in every system, so no between-system difference; but it only bites on income-tax systems (US, Nordic, Singapore, China, India), so a higher value favours LVT/VAT/no-tax systems (relevant to D39/D40 income-tax slopes; those entries record slopes, not elasticity values). Hypothetical system; no chapter value found."
 system,labor_supply_elasticity,China,model run,0.2,source_disagrees,confirmed,https://www.imf.org/-/media/files/publications/wp/2021/english/wpiea2021138-print-pdf.pdf,IMF WP/21/138 gender inequality and structural transformation in China,own wage elasticity increased from 0.05 in 1995 to 0.3 in 2013,0.3,"Code: hours multiplier = (1-t)^e, only if tax_type=='income', so e acts as an uncompensated intensive-margin elasticity to the net-of-tax rate. MECHANISMS.md:216-224 calls it Frisch (different concept) and says a 10% tax increase cuts supply 2%. Same value in every system, so no between-system difference; but it only bites on income-tax systems (US, Nordic, Singapore, China, India), so a higher value favours LVT/VAT/no-tax systems (relevant to D39/D40 income-tax slopes; those entries record slopes, not elasticity values). Source covers urban married women only (0.05 in 1995, 0.3 in 2013); weak comparator for all workers."
 system,labor_supply_elasticity,India,model run,0.2,assumption,,,,,,"Code: hours multiplier = (1-t)^e, only if tax_type=='income', so e acts as an uncompensated intensive-margin elasticity to the net-of-tax rate. MECHANISMS.md:216-224 calls it Frisch (different concept) and says a 10% tax increase cuts supply 2%. Same value in every system, so no between-system difference; but it only bites on income-tax systems (US, Nordic, Singapore, China, India), so a higher value favours LVT/VAT/no-tax systems (relevant to D39/D40 income-tax slopes; those entries record slopes, not elasticity values). No country-specific estimate opened."
+system,loan_default_months,LS_Full,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,LS_Full,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,US_Style,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,US_Style,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Nordic,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Nordic,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Singapore,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Singapore,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Pure_Georgist,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Pure_Georgist,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Mutualist_LS,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Mutualist_LS,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Laissez_Faire,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Laissez_Faire,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Worker_Coop,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Worker_Coop,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,UBI_VAT,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,UBI_VAT,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Dual_Compact_LS,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Dual_Compact_LS,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,Harberger_Georgist,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,Harberger_Georgist,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,China,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,China,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_default_months,India,,3,assumption,,,,,,No source was looked for.
+system,loan_default_months,India,model run,3,assumption,,,,,,Three months in a row without full payment.
+system,loan_repayment,LS_Full,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,LS_Full,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,US_Style,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,US_Style,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Nordic,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Nordic,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Singapore,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Singapore,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Pure_Georgist,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Pure_Georgist,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Mutualist_LS,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Mutualist_LS,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Laissez_Faire,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Laissez_Faire,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Worker_Coop,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Worker_Coop,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,UBI_VAT,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,UBI_VAT,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Dual_Compact_LS,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Dual_Compact_LS,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,Harberger_Georgist,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,Harberger_Georgist,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,China,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,China,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_repayment,India,,False,assumption,,,,,,No source was looked for.
+system,loan_repayment,India,model run,False,assumption,,,,,,"Switch, off by default."
+system,loan_term_months,LS_Full,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,LS_Full,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,US_Style,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,US_Style,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Nordic,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Nordic,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Singapore,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Singapore,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Pure_Georgist,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Pure_Georgist,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Mutualist_LS,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Mutualist_LS,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Laissez_Faire,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Laissez_Faire,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Worker_Coop,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Worker_Coop,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,UBI_VAT,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,UBI_VAT,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Dual_Compact_LS,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Dual_Compact_LS,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,Harberger_Georgist,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,Harberger_Georgist,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,China,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,China,model run,60,assumption,,,,,,Equal principal parts over five years.
+system,loan_term_months,India,,60,assumption,,,,,,No source was looked for.
+system,loan_term_months,India,model run,60,assumption,,,,,,Equal principal parts over five years.
 system,lvt_rate,LS_Full,current,0.03,assumption,,2_Laws_and_Functions/10_taxation.md,"Book ch.2, Taxation","line 143: ""declare a Harberger Price and pay the 3% LVT""; line 38: LVT Rate = (Defense + Courts + Subsistence Floor) / Total Land Value",3% per year,"No page fetched. Annual fraction of assessed land capital value; phase8 charges rate/12 per month only if tax_type is lvt (comparison_phase8.py:357). Book states 3% for the Liability State; hypothetical system. All LVT systems use the same 0.03, so no system is favoured among them."
 system,lvt_rate,US_Style,current,0,sourced,confirmed,https://itep.org/wp-content/uploads/ITEP-The-Promise-and-Pitfalls-of-Land-Value-Taxes-2026.pdf,"ITEP, The Promise and Pitfalls of Land Value Taxes (2026)","""A few communities in the U.S. have adopted split-rate tax systems""; only Kentucky, Pennsylvania and Virginia allow them",no national LVT,"No national LVT. Local property taxes do include land (NAHB: about 0.91% effective on home value, 2023, https://eyeonhousing.org/2024/10/property-taxes-by-state-2023/), which this 0 omits; any such burden must be carried elsewhere in the model or it is missing."
 system,lvt_rate,Nordic,Denmark 2023-2026,0,source_disagrees,confirmed,"https://api.statbank.dk/v1/data/EJDSK2/CSV?lang=en&OMR%C3%85DE=000&SKATPRO=1&Tid=2020,2023,2024,2025,2026","Statistics Denmark, StatBank EJDSK2, land tax, All Denmark (per mille)",2020: 26.18; 2023: 26.12; 2024: 7.64; 2025: 7.58; 2026: 7.58,0.0076 (2025-26); 0.026 (2023),"Denmark levies a real annual land value tax, omitted here. Nordic tax_type is income, so raising lvt_rate alone would do nothing. The omission removes land-tax effects from Nordic, which affects comparison with LVT systems."
@@ -2695,6 +2773,3 @@ country,welfare_rate_share_of_tax,Singapore,1960,0.01,assumption,,https://ess.or
 country,welfare_rate_share_of_tax,Singapore,1980,0.02,assumption,,,,,,"Code value is a share of tax revenue (L402-408), not of GDP. No page giving that share was seen for this year."
 country,welfare_rate_share_of_tax,Singapore,2000,0.03,assumption,,,,,,"Code value is a share of tax revenue (L402-408), not of GDP. No page giving that share was seen for this year."
 country,welfare_rate_share_of_tax,Singapore,2020,0.03,assumption,,https://ess.org.sg/wp-content/uploads/2021/09/Social-Welfare-in-Singapore-Walter-Theseira-SEPF-2021.pdf,"Theseira 2021, Social Welfare in Singapore","Direct welfare transfers for public assistance was 1.43% of budget in 1966, and only 0.13% in 2019",0.0013,"Assumption: nearest figures are other years (1966, 2019). Theseira reports public-assistance transfers as 1.43% of budget in 1966 and 0.13% in 2019 (0.33% and 0.02% of GDP); broader family and labour/old-age transfers are larger."
-constant,loan_repayment,PHASE8_DEFAULTS,,False,assumption,,,,,,"Switch, off by default."
-constant,loan_term_months,PHASE8_DEFAULTS,,60,assumption,,,,,,Equal principal parts over five years.
-constant,loan_default_months,PHASE8_DEFAULTS,,3,assumption,,,,,,Three months in a row without full payment.

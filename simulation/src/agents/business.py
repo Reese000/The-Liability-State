@@ -72,6 +72,11 @@ class BusinessAgent:
     # Safety / insurance
     DEFAULT_SAFETY_INVESTMENT_RATE = 0.05  # fraction of revenue
     DEFAULT_COVERAGE_TARGET = 0.80         # target fraction of exposure insured
+    # Assumption: the book gives no deductible rule, so the default is none.
+    DEFAULT_DEDUCTIBLE = 0.0
+    # Assumption: ledger entity that stands for the injured person when the
+    # caller names none.
+    DEFAULT_VICTIM_ID = "accident_victim"
 
     # Investment
     DEFAULT_REINVESTMENT_RATE = 0.30       # fraction of after-tax profit
@@ -124,6 +129,7 @@ class BusinessAgent:
         self.capital = initial_capital            # Capital stock K
         self.workers_hired: list[str] = []        # Employed worker IDs
         self.insurance_policy: Optional[dict] = None  # {insurer_id, premium, coverage_limit, ...}
+        self.injury_debts: list[tuple[str, float]] = []  # (victim_id, unpaid), oldest first
 
         # ── Production function ──────────────────────────────────
         self.tfp = tfp if tfp is not None else self.DEFAULT_TFP
@@ -460,15 +466,22 @@ class BusinessAgent:
     #  Accident / Liability Risk
     # ══════════════════════════════════════════════════════════════
 
-    def handle_accident_risk(self) -> dict:
+    def handle_accident_risk(self, victim_id: Optional[str] = None) -> dict:
         """
         Roll the dice on accident events this period.
 
         With probability = effective_exposure, an accident occurs,
         causing a liability cost proportional to the business size.
 
-        If insured, the insurance covers up to the coverage limit;
-        the business pays the remainder.
+        The injured person is paid. If insured, the insurer pays them up to
+        the coverage limit, above any deductible. The business pays them the
+        remainder, and what it cannot pay now is recorded as owed to them.
+
+        Parameters
+        ----------
+        victim_id : str, optional
+            Ledger entity that was injured (must exist). Defaults to a
+            stand-in entity, DEFAULT_VICTIM_ID.
 
         Returns a dict describing the accident outcome.
         """
@@ -493,34 +506,50 @@ class BusinessAgent:
         )
         liability_cost = random.uniform(base_liability * 0.5, base_liability * 1.5)
 
-        # Apply insurance coverage
+        if victim_id is None:
+            victim_id = self.DEFAULT_VICTIM_ID
+            if not self.ledger.entity_exists(victim_id):
+                self.ledger.register_entity(
+                    victim_id, EntityType.CITIZEN, initial_cash=0.0
+                )
+
+        # The insurer pays the victim, not the business that caused the harm:
+        # 1_Ideology/01_core_principles.md:31 ("Victims are paid immediately"),
+        # 2_Laws_and_Functions/01_economic_architecture.md:97 ("Insurance pays
+        # victim"), 4_Critiques_and_Risks/13_data_leviathan.md:112.
         covered = 0.0
         if self.insurance_policy is not None:
-            covered = min(liability_cost, self.insurance_policy["coverage_limit"])
-            # Record claim against insurer via ledger
-            try:
-                self.ledger.transfer(
-                    from_id=self.insurance_policy["insurer_id"],
-                    to_id=self.id,
-                    mechanism="claim",
-                    amount=covered,
-                    description=f"Liability claim: {self.insurance_policy['insurer_id']} → {self.id}",
-                )
-            except Exception:
-                covered = 0.0  # insurer couldn't pay
-
-        out_of_pocket = liability_cost - covered
-
-        # Pay out-of-pocket liability cost
-        if out_of_pocket > 0:
-            pay_amount = min(out_of_pocket, max(self.cash, 0.0))
-            self.ledger.transfer(
-                from_id=self.id,
-                to_id="system",
-                mechanism="liability",
-                amount=pay_amount,
-                description=f"Liability payment: {self.id} → system (${pay_amount:.2f})",
+            deductible = self.insurance_policy.get(
+                "deductible", self.DEFAULT_DEDUCTIBLE
             )
+            covered = min(
+                max(liability_cost - deductible, 0.0),
+                self.insurance_policy["coverage_limit"],
+            )
+            self.ledger.transfer(
+                from_id=self.insurance_policy["insurer_id"],
+                to_id=victim_id,
+                mechanism="claim",
+                amount=covered,
+                description=(
+                    f"Liability claim: {self.insurance_policy['insurer_id']} "
+                    f"→ {victim_id}"
+                ),
+            )
+
+        # The business owes the deductible, any excess over the limit, or the
+        # whole cost if uninsured. The book forbids uninsured operation
+        # (01_economic_architecture.md:100, not enforced here) and admits a gap
+        # between liability and assets (07_defense_military.md:377, :392); an
+        # unpaid judgment stays a claim that can be sold (07:390).
+        # Assumption: the book gives no rule for how or when an ordinary injurer
+        # pays it off, so it is carried without interest and paid from later cash.
+        out_of_pocket = liability_cost - covered
+        if out_of_pocket > 0:
+            self.injury_debts.append((victim_id, out_of_pocket))
+            self.ledger.get_balance(self.id).outstanding_liability += out_of_pocket
+            self.ledger.get_balance(victim_id).outstanding_claims += out_of_pocket
+        paid = self.pay_injury_debts()
 
         self.liability_costs_this_step = out_of_pocket
 
@@ -529,7 +558,39 @@ class BusinessAgent:
             "liability_cost": round(liability_cost, 2),
             "covered_by_insurance": round(covered, 2),
             "out_of_pocket": round(out_of_pocket, 2),
+            "victim_id": victim_id,
+            # Includes any older debts paid in the same call.
+            "paid_by_business": round(paid, 2),
+            "still_owed": round(sum(d for _, d in self.injury_debts), 2),
         }
+
+    def pay_injury_debts(self) -> float:
+        """
+        Pay what is owed to injured persons from cash on hand, oldest first.
+
+        Assumption: the book gives no order of payment among victims.
+
+        Returns the total paid.
+        """
+        total = 0.0
+        while self.injury_debts and self.cash > 0:
+            victim_id, owed = self.injury_debts[0]
+            amount = min(owed, self.cash)
+            self.ledger.transfer(
+                from_id=self.id,
+                to_id=victim_id,
+                mechanism="liability",
+                amount=amount,
+                description=f"Liability payment: {self.id} → {victim_id} (${amount:.2f})",
+            )
+            self.ledger.get_balance(self.id).outstanding_liability -= amount
+            self.ledger.get_balance(victim_id).outstanding_claims -= amount
+            if amount < owed:
+                self.injury_debts[0] = (victim_id, owed - amount)
+            else:
+                self.injury_debts.pop(0)
+            total += amount
+        return total
 
     # ══════════════════════════════════════════════════════════════
     #  Investment
@@ -591,6 +652,7 @@ class BusinessAgent:
         market_wage: Optional[float] = None,
         market_demand_factor: Optional[float] = None,
         available_insurers: Optional[list[str]] = None,
+        victim_id: Optional[str] = None,
     ) -> dict:
         """
         Execute one simulation step.
@@ -614,6 +676,8 @@ class BusinessAgent:
             Demand scalar (1.0 = unconstrained).
         available_insurers : list of str, optional
             Insurer IDs available for policy purchase.
+        victim_id : str, optional
+            Who is injured if an accident happens this step.
 
         Returns
         -------
@@ -651,11 +715,14 @@ class BusinessAgent:
         # 6. Pay wages
         self.pay_wages()
 
+        # Old injury debts come before new spending (assumption: after wages).
+        self.pay_injury_debts()
+
         # 7. Insurance
         policy = self.buy_insurance(available_insurers)
 
         # 8. Accident risk
-        accident = self.handle_accident_risk()
+        accident = self.handle_accident_risk(victim_id)
 
         # 9. Investment
         self.invest_in_expansion()
@@ -743,6 +810,10 @@ class BusinessAgent:
             )
 
         self.capital = 0.0
+
+        # Injured persons are paid first (assumption: the book gives no
+        # priority rule). Any rest stays recorded as owed to them.
+        self.pay_injury_debts()
 
         # 2. Distribute remaining cash to system (creditors / public)
         remaining_cash = max(0.0, self.cash)

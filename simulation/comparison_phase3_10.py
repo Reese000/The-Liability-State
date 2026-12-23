@@ -259,6 +259,8 @@ def run_phase3(workers, retirees, businesses, seed, config):
         )
         insurance.register_insurer("ins_a", 500000)
         insurance.register_insurer("ins_b", 400000)
+        for w in workers:
+            insurance.register_agent(w["id"], w["risk"])
         mutual_pool = 0
 
     # ── Adversarial controller ─────────────────────────────────────────
@@ -464,19 +466,13 @@ def run_phase3(workers, retirees, businesses, seed, config):
                 )
             else:
                 for w in workers:
-                    try:
-                        p = insurance.price_policy(
-                            w["id"], w["risk"], 50000
-                        )
-                        if (
-                            p
-                            < ledger.balances[w["id"]].cash * 0.1
-                        ):
-                            insurance.purchase_policy(
-                                w["id"], "ins_a", w["risk"], 50000
-                            )
-                    except Exception:
-                        pass
+                    insurance.agents[w['id']]['declared_risk'] = w['risk']
+                    held = insurance.policies.get(w['id'])
+                    if held is not None and held.is_active:
+                        continue
+                    p = insurance.price_policy('ins_a', w['id'], 50000)
+                    if p < ledger.balances[w['id']].cash * 0.1:
+                        insurance.purchase_policy(w['id'], 'ins_a', 50000)
                 insurance.run_step()
 
             # -- 4. Adversarial strategy evaluation ----------------------

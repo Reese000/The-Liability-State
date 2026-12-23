@@ -12,13 +12,14 @@ INVESTIGATION OF EXISTING MODULE (src/mechanics/harberger.py, 844 lines):
 - Full LedgerEngine conversion of Phase 8 would require rewriting 1100+ lines of comparison_phase8.py
 
 ADAPTER STRATEGY:
-1. Create LedgerEngine, register all entities with initial cash
-2. Each step: sync dict cash → LedgerEngine BalanceSheet.cash
-3. Run HarbergerMarket operations (advance_day, post_bid, accept_bid, refuse_bid, self_assess, assess_lvt)
-4. Sync LedgerEngine BalanceSheet.cash → dict
+1. Create a SharedCashLedger (a LedgerEngine whose cash lives in one mapping)
+2. Register all entities with initial cash
+3. On the first operation, bind that mapping to Phase 8's bal dict
+4. Run HarbergerMarket operations (advance_day, post_bid, accept_bid, refuse_bid, self_assess, assess_lvt);
+   they read and write bal directly, so there is one cash record and nothing to sync
 5. Land values and property counts are handled by the Harberger module internally
 
-This is a thin adapter (under 150 lines) — NOT a reimplementation of the 844-line module.
+This is a thin adapter — NOT a reimplementation of the 844-line module.
 """
 import logging
 import numpy as np
@@ -27,7 +28,7 @@ _log = logging.getLogger('harberger_bridge')
 
 # Import the existing Harberger module
 try:
-    from src.core.ledger import LedgerEngine, EntityType
+    from src.core.ledger import LedgerEngine, BalanceSheet, EntityType
     from src.mechanics.harberger import HarbergerMarket, BidStatus
     _HARBERGER_AVAILABLE = True
 except ImportError:
@@ -38,8 +39,73 @@ except ImportError:
         pass
     class BidStatus:
         PENDING = 'PENDING'
+    LedgerEngine = BalanceSheet = object
 
 HARBERGER_ESCROW = 'harberger_escrow'
+
+# ─── One cash record ─────────────────────────────────────────────────
+
+
+class _SharedCashSheet(BalanceSheet):
+    """BalanceSheet whose cash is an entry in its ledger's cash mapping."""
+
+    def __init__(self, ledger: 'SharedCashLedger', **fields):
+        self._ledger = ledger
+        super().__init__(**fields)
+
+    @property
+    def cash(self) -> float:
+        return self._ledger.cash[self.entity_id]
+
+    @cash.setter
+    def cash(self, amount: float) -> None:
+        self._ledger.cash[self.entity_id] = amount
+
+
+class SharedCashLedger(LedgerEngine):
+    """LedgerEngine that keeps no cash of its own once bound to a caller's dict."""
+
+    def __init__(self, step_log: bool = True):
+        super().__init__(step_log=step_log)
+        self.cash: dict[str, float] = {}
+        self._bound = False
+
+    def register_entity(self, entity_id: str, entity_type: 'EntityType',
+                        compact_id: str = '', initial_cash: float = 0.0) -> 'BalanceSheet':
+        """Register as LedgerEngine does, with the cash held in self.cash.
+
+        After bind(), an id that already has cash in the bound dict keeps that
+        cash. A different non-zero initial_cash for it is refused."""
+        if self._bound and entity_id in self.cash:
+            if initial_cash and initial_cash != self.cash[entity_id]:
+                raise ValueError(f"Entity {entity_id} already holds other cash")
+            initial_cash = self.cash[entity_id]
+        super().register_entity(entity_id, entity_type, compact_id, initial_cash)
+        sheet = _SharedCashSheet(self, entity_id=entity_id, entity_type=entity_type,
+                                 cash=initial_cash, compact_id=compact_id)
+        self.balances[entity_id] = sheet
+        return sheet
+
+    def bind(self, bal: dict[str, float]) -> None:
+        """Make bal the cash record. A registered entity missing from bal is added
+        with its registered cash. A second, different dict is refused."""
+        if bal is self.cash:
+            return
+        if self._bound:
+            raise ValueError("Ledger is already bound to another cash dict")
+        for eid in self.balances:
+            bal.setdefault(eid, self.cash[eid])
+        self.cash = bal
+        self._bound = True
+
+    def begin_step(self) -> None:
+        """Start a step. Cash the caller moved since the last step is booked as an
+        external adjustment, so close_step checks only what happens inside the step."""
+        super().begin_step()
+        total = sum(bs.cash for bs in self.balances.values())
+        self.external_cash_adjustments += total - self._cash_basis
+        self._cash_basis = total
+
 
 # ─── Adapter ─────────────────────────────────────────────────────────
 
@@ -78,7 +144,7 @@ class HarbergerMarketAdapter:
     """Adapter between Phase 8's dict balances and the existing Harberger module.
 
     Uses the canonical HarbergerMarket from src/mechanics/harberger.py internally.
-    Syncs cash between dict and LedgerEngine on each step.
+    The module's ledger reads and writes Phase 8's dict directly.
     """
 
     def __init__(
@@ -109,8 +175,8 @@ class HarbergerMarketAdapter:
         self.market_unbalanced_steps = 0
         self.market_max_imbalance = 0.0
 
-        # Create LedgerEngine
-        self.ledger = LedgerEngine(step_log=False)
+        # Ledger with no separate cash copy (see SharedCashLedger)
+        self.ledger = SharedCashLedger(step_log=False)
 
         # Register all entities
         for w in (workers or []):
@@ -153,6 +219,9 @@ class HarbergerMarketAdapter:
             val = bland.get(b['id'], 100000)
             self.market.register_parcel(f"land_{b['id']}", b['id'], val)
 
+        # Cash as the market last left it. Only used to report boundary flows.
+        self._last_cash = {eid: bs.cash for eid, bs in self.ledger.balances.items()}
+
         _log.info("Harberger adapter: %d parcels on LedgerEngine",
                   len(self.market.parcels))
 
@@ -161,30 +230,27 @@ class HarbergerMarketAdapter:
         """Expose the underlying market's parcels for inspection."""
         return self.market.parcels
 
-    # ── Dict ↔ LedgerEngine sync ──────────────────────────────────
+    # ── Boundary flows (reporting only) ───────────────────────────
 
-    def _sync_to_ledger(self, bal: dict[str, float]):
-        """Copy cash from Phase 8's dict to LedgerEngine BalanceSheets.
+    def _open_market(self, bal: dict[str, float]) -> None:
+        """Bind bal as the cash record and count what Phase 8 moved in or out.
 
         Phase 8 moves money outside the Harberger market (wages, loans, bank
         money creation). Those changes are boundary flows, not market transfers.
-        They are counted as external_flow_in / external_flow_out and written with
-        set_cash, so they show in the ledger metrics.
         """
+        self.ledger.bind(bal)
         for eid, cash in bal.items():
             if eid in self.ledger.balances:
-                delta = cash - self.ledger.get_balance(eid).cash
+                delta = cash - self._last_cash.get(eid, cash)  # new since init: no flow
                 if delta > 0:
                     self.external_flow_in += delta
                 elif delta < 0:
                     self.external_flow_out += -delta
-                if delta != 0:
-                    self.ledger.set_cash(eid, cash)
 
-    def _sync_from_ledger(self, bal: dict[str, float]):
-        """Copy cash from LedgerEngine BalanceSheets to Phase 8's dict."""
+    def _close_market(self) -> None:
+        """Remember the cash the market left, for the next boundary count."""
         for eid, bs in self.ledger.balances.items():
-            bal[eid] = bs.cash
+            self._last_cash[eid] = bs.cash
 
     # ── Harberger operations (delegated to existing module) ────────
 
@@ -198,10 +264,15 @@ class HarbergerMarketAdapter:
         """
         self.step += 1
 
-        # Sync Phase 8 dict → LedgerEngine
-        self._sync_to_ledger(bal)
+        self._open_market(bal)
         self.ledger.begin_step()
         market_before = self._total_cash()
+
+        # Who may bid is fixed by cash at the start of the step, before
+        # advance_day returns the bonds of expired bids.
+        buyer_pool = [aid for aid in all_agent_ids
+                      if bal.get(aid, 0) > 5000
+                      and aid in self.ledger.balances]
 
         # Advance market day (processes bid lifecycles)
         self.market.advance_day()
@@ -223,10 +294,6 @@ class HarbergerMarketAdapter:
         # Bidding: random agents bid on random parcels
         if self.bid_probability > 0 and self.market.parcels:
             parcel_ids = list(self.market.parcels.keys())
-            buyer_pool = [aid for aid in all_agent_ids
-                          if bal.get(aid, 0) > 5000
-                          and aid in self.ledger.balances]
-
             if buyer_pool and parcel_ids:
                 n_bidders = max(1, int(len(buyer_pool) * self.buyer_fraction))
                 for _ in range(n_bidders):
@@ -267,8 +334,7 @@ class HarbergerMarketAdapter:
         self._check_market(market_before)
         self.ledger.close_step()
 
-        # Sync LedgerEngine → Phase 8 dict (captures bond locks/unlocks, forced sales)
-        self._sync_from_ledger(bal)
+        self._close_market()
 
     def collect_lvt(self, bal: dict[str, float], collector: str = 'trust',
                     leakage: float = 0.0) -> float:
@@ -278,8 +344,7 @@ class HarbergerMarketAdapter:
         module applies the full rate per call — we pass lvt_rate/12 for monthly).
         `leakage` is the fraction of the bill that corruption leaves uncollected.
         """
-        # Sync before LVT
-        self._sync_to_ledger(bal)
+        self._open_market(bal)
         self.ledger.begin_step()
         market_before = self._total_cash()
 
@@ -293,8 +358,7 @@ class HarbergerMarketAdapter:
         self._check_market(market_before)
         self.ledger.close_step()
 
-        # Sync back
-        self._sync_from_ledger(bal)
+        self._close_market()
 
         return result.get('total_lvt', 0.0)
 
@@ -306,7 +370,7 @@ class HarbergerMarketAdapter:
     def _check_market(self, before: float) -> bool:
         """Market operations move money with transfer() only, so total cash must
         be unchanged across them. Tolerance: 0.01 absolute or 1e-9 relative,
-        whichever is larger. This check does not use set_cash."""
+        whichever is larger."""
         imbalance = abs(self._total_cash() - before)
         tol = max(0.01, 1e-9 * abs(before))
         self.market_checks += 1

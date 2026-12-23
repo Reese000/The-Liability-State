@@ -70,6 +70,7 @@ def run_ls(workers, businesses):
     insurance = InsuranceMarket(ledger, base_rate=0.05, loading_factor=1.3)
     insurance.register_insurer('ins_a', 500000)
     insurance.register_insurer('ins_b', 400000)
+    for w in workers: insurance.register_agent(w['id'], w['risk'])
 
     # Courts
     courts = CourtSystem()
@@ -107,12 +108,10 @@ def run_ls(workers, businesses):
 
         # Insurance
         for w in workers:
-            try:
-                p = insurance.price_policy(w['id'], w['risk'], 50000)
-                if p < w['cash'] * 0.1:
-                    insurance.purchase_policy(w['id'], 'ins_a', w['risk'], 50000)
-            except:
-                pass
+            if w['id'] in insurance.policies and insurance.policies[w['id']].is_active:
+                continue
+            p = insurance.price_policy('ins_a', w['id'], 50000)
+            if p < w['cash']*0.1: insurance.purchase_policy(w['id'], 'ins_a', 50000)
         insurance.run_step()
 
         # LVT + Dividend (transparent manual collection)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""18 tests for Harberger bridge adapter (wraps existing src/mechanics/harberger.py)."""
+"""Tests for Harberger bridge adapter (wraps existing src/mechanics/harberger.py)."""
 import sys, os, copy
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 sys.path.insert(0, os.path.dirname(__file__))
@@ -120,6 +120,44 @@ res_on = run_phase8([dict(d) for d in w8b], [dict(d) for d in r8b], [dict(d) for
 diff = abs(res_on['w_mean'] - res_off['w_mean'])
 check(f'Harberger changes mean wealth (diff=\${diff:>,.0f})', diff > 100)
 check('Both complete 480 steps', res_on['steps'] == 480 and res_off['steps'] == 480)
+
+# ─── Test 9: One cash record ───────────────────────────────────────
+
+print('\n=== 9. One Cash Record ===')
+w9, r9, b9 = gen_population(42)
+ad9 = create_harberger_market({'lvt_rate': 0.03}, w9, r9, b9,
+                              {e['id']: e['land'] for e in w9},
+                              {e['id']: e['land'] for e in r9},
+                              {e['id']: 100000.0 for e in b9})
+bal9 = {e['id']: e['cash'] for e in w9 + r9 + b9}
+ad9.collect_lvt(bal9)
+eid = w9[0]['id']
+bal9[eid] += 1234.5  # write behind the bridge's back
+check('Write to bal is what the ledger reads', ad9.ledger.get_balance(eid).cash == bal9[eid])
+ad9.ledger.get_balance(eid).cash -= 34.5
+check('Write to the ledger is what bal holds', ad9.ledger.get_balance(eid).cash == bal9[eid])
+try:
+    ad9.collect_lvt(dict(bal9))
+    refused = False
+except ValueError:
+    refused = True
+check('A second cash dict is refused', refused)
+bal9['late'] = 700.0
+ad9.ledger.register_entity('late', EntityType.CITIZEN)
+check('Registering after bind keeps the cash in bal', bal9['late'] == 700.0)
+market_advance = ad9.market.advance_day
+
+def leaky_advance() -> list:
+    """Advance the market, then write cash without a transfer."""
+    out = market_advance()
+    bal9[eid] += 500.0
+    return out
+
+ad9.market.advance_day = leaky_advance
+ad9.advance_step(np.random.RandomState(1), [], bal9)
+check('Write inside a market step without transfer() is detected',
+      ad9.bridge_stats()['market_unbalanced_steps'] == 1
+      and not ad9.ledger.step_metrics[-1]['balanced'])
 
 # ─── Summary ────────────────────────────────────────────────────────
 

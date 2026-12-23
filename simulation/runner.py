@@ -255,6 +255,9 @@ def main() -> dict[str, Any]:
     Returns a dict with all agents, engines, and metrics history.
     """
     random.seed(42)
+    # Assumption: the person a business injures is a random worker. A separate
+    # generator leaves the main random stream as it was.
+    victim_rng = random.Random(42)
 
     STEPS = 200
     REPORT_INTERVAL = 20
@@ -640,6 +643,7 @@ def main() -> dict[str, Any]:
                     market_wage=market_wage,
                     market_demand_factor=demand_factor,
                     available_insurers=solvent_insurers,
+                    victim_id=victim_rng.choice(workers).id,
                 )
                 # Track accident events for court case generation
                 if result.get("accident", {}).get("accident"):

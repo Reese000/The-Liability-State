@@ -151,6 +151,8 @@ def run_phase3(workers, businesses, seed, config):
         insurance = InsuranceMarket(ledger, base_rate=0.05, loading_factor=1.3)
         insurance.register_insurer('ins_a', 500000)
         insurance.register_insurer('ins_b', 400000)
+        for w in workers:
+            insurance.register_agent(w['id'], w['risk'])
         mutual_pool = 0  # Not used in risk-based mode
 
     # ── Adversarial controller ─────────────────────────────────────
@@ -266,12 +268,13 @@ def run_phase3(workers, businesses, seed, config):
             else:
                 # Risk-based InsuranceMarket
                 for w in workers:
-                    try:
-                        p = insurance.price_policy(w['id'], w['risk'], 50000)
-                        if p < ledger.balances[w['id']].cash * 0.1:
-                            insurance.purchase_policy(w['id'], 'ins_a', w['risk'], 50000)
-                    except Exception:
-                        pass
+                    insurance.agents[w['id']]['declared_risk'] = w['risk']
+                    held = insurance.policies.get(w['id'])
+                    if held is not None and held.is_active:
+                        continue
+                    p = insurance.price_policy('ins_a', w['id'], 50000)
+                    if p < ledger.balances[w['id']].cash * 0.1:
+                        insurance.purchase_policy(w['id'], 'ins_a', 50000)
                 insurance.run_step()
 
             # ── 4. Adversarial strategy evaluation ─────────────────

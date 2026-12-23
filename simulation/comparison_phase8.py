@@ -154,8 +154,9 @@ def _validate_tax_brackets(brackets):
 # balance. True: the legacy double count (capital credited with no debit, so loan cash
 # counts in net_worth twice).
 LOAN_CAPITAL_LEGACY = False
-# D26: net_worth subtracts the outstanding principal of business loans. No repayment is
-# modelled, so principal = cumulative loans issued to each business. False: legacy net_worth,
+# D26: net_worth subtracts the outstanding principal of business loans (plus unpaid loan
+# interest). With loan_repayment off (default) no loan is repaid, so principal = cumulative
+# loans issued to each business. False: legacy net_worth,
 # which counts loan-funded assets with no liability (gross-loan overstatement).
 NET_WORTH_NETS_LOANS = True
 
@@ -454,7 +455,67 @@ def run_phase8(workers, retirees, businesses, seed, config):
             shadow_n[0] += 1
         return amt
 
-    biz_debt = {}  # D26: loan principal issued to each business (id -> amount)
+    biz_debt = {}  # D26: loan principal each business still owes (id -> amount)
+
+    # Loan repayment (off by default). Assumptions, not sourced or calibrated:
+    #   loan_term_months = 60: each loan's principal falls due in equal monthly parts over 5 years.
+    #   loan_default_months = 3: a default is 3 months in a row without full payment
+    #     (about 90 days past due). The debt stays owed; nothing is written off.
+    #   Interest is the config's interest_rate, per month, on all principal still owed.
+    #     Unpaid interest stays owed and earns no interest itself.
+    repay_on = bool(C('loan_repayment', False))
+    loan_term = max(1, int(C('loan_term_months', 60)))
+    default_months = max(1, int(C('loan_default_months', 3)))
+    loan_sched = {}      # id -> principal falling due at each step
+    arrears_p = {}       # id -> overdue principal
+    arrears_i = {}       # id -> unpaid interest
+    missed_run = {}      # id -> months in a row without full payment
+    loans = {'issued': 0.0, 'repaid': 0.0, 'written_off': 0.0, 'interest_paid': 0.0,
+             'interest_charged': 0.0, 'missed': 0, 'defaults': 0}
+    loan_drift_max = [0.0]  # largest |shadow debt - biz_debt| over all checks
+
+    def _issue_loan(bid, amt, step):
+        """Record a loan already paid out by the bank: principal owed and its due dates."""
+        biz_debt[bid] = biz_debt.get(bid, 0.0) + amt
+        loans['issued'] += amt
+        if shadow is not None:
+            shadow.borrow(bid, amt, 'bank')
+        if repay_on:
+            if bid not in loan_sched:
+                loan_sched[bid] = np.zeros(STEPS + 1 + loan_term)  # includes dates after the run
+            loan_sched[bid][step + 1:step + 1 + loan_term] += amt / loan_term
+
+    def _pay_bank(bid, mech, due):
+        """Pay up to due from the business's cash to the bank; return what was paid."""
+        before = bal[bid]
+        xf(bid, 'bank', mech, due)
+        return before - bal[bid]
+
+    def _collect_loans(step):
+        """One month of repayment: interest first, then principal (overdue plus current)."""
+        for bid in loan_sched:
+            charge = biz_debt[bid] * irt
+            loans['interest_charged'] += charge
+            due_i = arrears_i.get(bid, 0.0) + charge
+            due_p = min(arrears_p.get(bid, 0.0) + float(loan_sched[bid][step]), biz_debt[bid])
+            if due_i + due_p <= 1e-6:
+                continue
+            paid_i = _pay_bank(bid, 'loan_interest', due_i)
+            paid_p = min(_pay_bank(bid, 'loan_repay', due_p), biz_debt[bid])
+            biz_debt[bid] -= paid_p
+            loans['repaid'] += paid_p
+            loans['interest_paid'] += paid_i
+            if shadow is not None and paid_p > 0:
+                shadow.repay(bid, paid_p, 'bank')
+            arrears_i[bid] = max(0.0, due_i - paid_i)
+            arrears_p[bid] = max(0.0, due_p - paid_p)
+            if arrears_i[bid] + arrears_p[bid] > 1e-6:
+                loans['missed'] += 1
+                missed_run[bid] = missed_run.get(bid, 0) + 1
+                if missed_run[bid] == default_months:
+                    loans['defaults'] += 1
+            else:
+                missed_run[bid] = 0
 
     def _loan_to_capital(biz, amt):
         """D25: move a loan increment into business capital. The cash leaves the business
@@ -471,7 +532,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
 
     def _shadow_replay():
         """D30: copy the Harberger market's new ledger transfers into the shadow. The market
-        moves cash through its own ledger and copies that into bal, so each of its transfers
+        ledger reads and writes bal itself, so each of its transfers
         is a real movement, and the shadow records it the same way. The household ledger
         needs them too: without this the land tax of a Harberger system goes unseen."""
         if harberger_market is None:
@@ -500,6 +561,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 shadow_drift_steps[0] += 1
             if not shadow.check_cash_conservation()[0]:
                 shadow_conserve_fail[0] += 1
+            _ld = max((abs(shadow.outstanding(_k) - _v) for _k, _v in biz_debt.items()), default=0.0)
+            loan_drift_max[0] = max(loan_drift_max[0], _ld)
             # Keep memory flat: the counts above are kept, the per-transfer records are not.
             shadow.transfers.clear()
             shadow.entries.clear()
@@ -934,6 +997,10 @@ def run_phase8(workers, retirees, businesses, seed, config):
                     paid = xf(w['id'], 'cpf', 'cpf_saving', sw.get(w['id'], 0) * cpf_r)
                     cpf_acct[w['id']] = cpf_acct.get(w['id'], 0.0) + paid
 
+            # ── Loan repayment (before this month's new lending) ──
+            if repay_on:
+                _collect_loans(step)
+
             # ── 11. Banking ─────────────────────────────────────
             if bnk > 0 or reserve_req > 0:
                 db = sum(bal.get(a, 0) * 0.1 for a in all_c)
@@ -952,7 +1019,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                     loan = lp * cs
                     if loan > 0 and bal['bank'] >= loan:
                         xf('bank', b_entity['id'], 'loan', loan)
-                        biz_debt[b_entity['id']] = biz_debt.get(b_entity['id'], 0.0) + loan
+                        _issue_loan(b_entity['id'], loan, step)
                         _loan_to_capital(b_entity, loan * 0.5)
                         credit_ext('bank', loan * 0.02)
 
@@ -978,7 +1045,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                         loan = loan_pool * cs * 0.15  # spread across businesses
                         if loan > 0 and bal['bank'] >= loan:
                             xf('bank', b['id'], 'creative_loan', loan)
-                            biz_debt[b['id']] = biz_debt.get(b['id'], 0.0) + loan
+                            _issue_loan(b['id'], loan, step)
                             _loan_to_capital(b, loan * 0.6)
                             # Loan recipient deposits flow back to bank
                             credit_ext('bank', loan * 0.02)  # bank profit
@@ -1122,7 +1189,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
     for r in retirees:
         nw_map[r['id']] = bal.get(r['id'], 0) + rland.get(r['id'], 0)
     for b in businesses:
-        nw_map[b['id']] = bal.get(b['id'], 0) + bland.get(b['id'], 0) + b['capital'] - (biz_debt.get(b['id'], 0.0) if NET_WORTH_NETS_LOANS else 0.0)
+        nw_map[b['id']] = bal.get(b['id'], 0) + bland.get(b['id'], 0) + b['capital'] - (biz_debt.get(b['id'], 0.0) + arrears_i.get(b['id'], 0.0) if NET_WORTH_NETS_LOANS else 0.0)
     for c in children:
         nw_map[c['id']] = bal.get(c['id'], 0) + c['land']
     nw_vals = list(nw_map.values())
@@ -1157,6 +1224,15 @@ def run_phase8(workers, retirees, businesses, seed, config):
             'drift_max': round(float(shadow_drift_max[0]), 6),
             'drift_steps': shadow_drift_steps[0],
             'conservation_fail_steps': shadow_conserve_fail[0],
+            # Loan record mirrored by the shadow (zeros when the shadow is off).
+            'loans_issued': round(shadow.loans_issued, 2) if shadow is not None else 0.0,
+            'loans_repaid': round(shadow.loans_repaid, 2) if shadow is not None else 0.0,
+            'loans_written_off': round(shadow.loans_written_off, 2) if shadow is not None else 0.0,
+            'loans_outstanding': round(shadow.outstanding(), 2) if shadow is not None else 0.0,
+            'loan_identity_gap': round(shadow.loans_issued - shadow.loans_repaid
+                                       - shadow.loans_written_off - shadow.outstanding(), 6)
+                                 if shadow is not None else 0.0,
+            'loan_drift_max': round(float(loan_drift_max[0]), 6),
         },
         # 'wealth' = total cash in ALL accounts (households, businesses, 'sys', trust, bank, escrow): headline, unchanged.
         # Capital- and land-inclusive household/business net worth is the existing 'net_worth' key below (nw_map), net of business loan principal (D26).
@@ -1178,6 +1254,18 @@ def run_phase8(workers, retirees, businesses, seed, config):
         'net_worth_gini': round(nw_gini, 4),
         'net_worth_mean': round(nw_mean, 2),
         'loan_principal_outstanding': round(float(sum(biz_debt.values())), 2),
+        'loan_repayment': repay_on,
+        'loan_principal_issued': round(float(loans['issued']), 2),
+        'loan_principal_repaid': round(float(loans['repaid']), 2),
+        'loan_principal_written_off': round(float(loans['written_off']), 2),
+        'loan_interest_charged': round(float(loans['interest_charged']), 2),
+        'loan_interest_paid': round(float(loans['interest_paid']), 2),
+        # With repayment on: principal still owed = overdue + not yet due (0 when off).
+        'loan_principal_not_yet_due': round(float(sum(s[STEPS + 1:].sum() for s in loan_sched.values())), 2),
+        'loan_arrears_principal': round(float(sum(arrears_p.values())), 2),
+        'loan_arrears_interest': round(float(sum(arrears_i.values())), 2),
+        'loan_missed_payments': loans['missed'],
+        'loan_defaults': loans['defaults'],
         'wellbeing': wellbeing,
         'child_count': child_count,
         'family_gini': round(family_gini, 4),
@@ -1195,6 +1283,9 @@ def run_phase8(workers, retirees, businesses, seed, config):
 PHASE8_DEFAULTS = {
     'labor_supply_elasticity': LABOR_SUPPLY_ELASTICITY,
     'money_creation_rate': 0.0,       # Per-capita annual new money ($), injected monthly via bank lending
+    'loan_repayment': False,          # Businesses repay loans with interest (off: principal only grows)
+    'loan_term_months': 60,           # Assumption: 5-year straight-line term (not sourced)
+    'loan_default_months': 3,         # Assumption: default after 3 months in a row without full payment
     'tax_efficiency_loss': 0.0,          # Harberger deadweight loss η (Chetty 2012)
     'healthcare_gdp_share': 0.0,
     'education_gdp_share': 0.0,
