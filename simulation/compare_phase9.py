@@ -186,6 +186,8 @@ def main():
         print('%-14s %9.0f %9.0f %9.0f %8.0f %6.1f%% %7.3f %7.0f' % (s, g('median_net_income'), g('median_less_effort'), g(
             'median_consumption'), g('consumption_tenth'), 100 * g('poverty_consumption'), g('gini_net'), g('output')))
     print('written to', os.path.relpath(a.out))
+    import report_phase9
+    report_phase9.main(['--data', a.out, '--out', os.path.join(os.path.dirname(a.out), 'phase9_tables.md')])
 
 
 if __name__ == '__main__':

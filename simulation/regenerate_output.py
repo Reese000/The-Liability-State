@@ -27,9 +27,9 @@ COUNTRIES = ('brazil', 'china', 'france', 'germany', 'india', 'japan', 'sk', 'uk
 
 # name: (command, files it writes). The ones at the top take longest.
 WRITERS = {
-    'compare_phase9': ('compare_phase9.py', 'compare_phase9.json'),
+    'compare_phase9': ('compare_phase9.py', 'compare_phase9.json phase9_tables.md'),
     'compare_systems': ('compare_systems.py', 'compare_systems.json'),
-    'holdout': ('validate_holdout.py', 'holdout.json'),
+    'holdout': ('validate_holdout.py', 'holdout.json holdout_tables.md'),
     'top1_share': ('validate_top1_share.py', 'top1_share.json'),
     'sensitivity': ('validate_sensitivity.py', 'sensitivity_results.json'),
     'montecarlo': ('validate_montecarlo.py', 'montecarlo_results.json'),

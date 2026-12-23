@@ -340,6 +340,38 @@ def report(countries: Dict[str, List[dict]], excluded: Dict[str, str],
                   f'baseline={s["market_baseline_mae"]:.4f} on {s["market_points"]} points')
 
 
+def write_tables(d: dict, path: str) -> None:
+    """The same results for people to read: what was fitted and what was predicted, apart."""
+    names = {'A': 'A, fitted on the first year, later years predicted',
+             'B': 'B, fitted on the last year, earlier years predicted',
+             'C': 'C, fitted on the other eight countries, this country predicted'}
+    bound = {'low': 'at the lower limit', 'high': 'at the upper limit', None: ''}
+    row = lambda cells: '| ' + ' | '.join(str(c) for c in cells) + ' |'
+    head = lambda *cells: [row(cells), row(['---'] * len(cells))]
+    out = ['# Holdout backtest of the Phase 8 model', '',
+           'Written by `validate_holdout.py` from the same run as `holdout.json`. The outcome is the Gini of disposable income. '
+           'The simple guess is "no change" in A and B, and the mean of the other countries in C.', '',
+           f'**{"Skill shown" if d["skill_shown"] else "No skill shown"}** (rule: {d["rule"]}). Not run: '
+           + '; '.join(f'{c} ({why})' for c, why in sorted(d['excluded'].items())) + '.', '',
+           '## Fitted', '', 'One number per line, the spread of wages. It was chosen to meet the Gini of the fit year, so these years test nothing.', '',
+           *head('Test', 'Country', 'Fit year', 'Spread of wages', 'Limit reached')]
+    out += [row([f['test'], f['country'], f['fit_year'] or 'none', f'{f["mult"]:.3f}', bound[f['bound']]]) for f in d['fitted']]
+    out += ['', '## Predicted: mean error', '',
+            *head('Test', 'Country', 'Years predicted', 'Model error', 'Error of the simple guess', 'Model better', 'Direction right')]
+    for t in 'ABC':
+        s = d['tests'][t]
+        out += [row([t, c, v['points'], f'{v["model_mae"]:.3f}', f'{v["baseline_mae"]:.3f}', 'yes' if v['model_beats_baseline'] else 'no',
+                     f'{v["signs_right"]} of {v["points"]}']) for c, v in sorted(s['by_country'].items())]
+        out.append(row([t, '**all**', s['points'], f'**{s["model_mae"]:.3f}**', f'**{s["baseline_mae"]:.3f}**',
+                        f'{s["countries_model_beats_baseline"]} of {s["countries"]}', f'{s["signs_right"]} of {s["points"]}']))
+    for t in 'ABC':
+        out += ['', f'## Predicted, test {names[t]}', '', *head('Country', 'Year', 'Actual', 'Model', 'Simple guess', 'Model error', 'Error of the guess')]
+        out += [row([r['country'], r['year'], *(f'{r[k]:.3f}' for k in ('actual', 'model', 'baseline', 'model_error', 'baseline_error'))])
+                for r in d['predicted'] if r['test'] == t]
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(out) + '\n')
+
+
 def run(jobs: int) -> int:
     """Fit, predict, report and write the result file. Returns the exit code."""
     countries, excluded = load_countries()
@@ -378,6 +410,7 @@ def run(jobs: int) -> int:
     with open(OUT_PATH, 'w', encoding='utf-8') as f:
         json.dump(rounded(result), f, indent=1, sort_keys=True)
         f.write('\n')
+    write_tables(rounded(result), os.path.join(os.path.dirname(OUT_PATH), 'holdout_tables.md'))
     print(f'\nVERDICT: {"skill shown" if skill else "NO skill shown"} under the rule '
           f'({len(cache)} simulation runs)')
     return 0 if skill else 2
