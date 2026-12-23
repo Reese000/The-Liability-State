@@ -727,3 +727,49 @@ An equal bill weighs most on those with least. Two answers against the United St
 **One large accident.** `catastrophe_phase9.py` lets one accident of 1% to 20% of a year's US output happen in year 31. The book describes what follows an insurer's failure in ways that do not agree: a fund of last resort keeps every policy paying (`4_Critiques_and_Risks/16_insurer_cascade.md`), claims are cut in proportion (`2_Laws_and_Functions/07_defense_military.md`), and firms without cover may not work. All are run. The size of the funds matters less than whether firms may go on working after their insurer has failed. No rule in the book settles that, so it is in the list for Reese in `simulation/LANE-NOTES.md`. How often such accidents come is not known, so the yearly comparison has none.
 
 **Corrected after a review by readers who had not written it.** The Georgist systems paid no police. The label of `police_free` was wrong. The cost of victims' own cover was charged to liability insurers. With open capital the stop of work was counted twice. The largest accident paid in full was given too high for small sizes when firms stop.
+
+## D62: public pensions follow the public rates and never fall below the legal minimum (2026-12-23)
+
+**What was wrong.** The model shared out a country's public pension money by rates that include private company pensions (Sweden, Denmark, Norway, the UK, India), and it knew no minimum pension.
+
+**What it does now.** The rates are the public ones (OECD, *Pensions at a Glance 2025*, table 4.2). Every old person gets at least the legal minimum (table 3.2), and the rest of the measured pension money follows lifetime pay. If the money does not cover the minimums, they are cut evenly. Three countries have no figure in the table (China, India, Singapore) and get no minimum: an assumption.
+
+**Three shapes were looked at, one after the other. None was announced in an entry beforehand.**
+
+1. The old rates, with the minimum added. If the money falls short or is left over, the minimum shrinks or grows with everything else.
+2. The public rates. The minimum is where the pension line starts, and surplus money raises the whole line, the minimum included.
+3. The public rates. The minimum is paid at its legal amount, and only the rest follows lifetime pay. **This one is used.**
+
+Shape 3 was written after the results of shapes 1 and 2 had been seen. The results of all of them on the checks against real data (errors; ten countries, 2023):
+
+| | Old rule | Shape 1 | Shape 2 | Shape 3, used | Simple guess |
+|---|---:|---:|---:|---:|---:|
+| Gini of disposable income | .032 | .030 | .023 | .025 | .033 |
+| Same, old people | .096 | .075 | .037 | .049 | .051 |
+| Poverty in household surveys | .063 | .055 | .041 | .052 | .040 |
+| Same, correlation across countries | -.68 | -.54 | -.36 | -.50 | |
+| Poor among people 65 and older, mean error in points | 9.5 | 7.8 | 7.4 | 5.1 | |
+| Same, United States (measured 23.7%) | 21.3% | 20.4% | 7.8% | 20.6% | |
+
+Working-age inequality and hours are the same in all four. Survey poverty is missed in all four, and **the order of countries is wrong in all four**: countries with much poverty in the surveys tend to have little in the model. Shape 2 comes closest in most rows. It is not used because it pays minimums far above the legal amount wherever money is left over, so that the US has 8% poor among the old against 24% measured.
+
+With shape 3 the misses go from 4 of 7 to 3 of 7. Brazil does most to spoil the order of countries: the model has nobody poor there and the survey 19%. Without Brazil the correlation is .72 and the error .031, against .026 for the guess. That was looked at after the fact and does not count as a pass.
+
+**This was the only attempt at survey poverty, and no further one is made.** Because three shapes were looked at, the better figures are weaker evidence than a prediction would be. The change stays for another reason: the old rates counted private company pensions as public ones, which is a mistake in the input whatever the fit. The results page keeps its warning about every line on the poor and the old.
+
+**What the pension rule changes in the comparison** (years 31 to 40; police paid in both columns). The Liability State pays no public pension, so its own rows hardly move.
+
+| | Old rule | New rule |
+|---|---:|---:|
+| US, spending of the poorest tenth | $29,850 | $30,370 |
+| Nordic countries, same | $29,230 | $30,130 |
+| US, poor among people 65 and older (by spending) | 5.2% | 2.9% |
+| Nordic countries, same | 11.9% | 3.6% |
+| US, middle income | $67,930 | $68,050 |
+| Nordic countries, middle income | $54,510 | $55,160 |
+| `LS_A` and `LS_B`, middle income | $84,660 and $87,890 | $84,650 and $87,880 |
+| `LS_A` and `LS_B`, spending of the poorest tenth | $18,530 and $22,680 | $18,620 and $22,780 |
+
+15 of 455 verdicts changed. Against the United States one did: `LS_B` is now more unequal in every setting (open before, because of the setting where services count as nothing). The others: six against India; three against laissez-faire, from holds to open; two against the Nordic countries; one each against South Korea, the UK and `Georgist_A`. The new run also has two more settings and a wider range for police in the random draws, so a part of these changes can come from there. Break-even points were computed again: middle income turns at 21% of the modelled rise in hours for `LS_A` and at 9% for `LS_B`.
+
+**Police at half and double the cost.** The settings `police_half` ($750 per citizen) and `police_double` ($3,080) were added, and the random draws now cover that range. That the US price holds for a private service is labelled an assumption.
