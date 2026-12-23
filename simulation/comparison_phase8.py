@@ -7,7 +7,7 @@ Phase 8b — Sectoral: healthcare, education, environment (carbon tax), elite ca
 Usage:
     from comparison_phase8 import run_phase8, gen_population, PHASE8_CONFIGS
 """
-import sys, os, copy, json, time, logging
+import sys, os, copy, json, time, logging, warnings
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
@@ -364,6 +364,18 @@ def run_phase8(workers, retirees, businesses, seed, config):
     for c in children:
         bal[c['id']] = c['cash']
     bal.update({'sys': 500_000_000, 'trust': 0, 'bank': bank_reserve})
+    unpaid = {'n': 0, 'usd': 0.0}
+
+    def sys_can_pay(amount):
+        """The outside account pays wages and returns. If it is empty the payment is skipped; count that (D56)."""
+        if amount <= 0:
+            return False
+        if bal['sys'] >= amount:
+            return True
+        unpaid['n'] += 1
+        unpaid['usd'] += amount
+        return False
+
     cpf_acct = {}  # each worker's own forced savings (D49); the cash sits in bal['cpf']
     if cpf_r > 0:
         bal['cpf'] = 0.0
@@ -678,7 +690,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                     if rank_unemp < nw_unemp * unemp_rate:  # bottom unemp_rate% are unemployed
                         inc = 0.0  # No wage income; welfare later
 
-                if inc > 0 and bal['sys'] >= inc:
+                if sys_can_pay(inc):
                     xf('sys', w['id'], 'wage', inc)
                     sw[w['id']] = inc
                 if health_share > 0 and hc_step > 0:
@@ -784,7 +796,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
             # ── C. Financialization — capital income diverted to top 10% wealthiest ──
             if fin_share > 0 and total_at_profit > 0:
                 capital_income = total_at_profit * fin_share
-                if capital_income > 0 and bal['sys'] >= capital_income:
+                if sys_can_pay(capital_income):
                     w_sorted_wealth = sorted(workers, key=lambda x: bal.get(x['id'], 0))
                     nw_fin = len(w_sorted_wealth)
                     top10_count = max(1, nw_fin // 10)
@@ -802,7 +814,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 w_sorted_pat = sorted(workers, key=lambda x: bal.get(x['id'], 0))
                 nw_pat = len(w_sorted_pat)
                 pat_pool = sum(bal.get(w['id'], 0) for w in workers) * patrimonial * 0.01
-                if pat_pool > 0 and bal['sys'] >= pat_pool:
+                if sys_can_pay(pat_pool):
                     top5 = w_sorted_pat[-max(1, nw_pat // 20):]  # top 5%
                     for w in top5:
                         gain = pat_pool * 0.4 / len(top5)  # 40% to top 5%
@@ -812,7 +824,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
             # ── Capital income concentration — top cap_income_top% get business profits ──
             if cap_income_conc > 0 and total_at_profit > 0:
                 cap_pool = total_at_profit * cap_income_conc
-                if cap_pool > 0 and bal['sys'] >= cap_pool:
+                if sys_can_pay(cap_pool):
                     n_top = max(1, int(len(workers) * min(1.0, max(0.01, cap_income_top))))
                     w_sorted_cap = sorted(workers, key=lambda x: bal.get(x['id'], 0))
                     top_cap = w_sorted_cap[-n_top:]
@@ -979,7 +991,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 w_sorted_cb = sorted(workers, key=lambda x: bal.get(x['id'], 0))
                 nw_cb = len(w_sorted_cb)
                 cb_pool = tt * child_benefit * 0.5  # up to 50% of tax revenue
-                if cb_pool > 0 and bal['sys'] >= cb_pool:
+                if sys_can_pay(cb_pool):
                     for idx_cb, w in enumerate(w_sorted_cb):
                         if idx_cb >= nw_cb // 2:
                             break  # only bottom 50%
@@ -1057,7 +1069,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 for idx_h, w in enumerate(w_sorted_wealth_h):
                     if idx_h >= nw_h * 9 // 10:  # top 10% by wealth get housing appreciation
                         h_gain = bal.get(w['id'], 0) * housing_wealth * 0.03
-                        if h_gain > 0 and bal['sys'] >= h_gain:
+                        if sys_can_pay(h_gain):
                             xf('sys', w['id'], 'housing_gain', h_gain)
                     elif idx_h < nw_h * 3 // 4:  # bottom 75% lose housing affordability
                         h_loss = bal.get(w['id'], 0) * housing_wealth * 0.005
@@ -1210,7 +1222,11 @@ def run_phase8(workers, retirees, businesses, seed, config):
     crra = compute_crra_utility(consumption_stream)
 
     _flow_check()
+    if unpaid['n']:
+        warnings.warn('the outside account ran dry: %d payments worth $%.0f were skipped; the figures of this run mean nothing'
+                      % (unpaid['n'], unpaid['usd']), RuntimeWarning, stacklevel=2)
     return {
+        'unpaid_from_sys': unpaid['usd'],
         'name': name,
         'flow_residual_max': round(float(flow_resid_max), 4),
         'flow_violations': flow_violations,

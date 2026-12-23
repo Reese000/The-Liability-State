@@ -157,6 +157,8 @@ def one(job):
     p8.SHADOW_LEDGER = False  # a check, not part of the model: same results without it
     cfg = build(p8.PHASE8_CONFIGS, variant, seed)[system]
     r = p8.run_phase8(*gen_population(seed), seed, cfg)
+    if r.get('unpaid_from_sys'):
+        raise RuntimeError(f'{variant} {system} seed {seed}: wages or returns were not paid, see DECISIONS.md D56')
     return variant, system, seed, {k: r.get(k) for k in KEEP}
 
 

@@ -35,6 +35,9 @@ def check_books():
                  dict(inheritance_tax=0.5)):
         for s in ('LS_A', 'LS_B', 'US'):
             run(s, R, opts=opts)
+    # an old person whose income sits exactly at the drawdown target once kept this one from settling
+    R = M.Rules(changes={('hours_elasticity_extensive', 'all'): 0.14, ('hours_cap', 'all'): 1.13})
+    M.Economy(R, M.Panel(25, R, CAL['sigma']), 'UBI_VAT', CAL).run()
     return 'the books of all %d systems balance in every year' % len(M.SYSTEMS)
 
 

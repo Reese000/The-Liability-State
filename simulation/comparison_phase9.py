@@ -583,8 +583,8 @@ class Economy:
         ubi = 0.0; nw = self._pay(e, t)[0]
         for i in range(80):
             disp = base - levy * up + ubi
-            if i < 10:                            # then hold them: a change of rank makes them jump
-                rate = self._save_rates(disp, old)
+            if i < 10:                            # then hold them: a change of rank makes them jump,
+                rate = self._save_rates(disp, old)          # and so does starting to draw savings down
             S = np.where(disp > 0, rate * np.maximum(disp - H['loss'], 0), disp)
             if o['saving_elasticity']:
                 ru = self.rates[id(self.US)]
@@ -597,7 +597,9 @@ class Economy:
             S = np.minimum(S, np.maximum(disp, 0) + np.minimum(disp, 0))
             goal = R('drawdown_target') * life * nw * (1 - (direct * ~old).mean() / max((e * ~old).mean(), 1))
             draw = np.where(old, np.minimum(np.maximum(goal - disp, 0), np.maximum(self.k, 0) * P.death), 0.0)
-            S = np.where(draw > 0, np.minimum(disp, 0) - draw, S)
+            if i < 10:
+                draws = draw > 0
+            S = np.where(draws, np.minimum(disp, 0) - draw, S)
             if self.book:                         # a child's dividend stays in trust until it is grown
                 S = S + np.minimum(kids, np.maximum(disp - np.maximum(S, 0), 0))
             C = disp - S; vat = r['buy'] * C

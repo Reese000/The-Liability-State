@@ -65,6 +65,17 @@ VARIANTS = {
     'full_harm': ({}, dict(full_harm=True), 'awards also pay for lost quality of life'),
     'no_pollution_fee': ({}, dict(price_pollution=False), 'the Liability State does not charge polluters'),
     'ls_costs_high': ({('state_cost_per_citizen', 'LS'): 'high'}, {}, 'defence and courts cost more'),
+    'police_paid': ({('state_cost_per_citizen', 'LS'): 5087}, {},
+                    'the Liability State also pays US prices for police, prisons and fire services'),
+    'hours_as_measured': ({('hours_elasticity_intensive', 'all'): 0.18, ('hours_elasticity_extensive', 'all'): 0.156}, {},
+                          'hours respond 0.6 times as much, which fits the hours of nine countries best'),
+    'claims_full': ({(p, s): 1 for p in ('fault_paid_work', 'fault_paid_other') for s in ('LS', 'Mutualist')}, {},
+                    'every injury caused by somebody is paid for, as the book promises'),
+    'cartel': ({}, dict(cartel=True), 'insurers collude in the first years'),
+    'no_unemployment_cover': ({}, dict(unemployment_cover=False), 'no compulsory cover against losing a job'),
+    'pensions_honoured': ({}, dict(pensions_honoured=True), 'land-tax systems pay the pensions earned before the start'),
+    'rich_return': ({}, dict(rich_return=True), 'large fortunes earn more than small ones'),
+    'inheritance_tax': ({}, dict(inheritance_tax=0.5), 'half of each estate is handed out equally, as one chapter says'),
 }
 
 
