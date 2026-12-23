@@ -773,3 +773,9 @@ With shape 3 the misses go from 4 of 7 to 3 of 7. Brazil does most to spoil the 
 15 of 455 verdicts changed. Against the United States one did: `LS_B` is now more unequal in every setting (open before, because of the setting where services count as nothing). The others: six against India; three against laissez-faire, from holds to open; two against the Nordic countries; one each against South Korea, the UK and `Georgist_A`. The new run also has two more settings and a wider range for police in the random draws, so a part of these changes can come from there. Break-even points were computed again: middle income turns at 21% of the modelled rise in hours for `LS_A` and at 9% for `LS_B`.
 
 **Police at half and double the cost.** The settings `police_half` ($750 per citizen) and `police_double` ($3,080) were added, and the random draws now cover that range. That the US price holds for a private service is labelled an assumption.
+
+**Corrected after a review of this entry.**
+
+- The two rows on poverty among people 65 and older were measured against another OECD table (*Pensions at a Glance*, 2022) and averaged over all ten countries. The file in this repository is `data/phase9_actuals.csv` (OECD Income Distribution Database). Against that file, over the nine countries other than the United States as in the other rows, the mean errors are 10.1 (old rule), 8.2, 6.5 and 5.2 points (shape 3). The measured US figure is 23.1%, not 23.7%. Shape 3 still comes closest.
+- "Ten countries, 2023" was wrong. The errors in the table are averages over nine countries; the United States is left out. The measured figures are for 2022, for Japan 2021.
+- The figures without Brazil (.72, .031, .026) mixed two ways of counting. Counted as in the table, the correlation is .50 and the error .034, against .032 for the guess. So without Brazil the model is still no better than the guess.

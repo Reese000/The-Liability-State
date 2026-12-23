@@ -13,7 +13,7 @@ Two inputs decide this, and neither is settled:
 
 **What changed since the version of commit 486ea72**
 
-- People under the Liability State now pay for private police, prisons and fire services. That takes about $2,200 a year from the middle adult and $1,600 to $1,700 from the poorest tenth. One answer changed with it: if hours do not respond, the United States is now ahead in middle income of both land-tax rates, not only of the 3% rate.
+- People under the Liability State now pay for private police, prisons and fire services. That takes about $2,200 a year from the middle adult and $1,600 to $1,700 from the poorest tenth. One answer became clearer with it: if hours do not respond, the United States is now ahead in middle income of both land-tax rates. Before, the budget-first rate was about level with it.
 - Insurers can fail, in a separate run of one large accident ([below](#one-accident-larger-than-insurers-can-pay)).
 - Public pensions no longer follow private pension rates, and nobody gets less than the legal minimum. That makes old people in the United States less poor in the model, and the budget-first rate is now more unequal than the United States in every setting (before: not in all). The model now fits measured income inequality better than a simple guess does. It still puts the countries in the wrong order on poverty.
 
@@ -37,7 +37,7 @@ Years 31 to 40, average of 20 runs with different random people and luck, US dol
 | Harm nobody pays for (rests on an assumed claim rate) | 16% | 16% | 41% | 20% | 18% | 41% | 41% |
 | Hours worked, US = 1 | 1.39 | 1.39 | 1.00 | 0.73 | 1.34 | 1.30 | 0.99 |
 
-"Income" is after taxes, plus public services at cost, minus injuries nobody paid for. A foreign column is that country's rules applied to US people and US productivity, not that country today. "Poor" means below a line drawn for the United States. By income, old people who live off savings count as poor. Today's pensions stop at once here, because the book has no rule for people already retired; paying those already earned lowers old-age poverty by income to 22% and 26%. Everyone under the Liability State pays $1,540 a year for private police, prisons and fire services, what the United States spends on them now. The first ten years are harder for the poorest tenth: $11,200 and $14,600, against $29,300 in the United States. All 19 systems: [output/phase9_tables.md](output/phase9_tables.md).
+"Income" is after taxes, plus public services at cost, minus injuries nobody paid for. A foreign column is that country's rules applied to US people and US productivity, not that country today. "Poor" means below a line drawn for the United States. By income, old people who live off savings count as poor. Today's pensions stop at once here, because the book has no rule for people already retired; paying those already earned lowers old-age poverty by income to 22% and 26%. Every citizen under the Liability State pays $1,540 a year, children included (about $1,950 per adult), for private police, prisons and fire services, what the United States spends on them now. The first ten years are harder for the poorest tenth: $11,200 and $14,600, against $29,300 in the United States. All 19 systems: [output/phase9_tables.md](output/phase9_tables.md).
 
 ## Which rankings hold
 
@@ -49,7 +49,7 @@ There were 28 settings (the main one and 27 that change a doubtful input) and on
 | Wealth of the middle adult | holds: higher | holds: higher | people must save for old age themselves |
 | Wealth share of the top 1% | holds: lower | holds: lower | but the model gets this figure wrong for the US |
 | Income of the middle adult | flips: higher in 28 of 29 | flips: higher in 28 of 29 | lower if hours do not respond |
-| Same, less the value of extra hours | flips: higher in 21 of 29 | flips: higher in 27 of 29 | as above; for `LS_A` also if they respond little |
+| Same, less the value of extra hours | flips: higher in 21 of 29 | flips: higher in 27 of 29 | as above; for `LS_A` also if they respond little or if there is no pollution fee |
 | Spending of the poorest tenth | flips: lower in 28 of 29 | flips: lower in 27 of 29 | higher only if services are worth little |
 | Share of people who are poor | flips: higher in 27 of 29 | flips: higher in 27 of 29 | as above |
 | Inequality of income | holds: **more unequal** | holds: **more unequal** | |
@@ -69,10 +69,12 @@ The names stand for a country's rules or for a kind of system. The two Georgist 
 | Same, `LS_A` only | Brazil, France, Japan and Singapore | laissez-faire and mutual firms | none |
 | Same, `LS_B` only | none | Japan and Singapore | Brazil, France and laissez-faire |
 
+One ranking is in no cell because it goes the other way: `LS_B` is less unequal than mutual firms in every setting. `LS_A` and mutual firms produce the same in the main run ($164,300).
+
 - Spending of the poorest tenth: little holds. `LS_B` is higher than laissez-faire and mutual firms; `LS_A` is lower than Brazil's rules. Against the other countries, the basic income and worker-owned firms, both land taxes give less in the main run. A few settings turn that around, mostly those where services are worth little or half of each inheritance is shared out.
 - For the poor, the best system in the main run is the one with worker-owned firms and today's US welfare state. It rests on the assumption that sharing profits costs nothing.
 
-**Several doubts at once.** With seven inputs set against the Liability State together (hours still rise, but less), middle income is $66,000 and $68,200, against $64,700 in the United States, but the poorest tenth has $10,900 and $12,800, against $30,100. With seven set in its favour, middle income is $92,300 and $93,900, against $59,100, and the poorest tenth has $26,300 and $27,800, against $21,500.
+**Several doubts at once.** With seven inputs set against the Liability State together (hours still rise, but less), middle income is $66,000 and $68,200, against $64,700 in the United States. Less the value of extra hours it is $57,900 and $60,300, so behind the United States. The poorest tenth has $10,900 and $12,800, against $30,100. With seven set in its favour, middle income is $92,300 and $93,900, against $59,100, and the poorest tenth has $26,300 and $27,800, against $21,500.
 
 ## The two land taxes
 
@@ -88,14 +90,14 @@ The yearly comparison has no such accidents, and no source says how often they c
 | 10% | −8% | −6% | −6% | −38% | −38% |
 | 20% | −15% | −15% | −17% | −44% | −49% |
 
-**What decides this is whether firms may go on working after their insurer fails.** With claims of 10%, the middle adult loses 6% of a year's income under either land tax if they may, and 38% if they must wait three months for a new insurer. In the United States the loss is 8%. The book says both things: a firm may not operate without cover, and cover carries over when an insurer fails. Three months is a guess; one and six were tried too. If cover goes on, the Liability State loses less than the United States from accidents of up to 5%, and at 10% and more it cannot be concluded who loses more. If firms must wait, it loses more at every size. Claims are paid in full there up to 16% of a year's US output with the 3% tax and 25% with the budget-first tax, because the state's dividend is the last reserve. The book also has a rule that cuts all claims in proportion; it pays 66% of them at 10%.
+**What decides this is whether firms may go on working after their insurer fails.** With claims of 10%, the middle adult loses 6% of a year's income under either land tax if they may, and 38% if they must wait three months for a new insurer. In the United States the loss is 8%. The book says both things: a firm may not operate without cover, and cover carries over when an insurer fails. Three months is a guess; one and six were tried too. If cover goes on, the Liability State loses less than the United States from accidents of up to 5%, and at 10% and more it cannot be concluded who loses more: if victims' own health and sick-pay cover rests on the same insurers, the United States loses less. If firms must wait, the Liability State loses more at every size. That assumes that some insurers fail as soon as some of their capital is gone; if none fails before all of it is gone, an accident of 2% stops nobody and the Liability State loses less. If cover goes on, claims are paid in full up to 16% of a year's US output with the 3% tax and 25% with the budget-first tax (12% and 20% if firms must wait, 12% in the United States), because the state's dividend is the last reserve. The book also has a rule that cuts all claims in proportion; it pays 66% of them at 10%.
 
 ## How far to trust it
 
 - **Today's levels: partly.** One number per country is fitted (the spread of skills). Then income inequality after taxes comes out within 0.025 on average; guessing the mean of the other countries gives 0.033. Hours worked are a little closer than the guess, and so, barely, is inequality among old people (0.049 against 0.051). Survey poverty is missed (0.052 against 0.040): the model puts the countries in the wrong order. Read every line about the poor and the old with that in mind.
 - **Change over time: no.** On held-out years of 9 countries the older model has a mean error of 0.041 in the Gini; repeating the last known value gives 0.040. It does better than that in 3 of 9 countries. Predicting earlier years from the latest one is worse: 0.056 against 0.032, better in 2 of 9. Fitted and predicted figures are listed apart in [output/holdout_tables.md](output/holdout_tables.md).
 - **Great wealth: no.** The older model gives the top 1% a wealth share of 4 to 8%; the Federal Reserve series says 23 to 29%. The new model (Phase 9, used for the tables above) starts at 37%, the OECD's figure for 2022, and drifts down to 24% in 40 years. The past series shows no such fall.
-- **The project's pass rule AC-2** (income Gini between 0.30 and 0.48, band unchanged, now on after-tax income) covers the two older models only. Phase 6 keeps 50 of 50 random draws, Phase 8 keeps 0 of 50. In Phase 8 the Liability State is inside the band every time and the United States above it every time.
+- **The project's pass rule AC-2** (income Gini between 0.30 and 0.48, band unchanged, now on after-tax income) covers the two older models only. A random draw counts only if both systems, the Liability State and the United States, are inside the band. In Phase 6 all 50 draws count. In Phase 8 none does, because the United States is above the band every time (the Liability State is inside it every time).
 - **V1 to V9** compare small theory models with published results. V1 to V4 pass. V5 to V9 miss some targets: 3 of 6, 3 of 5, 4 of 6, 4 of 6 and 3 of 10 met.
 - **The older model (Phase 8): do not quote its rankings.** Its old headline, "wealth", was a fixed $500 million. On middle income it puts the Liability State ahead of the US ($35,800 to $34,000), but only through a narrower spread of wages that has no source. With equal settings the US is ahead ($34,000 to $26,400).
 

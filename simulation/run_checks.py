@@ -102,7 +102,7 @@ CHECKS: List[Check] = [
     _t('validate_holdout.py', known='no better than a naive forecast'),
     _t('validate_top1_share.py', known='top-1% wealth share far too low'),
     _t('validate_phase9.py',
-       known='old people come out too unequal, survey poverty is wrong, wealth shares drift down'),
+       known='survey poverty is wrong, wealth shares drift down'),
 ]
 
 # Scripts with a test's name that are not in the list, and why.
