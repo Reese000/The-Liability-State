@@ -20,10 +20,10 @@
       0.1937
     ],
     "tax_gdp_pcts": [
+      22.64,
+      25.34,
       22.62,
-      25.31,
-      22.6,
-      19.89
+      19.91
     ],
     "gov_shares": [
       95.26,
@@ -39,11 +39,11 @@
         "metrics": {
           "gini": 0.1845,
           "final_gini": 0.1845,
-          "tax_gdp_pct": 22.62,
+          "tax_gdp_pct": 22.64,
           "gov_share_pct": 95.26,
           "accumulated_tax": 4994416.04,
           "total_wages": 21707311.87,
-          "total_biz_revenue": 371873.36,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 483032730.68,
           "ginis_by_step": [
@@ -67,11 +67,11 @@
         "metrics": {
           "gini": 0.192,
           "final_gini": 0.192,
-          "tax_gdp_pct": 25.31,
+          "tax_gdp_pct": 25.34,
           "gov_share_pct": 92.03,
           "accumulated_tax": 5479153.21,
           "total_wages": 21274760.68,
-          "total_biz_revenue": 370134.73,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 466658382.12,
           "ginis_by_step": [
@@ -95,11 +95,11 @@
         "metrics": {
           "gini": 0.1918,
           "final_gini": 0.1918,
-          "tax_gdp_pct": 22.6,
+          "tax_gdp_pct": 22.62,
           "gov_share_pct": 88.66,
           "accumulated_tax": 4943690.02,
           "total_wages": 21498926.81,
-          "total_biz_revenue": 371873.36,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 449561745.45,
           "ginis_by_step": [
@@ -123,11 +123,11 @@
         "metrics": {
           "gini": 0.1937,
           "final_gini": 0.1937,
-          "tax_gdp_pct": 19.89,
+          "tax_gdp_pct": 19.91,
           "gov_share_pct": 85.1,
           "accumulated_tax": 4386916.63,
           "total_wages": 21679128.63,
-          "total_biz_revenue": 373611.99,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 431500192.09,
           "ginis_by_step": [
@@ -155,10 +155,10 @@
       0.2373
     ],
     "tax_gdp_pcts": [
-      12.77,
-      13.62,
-      14.62,
-      15.82
+      12.78,
+      13.63,
+      14.63,
+      15.83
     ],
     "gov_shares": [
       94.65,
@@ -180,11 +180,11 @@
         "metrics": {
           "gini": 0.182,
           "final_gini": 0.182,
-          "tax_gdp_pct": 12.77,
+          "tax_gdp_pct": 12.78,
           "gov_share_pct": 94.65,
           "accumulated_tax": 2991322.48,
           "total_wages": 23057034.5,
-          "total_biz_revenue": 371873.36,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 479972643.2,
           "ginis_by_step": [
@@ -214,11 +214,11 @@
         "metrics": {
           "gini": 0.2044,
           "final_gini": 0.2044,
-          "tax_gdp_pct": 13.62,
+          "tax_gdp_pct": 13.63,
           "gov_share_pct": 90.37,
           "accumulated_tax": 3476263.88,
           "total_wages": 25143778.29,
-          "total_biz_revenue": 370134.73,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 458269922.7,
           "ginis_by_step": [
@@ -248,11 +248,11 @@
         "metrics": {
           "gini": 0.2205,
           "final_gini": 0.2205,
-          "tax_gdp_pct": 14.62,
+          "tax_gdp_pct": 14.63,
           "gov_share_pct": 85.63,
           "accumulated_tax": 4183212.76,
           "total_wages": 28240586.44,
-          "total_biz_revenue": 371873.36,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 434225113.51,
           "ginis_by_step": [
@@ -282,11 +282,11 @@
         "metrics": {
           "gini": 0.2373,
           "final_gini": 0.2373,
-          "tax_gdp_pct": 15.82,
+          "tax_gdp_pct": 15.83,
           "gov_share_pct": 80.31,
           "accumulated_tax": 5091071.23,
           "total_wages": 31800972.89,
-          "total_biz_revenue": 373611.99,
+          "total_biz_revenue": 351896.4,
           "steps_run": 120,
           "sys_balance": 407254010.93,
           "ginis_by_step": [

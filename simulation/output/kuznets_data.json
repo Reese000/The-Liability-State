@@ -245,7 +245,7 @@
     "inequality": "low",
     "inequality_desc": "Low (Narrow Uniform)",
     "initial_gini": 0.1682,
-    "final_gini": 0.1335
+    "final_gini": 0.1039
   },
   {
     "phase": "Phase5",
@@ -253,7 +253,7 @@
     "inequality": "mid",
     "inequality_desc": "Mid (Default)",
     "initial_gini": 0.2958,
-    "final_gini": 0.2769
+    "final_gini": 0.189
   },
   {
     "phase": "Phase5",
@@ -261,7 +261,7 @@
     "inequality": "high",
     "inequality_desc": "High (Log-normal)",
     "initial_gini": 0.3936,
-    "final_gini": 0.3472
+    "final_gini": 0.2913
   },
   {
     "phase": "Phase5",
@@ -341,7 +341,7 @@
     "inequality": "low",
     "inequality_desc": "Low (Narrow Uniform)",
     "initial_gini": 0.1682,
-    "final_gini": 0.1378
+    "final_gini": 0.1135
   },
   {
     "phase": "Phase5",
@@ -349,7 +349,7 @@
     "inequality": "mid",
     "inequality_desc": "Mid (Default)",
     "initial_gini": 0.2958,
-    "final_gini": 0.2962
+    "final_gini": 0.2031
   },
   {
     "phase": "Phase5",
@@ -357,7 +357,7 @@
     "inequality": "high",
     "inequality_desc": "High (Log-normal)",
     "initial_gini": 0.3936,
-    "final_gini": 0.3853
+    "final_gini": 0.3244
   },
   {
     "phase": "Phase5",
@@ -365,7 +365,7 @@
     "inequality": "low",
     "inequality_desc": "Low (Narrow Uniform)",
     "initial_gini": 0.1682,
-    "final_gini": 0.1347
+    "final_gini": 0.1125
   },
   {
     "phase": "Phase5",
@@ -373,7 +373,7 @@
     "inequality": "mid",
     "inequality_desc": "Mid (Default)",
     "initial_gini": 0.2958,
-    "final_gini": 0.2884
+    "final_gini": 0.1981
   },
   {
     "phase": "Phase5",
@@ -381,7 +381,7 @@
     "inequality": "high",
     "inequality_desc": "High (Log-normal)",
     "initial_gini": 0.3936,
-    "final_gini": 0.3708
+    "final_gini": 0.3137
   },
   {
     "phase": "Phase5",
@@ -413,7 +413,7 @@
     "inequality": "low",
     "inequality_desc": "Low (Narrow Uniform)",
     "initial_gini": 0.1682,
-    "final_gini": 0.1325
+    "final_gini": 0.0996
   },
   {
     "phase": "Phase5",
@@ -421,7 +421,7 @@
     "inequality": "mid",
     "inequality_desc": "Mid (Default)",
     "initial_gini": 0.2958,
-    "final_gini": 0.278
+    "final_gini": 0.1837
   },
   {
     "phase": "Phase5",
@@ -429,7 +429,7 @@
     "inequality": "high",
     "inequality_desc": "High (Log-normal)",
     "initial_gini": 0.3936,
-    "final_gini": 0.3556
+    "final_gini": 0.2933
   },
   {
     "phase": "Phase5",
@@ -461,7 +461,7 @@
     "inequality": "low",
     "inequality_desc": "Low (Narrow Uniform)",
     "initial_gini": 0.1682,
-    "final_gini": 0.1335
+    "final_gini": 0.1039
   },
   {
     "phase": "Phase5",
@@ -469,7 +469,7 @@
     "inequality": "mid",
     "inequality_desc": "Mid (Default)",
     "initial_gini": 0.2958,
-    "final_gini": 0.2769
+    "final_gini": 0.189
   },
   {
     "phase": "Phase5",
@@ -477,7 +477,7 @@
     "inequality": "high",
     "inequality_desc": "High (Log-normal)",
     "initial_gini": 0.3936,
-    "final_gini": 0.3472
+    "final_gini": 0.2913
   },
   {
     "phase": "Phase5",
@@ -485,7 +485,7 @@
     "inequality": "low",
     "inequality_desc": "Low (Narrow Uniform)",
     "initial_gini": 0.1682,
-    "final_gini": 0.1378
+    "final_gini": 0.1135
   },
   {
     "phase": "Phase5",
@@ -493,7 +493,7 @@
     "inequality": "mid",
     "inequality_desc": "Mid (Default)",
     "initial_gini": 0.2958,
-    "final_gini": 0.2962
+    "final_gini": 0.2031
   },
   {
     "phase": "Phase5",
@@ -501,6 +501,6 @@
     "inequality": "high",
     "inequality_desc": "High (Log-normal)",
     "initial_gini": 0.3936,
-    "final_gini": 0.3853
+    "final_gini": 0.3244
   }
 ]

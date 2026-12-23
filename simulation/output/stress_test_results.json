@@ -4,8 +4,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1874,
-    "wealth": 507077738.3557818,
+    "gini": 0.1665,
+    "wealth": 507077738.35578185,
     "error": ""
   },
   {
@@ -13,8 +13,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1893,
-    "wealth": 507807178.45016116,
+    "gini": 0.1811,
+    "wealth": 507807178.45016164,
     "error": ""
   },
   {
@@ -22,8 +22,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 44,
     "status": "OK",
-    "gini": 0.19,
-    "wealth": 507450799.8932768,
+    "gini": 0.1635,
+    "wealth": 507450799.8932747,
     "error": ""
   },
   {
@@ -31,8 +31,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.35577,
+    "gini": 0.164,
+    "wealth": 507077738.3557702,
     "error": ""
   },
   {
@@ -40,8 +40,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 43,
     "status": "OK",
-    "gini": 0.2108,
-    "wealth": 507807178.450157,
+    "gini": 0.1969,
+    "wealth": 507807178.4501575,
     "error": ""
   },
   {
@@ -49,8 +49,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2012,
-    "wealth": 507450799.8932761,
+    "gini": 0.1779,
+    "wealth": 507450799.8932766,
     "error": ""
   },
   {
@@ -58,8 +58,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1874,
-    "wealth": 507077738.3557818,
+    "gini": 0.1665,
+    "wealth": 507077738.35578185,
     "error": ""
   },
   {
@@ -67,8 +67,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1893,
-    "wealth": 507807178.45016116,
+    "gini": 0.1811,
+    "wealth": 507807178.45016164,
     "error": ""
   },
   {
@@ -76,8 +76,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 44,
     "status": "OK",
-    "gini": 0.19,
-    "wealth": 507450799.8932768,
+    "gini": 0.1635,
+    "wealth": 507450799.8932747,
     "error": ""
   },
   {
@@ -112,8 +112,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1892,
-    "wealth": 507077738.3557817,
+    "gini": 0.1558,
+    "wealth": 507077738.35578257,
     "error": ""
   },
   {
@@ -121,8 +121,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1993,
-    "wealth": 507807178.4501711,
+    "gini": 0.197,
+    "wealth": 507807178.45017254,
     "error": ""
   },
   {
@@ -130,8 +130,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2059,
-    "wealth": 507450799.89328355,
+    "gini": 0.1721,
+    "wealth": 507450799.89328575,
     "error": ""
   },
   {
@@ -140,7 +140,7 @@
     "seed": 42,
     "status": "OK",
     "gini": 0.1215,
-    "wealth": 507077738.3557688,
+    "wealth": 507077738.35576886,
     "error": ""
   },
   {
@@ -166,8 +166,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.35577,
+    "gini": 0.164,
+    "wealth": 507077738.3557702,
     "error": ""
   },
   {
@@ -175,8 +175,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 43,
     "status": "OK",
-    "gini": 0.2108,
-    "wealth": 507807178.450157,
+    "gini": 0.1969,
+    "wealth": 507807178.4501575,
     "error": ""
   },
   {
@@ -184,8 +184,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2012,
-    "wealth": 507450799.8932761,
+    "gini": 0.1779,
+    "wealth": 507450799.8932766,
     "error": ""
   },
   {
@@ -194,7 +194,7 @@
     "seed": 42,
     "status": "OK",
     "gini": 0.0867,
-    "wealth": 507077738.3557684,
+    "wealth": 507077738.35576844,
     "error": ""
   },
   {
@@ -203,7 +203,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.0886,
-    "wealth": 507807178.4501788,
+    "wealth": 507807178.45017886,
     "error": ""
   },
   {
@@ -221,7 +221,7 @@
     "seed": 42,
     "status": "OK",
     "gini": 0.1331,
-    "wealth": 507077738.3557778,
+    "wealth": 507077738.35577774,
     "error": ""
   },
   {
@@ -257,7 +257,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.1186,
-    "wealth": 507807178.4501767,
+    "wealth": 507807178.4501768,
     "error": ""
   },
   {
@@ -266,7 +266,7 @@
     "seed": 44,
     "status": "OK",
     "gini": 0.1176,
-    "wealth": 507450799.8932887,
+    "wealth": 507450799.8932886,
     "error": ""
   },
   {
@@ -274,8 +274,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1763,
-    "wealth": 507077738.3557817,
+    "gini": 0.1516,
+    "wealth": 507077738.35577977,
     "error": ""
   },
   {
@@ -283,8 +283,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1887,
-    "wealth": 507807178.4501715,
+    "gini": 0.1811,
+    "wealth": 507807178.45016915,
     "error": ""
   },
   {
@@ -292,8 +292,8 @@
     "stress": "STRESS_CORRUPT",
     "seed": 44,
     "status": "OK",
-    "gini": 0.199,
-    "wealth": 507450799.8932728,
+    "gini": 0.1733,
+    "wealth": 507450799.8932712,
     "error": ""
   },
   {
@@ -301,8 +301,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1869,
-    "wealth": 507077738.35577804,
+    "gini": 0.1597,
+    "wealth": 507077738.35578084,
     "error": ""
   },
   {
@@ -310,8 +310,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1854,
-    "wealth": 507807178.45016235,
+    "gini": 0.1702,
+    "wealth": 507807178.45016253,
     "error": ""
   },
   {
@@ -319,8 +319,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 44,
     "status": "OK",
-    "gini": 0.1936,
-    "wealth": 507450799.8932826,
+    "gini": 0.1667,
+    "wealth": 507450799.893282,
     "error": ""
   },
   {
@@ -328,8 +328,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.3557708,
+    "gini": 0.1748,
+    "wealth": 507077738.35577124,
     "error": ""
   },
   {
@@ -337,8 +337,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 43,
     "status": "OK",
-    "gini": 0.216,
-    "wealth": 507807178.4501578,
+    "gini": 0.1924,
+    "wealth": 507807178.45015836,
     "error": ""
   },
   {
@@ -346,8 +346,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2008,
-    "wealth": 507450799.893275,
+    "gini": 0.1793,
+    "wealth": 507450799.8932754,
     "error": ""
   },
   {
@@ -355,8 +355,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1869,
-    "wealth": 507077738.35577804,
+    "gini": 0.1597,
+    "wealth": 507077738.35578084,
     "error": ""
   },
   {
@@ -364,8 +364,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1854,
-    "wealth": 507807178.45016235,
+    "gini": 0.1702,
+    "wealth": 507807178.45016253,
     "error": ""
   },
   {
@@ -373,8 +373,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 44,
     "status": "OK",
-    "gini": 0.1936,
-    "wealth": 507450799.8932826,
+    "gini": 0.1667,
+    "wealth": 507450799.893282,
     "error": ""
   },
   {
@@ -409,8 +409,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1738,
-    "wealth": 507077738.3557798,
+    "gini": 0.1451,
+    "wealth": 507077738.35578144,
     "error": ""
   },
   {
@@ -418,8 +418,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 43,
     "status": "OK",
-    "gini": 0.207,
-    "wealth": 507807178.4501746,
+    "gini": 0.1932,
+    "wealth": 507807178.4501762,
     "error": ""
   },
   {
@@ -427,8 +427,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2011,
-    "wealth": 507450799.89328545,
+    "gini": 0.1859,
+    "wealth": 507450799.8932858,
     "error": ""
   },
   {
@@ -463,8 +463,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.3557708,
+    "gini": 0.1748,
+    "wealth": 507077738.35577124,
     "error": ""
   },
   {
@@ -472,8 +472,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 43,
     "status": "OK",
-    "gini": 0.216,
-    "wealth": 507807178.4501578,
+    "gini": 0.1924,
+    "wealth": 507807178.45015836,
     "error": ""
   },
   {
@@ -481,8 +481,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2008,
-    "wealth": 507450799.893275,
+    "gini": 0.1793,
+    "wealth": 507450799.8932754,
     "error": ""
   },
   {
@@ -500,7 +500,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.0852,
-    "wealth": 507807178.45017326,
+    "wealth": 507807178.4501733,
     "error": ""
   },
   {
@@ -509,7 +509,7 @@
     "seed": 44,
     "status": "OK",
     "gini": 0.081,
-    "wealth": 507450799.89329433,
+    "wealth": 507450799.8932943,
     "error": ""
   },
   {
@@ -527,7 +527,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.1287,
-    "wealth": 507807178.450177,
+    "wealth": 507807178.45017695,
     "error": ""
   },
   {
@@ -571,8 +571,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1735,
-    "wealth": 507077738.35577804,
+    "gini": 0.1417,
+    "wealth": 507077738.3557796,
     "error": ""
   },
   {
@@ -580,8 +580,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 43,
     "status": "OK",
-    "gini": 0.193,
-    "wealth": 507807178.4501657,
+    "gini": 0.1789,
+    "wealth": 507807178.45016575,
     "error": ""
   },
   {
@@ -589,8 +589,8 @@
     "stress": "STRESS_MONOPOLY",
     "seed": 44,
     "status": "OK",
-    "gini": 0.1938,
-    "wealth": 507450799.89327496,
+    "gini": 0.1592,
+    "wealth": 507450799.89327526,
     "error": ""
   },
   {
@@ -598,8 +598,8 @@
     "stress": "STRESS_BANKING",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1869,
-    "wealth": 507077738.35577804,
+    "gini": 0.1597,
+    "wealth": 507077738.35578084,
     "error": ""
   },
   {
@@ -607,8 +607,8 @@
     "stress": "STRESS_BANKING",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1854,
-    "wealth": 507807178.45016235,
+    "gini": 0.1702,
+    "wealth": 507807178.45016253,
     "error": ""
   },
   {
@@ -616,8 +616,8 @@
     "stress": "STRESS_BANKING",
     "seed": 44,
     "status": "OK",
-    "gini": 0.1936,
-    "wealth": 507450799.8932826,
+    "gini": 0.1667,
+    "wealth": 507450799.893282,
     "error": ""
   },
   {
@@ -625,8 +625,8 @@
     "stress": "STRESS_BANKING",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.3557708,
+    "gini": 0.1748,
+    "wealth": 507077738.35577124,
     "error": ""
   },
   {
@@ -634,8 +634,8 @@
     "stress": "STRESS_BANKING",
     "seed": 43,
     "status": "OK",
-    "gini": 0.216,
-    "wealth": 507807178.4501578,
+    "gini": 0.1924,
+    "wealth": 507807178.45015836,
     "error": ""
   },
   {
@@ -643,8 +643,8 @@
     "stress": "STRESS_BANKING",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2008,
-    "wealth": 507450799.893275,
+    "gini": 0.1793,
+    "wealth": 507450799.8932754,
     "error": ""
   },
   {
@@ -652,8 +652,8 @@
     "stress": "STRESS_BANKING",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1869,
-    "wealth": 507077738.35577804,
+    "gini": 0.1597,
+    "wealth": 507077738.35578084,
     "error": ""
   },
   {
@@ -661,8 +661,8 @@
     "stress": "STRESS_BANKING",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1854,
-    "wealth": 507807178.45016235,
+    "gini": 0.1702,
+    "wealth": 507807178.45016253,
     "error": ""
   },
   {
@@ -670,8 +670,8 @@
     "stress": "STRESS_BANKING",
     "seed": 44,
     "status": "OK",
-    "gini": 0.1936,
-    "wealth": 507450799.8932826,
+    "gini": 0.1667,
+    "wealth": 507450799.893282,
     "error": ""
   },
   {
@@ -706,8 +706,8 @@
     "stress": "STRESS_BANKING",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1738,
-    "wealth": 507077738.3557798,
+    "gini": 0.1451,
+    "wealth": 507077738.35578144,
     "error": ""
   },
   {
@@ -715,8 +715,8 @@
     "stress": "STRESS_BANKING",
     "seed": 43,
     "status": "OK",
-    "gini": 0.207,
-    "wealth": 507807178.4501746,
+    "gini": 0.1932,
+    "wealth": 507807178.4501762,
     "error": ""
   },
   {
@@ -724,8 +724,8 @@
     "stress": "STRESS_BANKING",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2011,
-    "wealth": 507450799.89328545,
+    "gini": 0.1859,
+    "wealth": 507450799.8932858,
     "error": ""
   },
   {
@@ -760,8 +760,8 @@
     "stress": "STRESS_BANKING",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.3557708,
+    "gini": 0.1748,
+    "wealth": 507077738.35577124,
     "error": ""
   },
   {
@@ -769,8 +769,8 @@
     "stress": "STRESS_BANKING",
     "seed": 43,
     "status": "OK",
-    "gini": 0.216,
-    "wealth": 507807178.4501578,
+    "gini": 0.1924,
+    "wealth": 507807178.45015836,
     "error": ""
   },
   {
@@ -778,8 +778,8 @@
     "stress": "STRESS_BANKING",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2008,
-    "wealth": 507450799.893275,
+    "gini": 0.1793,
+    "wealth": 507450799.8932754,
     "error": ""
   },
   {
@@ -797,7 +797,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.0852,
-    "wealth": 507807178.45017326,
+    "wealth": 507807178.4501733,
     "error": ""
   },
   {
@@ -806,7 +806,7 @@
     "seed": 44,
     "status": "OK",
     "gini": 0.081,
-    "wealth": 507450799.89329433,
+    "wealth": 507450799.8932943,
     "error": ""
   },
   {
@@ -824,7 +824,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.1287,
-    "wealth": 507807178.450177,
+    "wealth": 507807178.45017695,
     "error": ""
   },
   {
@@ -868,8 +868,8 @@
     "stress": "STRESS_BANKING",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1735,
-    "wealth": 507077738.35577804,
+    "gini": 0.1417,
+    "wealth": 507077738.3557796,
     "error": ""
   },
   {
@@ -877,8 +877,8 @@
     "stress": "STRESS_BANKING",
     "seed": 43,
     "status": "OK",
-    "gini": 0.193,
-    "wealth": 507807178.4501657,
+    "gini": 0.1789,
+    "wealth": 507807178.45016575,
     "error": ""
   },
   {
@@ -886,8 +886,8 @@
     "stress": "STRESS_BANKING",
     "seed": 44,
     "status": "OK",
-    "gini": 0.1938,
-    "wealth": 507450799.89327496,
+    "gini": 0.1592,
+    "wealth": 507450799.89327526,
     "error": ""
   },
   {
@@ -895,8 +895,8 @@
     "stress": "STRESS_COMBO",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1874,
-    "wealth": 507077738.3557818,
+    "gini": 0.1665,
+    "wealth": 507077738.35578185,
     "error": ""
   },
   {
@@ -904,8 +904,8 @@
     "stress": "STRESS_COMBO",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1893,
-    "wealth": 507807178.45016116,
+    "gini": 0.1811,
+    "wealth": 507807178.45016164,
     "error": ""
   },
   {
@@ -913,8 +913,8 @@
     "stress": "STRESS_COMBO",
     "seed": 44,
     "status": "OK",
-    "gini": 0.19,
-    "wealth": 507450799.8932768,
+    "gini": 0.1635,
+    "wealth": 507450799.8932747,
     "error": ""
   },
   {
@@ -922,8 +922,8 @@
     "stress": "STRESS_COMBO",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.35577,
+    "gini": 0.164,
+    "wealth": 507077738.3557702,
     "error": ""
   },
   {
@@ -931,8 +931,8 @@
     "stress": "STRESS_COMBO",
     "seed": 43,
     "status": "OK",
-    "gini": 0.2108,
-    "wealth": 507807178.450157,
+    "gini": 0.1969,
+    "wealth": 507807178.4501575,
     "error": ""
   },
   {
@@ -940,8 +940,8 @@
     "stress": "STRESS_COMBO",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2012,
-    "wealth": 507450799.8932761,
+    "gini": 0.1779,
+    "wealth": 507450799.8932766,
     "error": ""
   },
   {
@@ -949,8 +949,8 @@
     "stress": "STRESS_COMBO",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1874,
-    "wealth": 507077738.3557818,
+    "gini": 0.1665,
+    "wealth": 507077738.35578185,
     "error": ""
   },
   {
@@ -958,8 +958,8 @@
     "stress": "STRESS_COMBO",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1893,
-    "wealth": 507807178.45016116,
+    "gini": 0.1811,
+    "wealth": 507807178.45016164,
     "error": ""
   },
   {
@@ -967,8 +967,8 @@
     "stress": "STRESS_COMBO",
     "seed": 44,
     "status": "OK",
-    "gini": 0.19,
-    "wealth": 507450799.8932768,
+    "gini": 0.1635,
+    "wealth": 507450799.8932747,
     "error": ""
   },
   {
@@ -1003,8 +1003,8 @@
     "stress": "STRESS_COMBO",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1892,
-    "wealth": 507077738.3557817,
+    "gini": 0.1558,
+    "wealth": 507077738.35578257,
     "error": ""
   },
   {
@@ -1012,8 +1012,8 @@
     "stress": "STRESS_COMBO",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1993,
-    "wealth": 507807178.4501711,
+    "gini": 0.197,
+    "wealth": 507807178.45017254,
     "error": ""
   },
   {
@@ -1021,8 +1021,8 @@
     "stress": "STRESS_COMBO",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2059,
-    "wealth": 507450799.89328355,
+    "gini": 0.1721,
+    "wealth": 507450799.89328575,
     "error": ""
   },
   {
@@ -1031,7 +1031,7 @@
     "seed": 42,
     "status": "OK",
     "gini": 0.1215,
-    "wealth": 507077738.3557688,
+    "wealth": 507077738.35576886,
     "error": ""
   },
   {
@@ -1057,8 +1057,8 @@
     "stress": "STRESS_COMBO",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1943,
-    "wealth": 507077738.35577,
+    "gini": 0.164,
+    "wealth": 507077738.3557702,
     "error": ""
   },
   {
@@ -1066,8 +1066,8 @@
     "stress": "STRESS_COMBO",
     "seed": 43,
     "status": "OK",
-    "gini": 0.2108,
-    "wealth": 507807178.450157,
+    "gini": 0.1969,
+    "wealth": 507807178.4501575,
     "error": ""
   },
   {
@@ -1075,8 +1075,8 @@
     "stress": "STRESS_COMBO",
     "seed": 44,
     "status": "OK",
-    "gini": 0.2012,
-    "wealth": 507450799.8932761,
+    "gini": 0.1779,
+    "wealth": 507450799.8932766,
     "error": ""
   },
   {
@@ -1085,7 +1085,7 @@
     "seed": 42,
     "status": "OK",
     "gini": 0.0867,
-    "wealth": 507077738.3557684,
+    "wealth": 507077738.35576844,
     "error": ""
   },
   {
@@ -1094,7 +1094,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.0886,
-    "wealth": 507807178.4501788,
+    "wealth": 507807178.45017886,
     "error": ""
   },
   {
@@ -1112,7 +1112,7 @@
     "seed": 42,
     "status": "OK",
     "gini": 0.1331,
-    "wealth": 507077738.3557778,
+    "wealth": 507077738.35577774,
     "error": ""
   },
   {
@@ -1148,7 +1148,7 @@
     "seed": 43,
     "status": "OK",
     "gini": 0.1186,
-    "wealth": 507807178.4501767,
+    "wealth": 507807178.4501768,
     "error": ""
   },
   {
@@ -1157,7 +1157,7 @@
     "seed": 44,
     "status": "OK",
     "gini": 0.1176,
-    "wealth": 507450799.8932887,
+    "wealth": 507450799.8932886,
     "error": ""
   },
   {
@@ -1165,8 +1165,8 @@
     "stress": "STRESS_COMBO",
     "seed": 42,
     "status": "OK",
-    "gini": 0.1763,
-    "wealth": 507077738.3557817,
+    "gini": 0.1516,
+    "wealth": 507077738.35577977,
     "error": ""
   },
   {
@@ -1174,8 +1174,8 @@
     "stress": "STRESS_COMBO",
     "seed": 43,
     "status": "OK",
-    "gini": 0.1887,
-    "wealth": 507807178.4501715,
+    "gini": 0.1811,
+    "wealth": 507807178.45016915,
     "error": ""
   },
   {
@@ -1183,8 +1183,8 @@
     "stress": "STRESS_COMBO",
     "seed": 44,
     "status": "OK",
-    "gini": 0.199,
-    "wealth": 507450799.8932728,
+    "gini": 0.1733,
+    "wealth": 507450799.8932712,
     "error": ""
   }
 ]
