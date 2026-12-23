@@ -690,3 +690,21 @@ Faults found by workers who had not built the model, and fixed: the choice to wo
 The other nine stand, most with a limit. The important ones: the Liability State's income lead in Phase 8 comes from one setting, a smaller spread of wages, which is an assumption and not a rule of the system. With such settings made equal, LS_Full, Pure_Georgist and Mutualist_LS give the same results, and the Liability State is behind US_Style.
 
 **Correction to D55:** the count is 24 scripts, not 25.
+
+## D60: final Phase 9 results, where they turn over, and the results page (2026-12-23)
+
+**Results.** `RESULTS.md` is the page to read. It is written from three files: `output/compare_phase9.json` (19 systems, 24 settings, 20 paired seeds, 200 random draws), `output/breakeven_phase9.json` (5 seeds) and `output/compare_systems.json` (Phase 8). Both land-tax rules are run and shown side by side. Neither is chosen.
+
+**What holds against the United States** under both land taxes: higher output, higher wealth of the middle adult, a lower wealth share of the top 1%. What holds against the Liability State with the 3% rate: income is more unequal. Middle income, spending of the poorest tenth and poverty flip or stay open.
+
+**Two inputs decide the open answers**, so each was scanned from nothing to its full value. The response of hours decides middle income (level with the United States at none of it, ahead from 10% for the 3% rate). The worth of public services decides the poorest tenth (ahead only below 46% of cost for the 3% rate, 69% for the budget-first rate). Several doubtful inputs were also set together, eight against the Liability State and six for it, because one change at a time cannot show what several do at once.
+
+**One test command.** Six test scripts existed that `run_checks.py` did not run. They are in it now, and the command fails if a `test_*` or `validate_*` script is neither listed nor left out with a reason. A check that fails is marked known, not removed: the command exits 1 while any fails.
+
+**Corrections after a review of the page.** Four reviewers who had not written it compared 313 statements with the files. The numbers were right. The wording was not everywhere: "most old people have less" was not shown (the files hold poverty rates only); "all doubts" were eight chosen ones; the page did not say that pensions of people already retired stop, that insurers never fail in Phase 9, or that private police costs nothing in the main run. The first makes the Liability State look worse, the other two make it look better. The page now says so.
+
+**Old output.** The eight country backtest files and `sensitivity_results.json` still dated from June. They are written again. The country Ginis moved by less than 0.001; the sensitivity runs changed a lot, because the accounting did. `backtest_results.json` held its own run time and could therefore differ between two runs; that field is gone.
+
+**Same results on every run.** `regenerate_output.py --check` writes the 21 quicker outputs under `PYTHONHASHSEED` 0, 1 and 2: all identical. The four long ones were checked in two ways. `compare_phase9`, `compare_systems` and `breakeven_phase9` ran under all three hash seeds with fewer runs: identical. `compare_phase9` and `compare_systems` ran again in full under hash seed 0, and `validate_holdout` under hash seed 2: byte for byte the committed files. The full break-even scan was not run a second time.
+
+**State of the checks.** 46 checks: 27 pass, 2 code checks fail, 17 miss their target. All 19 were known before and are listed in `simulation/LANE-NOTES.md`. The command exits 1.
