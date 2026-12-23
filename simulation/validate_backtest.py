@@ -468,7 +468,6 @@ def run_backtest():
             'seed': SEED,
             'steps_per_period': STEPS_PER_PERIOD,
             'total_steps': TOTAL_STEPS,
-            'elapsed_seconds': round(elapsed, 1),
         },
         'completed': completed,
         'run_error': '; '.join(run_errors) or None,

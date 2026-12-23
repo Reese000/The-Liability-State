@@ -30,7 +30,7 @@ Years 31 to 40, average of 20 runs with different random people and luck, US dol
 | Harm nobody pays for (rests on an assumed claim rate) | 16% | 16% | 41% | 20% | 18% | 41% | 41% |
 | Hours worked, US = 1 | 1.39 | 1.39 | 1.00 | 0.73 | 1.34 | 1.30 | 0.99 |
 
-"Income" is after taxes, plus public services at cost, minus injuries nobody paid for. A foreign column is that country's rules applied to US people and US productivity, not that country today. "Poor" means below a line drawn for the United States. By income, old people who live off savings count as poor. Today's pensions stop at once here, because the book does not say what happens to them; paying those already earned lowers old-age poverty to 21% and 25%. The first ten years are harder for the poorest tenth: $12,700 and $16,000, against $28,300 in the United States. All 19 systems: [output/phase9_tables.md](output/phase9_tables.md).
+"Income" is after taxes, plus public services at cost, minus injuries nobody paid for. A foreign column is that country's rules applied to US people and US productivity, not that country today. "Poor" means below a line drawn for the United States. By income, old people who live off savings count as poor. Today's pensions stop at once here, because the book has no rule for people already retired; paying those already earned lowers old-age poverty to 21% and 25%. The first ten years are harder for the poorest tenth: $12,700 and $16,000, against $28,300 in the United States. All 19 systems: [output/phase9_tables.md](output/phase9_tables.md).
 
 ## Which rankings hold
 

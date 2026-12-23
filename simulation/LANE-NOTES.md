@@ -25,7 +25,7 @@ All are in `data/phase9_rules.csv` with their range. The sensitivity runs draw e
 | Singapore's state pension | 0.2 of the wage for low earners, 0 for the rest | 0 to 0.1 for average earners | assumption for a means-tested payment |
 
 ## Checks that fail, kept as findings
-`run_checks.py` marks each of these as known and still exits non-zero.
+`run_checks.py` runs 46 checks. It marks each of these as known and still exits non-zero.
 
 Code checks:
 - `test_money_creation.py`: the wealth effect (0.51%) is below its 1% threshold.
