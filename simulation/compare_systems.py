@@ -13,6 +13,7 @@ Variants:
                 between the lowest and the highest value configured for any system.
   measured      equal_us, and the five real systems also get measured tax, transfer, union
                 and saving rates (MEASURED). The invented systems have nothing to measure.
+                Every system gets the measured labour response to transfers (MEASURED_ALL).
 
 A setting stays with its system only if it is a rule that the system is defined by. Claims about
 how well a rule works (corruption, court quality, detection, overhead) have no source for the
@@ -84,6 +85,10 @@ MEASURED = {
               'minimum_wage': 0.0},
 }
 
+# Earnings lost per unit of unearned income: 0.11 in Swedish lottery data (NBER WP 21762). American
+# lottery data give about 0.5 (NBER WP 29000), above the model's own upper limit of 0.15.
+MEASURED_ALL = {'income_effect_labor': 0.11}
+
 # outcome -> +1 when more is better, -1 when less is better
 OUTCOMES = {
     'median_net_income': 1, 'median_final_income': 1, 'median_net_worth': 1,
@@ -138,6 +143,7 @@ def build(configs, variant, seed):
     for s, c in cfgs.items():
         c.update(copy.deepcopy(common))
         if variant == 'measured':
+            c.update(MEASURED_ALL)
             c.update(MEASURED.get(s, {}))
         for rule, effects in ONLY_WITH.items():
             if not c.get(rule):
