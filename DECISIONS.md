@@ -545,3 +545,61 @@ Result with the model as it was on this commit, 50 paired draws: Phase 6 keeps 4
 `flow_violations` was reported but never tested. Four mechanisms wrote one balance with no counterparty: `power_law_wealth` created $17.8M for US_Style over a run, `super_wealthy` created $1.2M for Laissez_Faire, `forced_reinvestment` destroyed $13.0M (Laissez_Faire), $18.5M (Harberger_Georgist) and $6.0M (China), and `structural_gap` destroyed up to $0.4M (seed 42). Each now pays from or to `sys`, the account that already pays wages and returns (same choice as D33). `test_invariants.py` fails on any unexplained balance change in any system.
 
 **Not changed.** Household results are the same. The mechanisms still favour whoever they favour; only the accounting is closed.
+
+## D49: mechanisms that compounded, had the wrong payer or were never read are fixed (2026-12-23)
+
+Each fix below is a coding error, not a choice of values. None was chosen by its effect on a ranking.
+
+- **Level effects compounded every year.** Demand suppression, the housing feedback, the retirement-fund liquidity trap, the 1.3 factor for the very rich and the immigrant wage penalty were multiplied in again on every call. Each now applies once. The structural wage gap is a loss per generation; it is now spread over 25 years (assumption: one generation is 25 years).
+- **Labour supply reacted to all transfers ever received.** One month of wages was compared with the running total of transfers, so after a few years every system with transfers lost its full income-effect penalty, however small the transfer. It now compares last month's transfers with a month of wages. The older runners (Phase 4, Phase 5, `expand_metrics.py`, the `validate_*` scripts with their own loop) still have the old rule.
+- **Singapore's retirement saving was paid by `sys`.** It is now withheld from the worker's own wage and counted in that worker's net worth. Assumptions: the whole 37% falls on the worker, the account earns no interest, and nothing is paid out at retirement.
+- **The UBI system collected VAT and paid no UBI.** It now pays the revenue out equally.
+- **The Nordic top surcharge** hit nobody. It now applies to the top 20% as the config says.
+- **Corruption leaked from every tax except the Harberger land tax.** It now leaks from that one too.
+- **`Dual_Compact_LS` was missing from the per-system inequality table** and silently ran with no inequality settings. It now copies `LS_Full`. Phase 8 reads no other difference between them, so the two give the same results; count them as one system.
+- The agricultural rebate in Phase 6 was paid yearly amounts monthly.
+
+`test_missing_mechanisms.py`: the check "Base hourly initialized" looked for a private field that no longer exists. It is replaced by a check that a second year does not compound.
+
+**Effect**, mean of 5 seeds (1000 to 1004), before and after. Before is the model after D48.
+
+| System | Median net income | Post-fiscal income Gini |
+|---|---|---|
+| LS_Full | 33,030 to 33,560 | 0.470 to 0.469 |
+| US_Style | 25,560 to 30,710 | 0.626 to 0.603 |
+| Nordic | 35,030 to 40,810 | 0.402 to 0.400 |
+| Singapore | 39,590 to 19,650 | 0.441 to 0.631 |
+| Pure_Georgist | 35,430 to 36,030 | 0.435 to 0.433 |
+| Mutualist_LS | 34,450 to 34,960 | 0.444 to 0.445 |
+| Laissez_Faire | 20,410 to 20,410 | 0.662 to 0.668 |
+| Worker_Coop | 37,020 to 37,450 | 0.420 to 0.421 |
+| UBI_VAT | 30,990 to 30,090 | 0.522 to 0.429 |
+| Dual_Compact_LS | 35,490 to 33,560 | 0.387 to 0.469 |
+| Harberger_Georgist | 32,030 to 31,800 | 0.483 to 0.485 |
+| China | 24,660 to 31,250 | 0.565 to 0.553 |
+| India | 16,070 to 19,220 | 0.554 to 0.543 |
+
+**Left as found.** The health premium is so small that it has no effect. The Nordic `union_premium` of 1.15 raises every wage, not only union wages. A court case is won with probability `enforcement_quality` squared.
+
+## D50: every parameter has a row that says where its value comes from (2026-12-23)
+
+`simulation/data/parameter_sources.csv` lists each value the systems use, each constant and each country figure, with one of three labels:
+- `sourced`: a page that was fetched gives this value;
+- `source_disagrees`: a page that was fetched gives a different value, shown next to the code's value;
+- `assumption`: no source was found, or the source does not support it.
+
+`simulation/check_parameter_sources.py` fails if a system uses a value with no matching row. It replaces `simulation/parameter_audit.md` as the record. Of the values set per system, 26 are sourced, 130 disagree with their source and 1,442 are assumptions. The code's values were not changed to match the sources; `compare_systems.py` runs a variant that uses the measured ones (D51).
+
+328 citations were checked a second time by a reader who had not collected them: 326 held, 2 did not and are now labelled `assumption`.
+
+## D51: systems are compared five ways, on the same people (2026-12-23)
+
+`simulation/compare_systems.py` runs every system on the same seeds, so each pair of systems differs only in its rules and settings. Five variants:
+- `configured`: the settings as they are;
+- `equal_us` and `equal_ls`: every setting that is not one of the system's own rules takes the US value, or the LS_Full value, in all systems;
+- `equal_random`: those settings are drawn at random per seed, the same draw for all systems;
+- `measured`: as `equal_us`, with the taxes, transfers and union coverage of the five real systems set to the figures in the source table.
+
+What counts as a system's own rule is the `POLICY` list in that file: tax type and rates, welfare rate, minimum wage, wage cap, ownership form and similar. Wage spread, education gaps, court quality, corruption, inheritance and similar outcomes are not rules, so they are made equal.
+
+Rule set before the first full run: a comparison "holds" only if one system is ahead in at least 95% of the seeds in every variant. If the leader changes between variants, it "flips". Otherwise it is "open".

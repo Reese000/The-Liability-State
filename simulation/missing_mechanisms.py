@@ -309,6 +309,25 @@ def apply_gov_service_productivity(config, rng, workers, retirees, businesses, b
 
 # ═══════════════════════════════════════════════════════════════════════
 #  Mechanism 5: Forced savings externalities
+GENERATION_YEARS = 25  # assumption: turns a per-generation fraction into a yearly one
+
+
+def _set_factor(agent, key, name, factor):
+    """Hold each lasting effect on agent[key] as one named factor (D49).
+
+    Setting a factor again replaces the old value, so an effect that is meant to
+    hold at a level does not compound, two effects multiply, and growth made
+    elsewhere is kept.
+    """
+    held = agent.setdefault('_factors', {})
+    old = held.get((key, name), 1.0)
+    if factor != old:
+        agent[key] = agent[key] * factor / old
+        held[(key, name)] = factor
+        if key == 'hourly':
+            agent['monthly'] = agent['hourly'] * 160
+
+
 def apply_forced_savings_externalities(config, rng, workers, retirees, businesses, bal, step, step_metrics):
     """Negative externalities from forced savings (CPF-style).
     
@@ -317,7 +336,7 @@ def apply_forced_savings_externalities(config, rng, workers, retirees, businesse
     2. Demand suppression: high savings → reduced consumption → lower business TFP
     3. Housing feedback: savings channeled into housing → price inflation
     
-    Initializes _base_hourly on first call so wage modifications don't compound.
+    Each effect is one named factor, so they multiply and wage and TFP growth is kept (D49).
     """
     liq_trap = float(config.get('cpf_liquidity_trap', 0.0))
     demand_supp = float(config.get('cpf_demand_suppression', 0.0))
@@ -325,14 +344,6 @@ def apply_forced_savings_externalities(config, rng, workers, retirees, businesse
     
     if liq_trap <= 0 and demand_supp <= 0 and housing_fb <= 0:
         return {}
-    
-    # Initialize baseline wages for all workers (one-time)
-    for w in workers:
-        if '_base_hourly' not in w:
-            w['_base_hourly'] = w.get('hourly', 20)
-    for b in businesses:
-        if '_base_tfp' not in b and 'tfp' in b:
-            b['_base_tfp'] = b['tfp']
     
     cpf_rate = float(config.get('cpf_rate', 0.0))
     savings_rate = cpf_rate
@@ -347,9 +358,7 @@ def apply_forced_savings_externalities(config, rng, workers, retirees, businesse
         liq_factor = max(0.85, liq_factor)
         
         for w in workers:
-            base = w.get('_base_hourly', 20)
-            w['hourly'] = base * liq_factor
-            w['monthly'] = w['hourly'] * 160
+            _set_factor(w, 'hourly', 'cpf_liquidity_trap', liq_factor)
         
         results['liq_factor'] = liq_factor
     
@@ -360,8 +369,7 @@ def apply_forced_savings_externalities(config, rng, workers, retirees, businesse
         
         for b in businesses:
             if 'tfp' in b:
-                base_tfp = b.get('_base_tfp', b['tfp'])
-                b['tfp'] = base_tfp * demand_factor
+                _set_factor(b, 'tfp', 'cpf_demand_suppression', demand_factor)
         
         results['demand_factor'] = demand_factor
     
@@ -371,9 +379,7 @@ def apply_forced_savings_externalities(config, rng, workers, retirees, businesse
         housing_factor = max(0.90, housing_factor)
         
         for w in workers:
-            base = w.get('_base_hourly', 20)
-            w['hourly'] = base * housing_factor
-            w['monthly'] = w['hourly'] * 160
+            _set_factor(w, 'hourly', 'cpf_housing_feedback', housing_factor)
         
         results['housing_factor'] = housing_factor
     
@@ -895,9 +901,7 @@ def apply_super_wealthy(config, rng, workers, retirees, businesses, bal, step, s
     wage_premium_total = 0.0
     for w in workers:
         if w.get('_super_wealthy'):
-            base_hr = w.get('_base_hourly', w.get('hourly', 20))
-            w['hourly'] = base_hr * 1.3
-            w['monthly'] = w['hourly'] * 160
+            _set_factor(w, 'hourly', 'super_wealthy', 1.3)
             wage_premium_total += w['monthly'] * 0.3
 
     # Monthly capital income: super-wealthy receive business profits directly
@@ -1131,9 +1135,12 @@ def apply_immigrant_wedge(config, rng, workers, retirees, businesses, bal, step,
     # Also apply income tax exemption for immigrants
     # Reassign immigrants every 12 steps to track changing wage order
     if step % 12 == 1:
+        for w in workers:
+            _set_factor(w, 'hourly', 'immigrant', 1.0)
         sorted_by_wage = sorted(workers, key=lambda w: w.get('hourly', 20))
         n_imm_reassign = max(1, int(len(workers) * min(share, 0.95)))
-        # Clear existing tags
+        # Clear existing tags. The order is by wage before the penalty, so a worker
+        # is not tagged again only because of the penalty itself.
         for w in workers:
             w.pop('_immigrant', None)
         for w in sorted_by_wage[:n_imm_reassign]:
@@ -1149,11 +1156,10 @@ def apply_immigrant_wedge(config, rng, workers, retirees, businesses, bal, step,
         if not w.get('_immigrant'):
             continue
         n_imm += 1
-        hr = w.get('hourly', 20)
-        suppressed = hr * penalty
-        w['hourly'] = max(hr - suppressed, 7.25)
-        w['monthly'] = w['hourly'] * 160
-        total_suppression += suppressed
+        hr = w['hourly'] / w.get('_factors', {}).get(('hourly', 'immigrant'), 1.0)
+        floor = min(1.0, 7.25 / hr) if hr > 0 else 1.0
+        _set_factor(w, 'hourly', 'immigrant', max(1.0 - penalty, floor))
+        total_suppression += hr - w['hourly']
 
     if step % 60 == 0 and n_imm > 0:
         _log.info("Immigrant wedge: %d workers, avg suppression=$%.0f/mo",
@@ -1347,7 +1353,9 @@ def apply_structural_gap(config, rng, workers, retirees, businesses, bal, step, 
             # Persistent gap: reduce wealth growth for disadvantaged groups
             wid = w['id']
             wealth = bal.get(wid, 0)
-            gap_penalty = wealth * recurrence * (1.0 - mult)
+            # `recurrence` is per generation, so the yearly rate is its 1/25th root (D49).
+            yearly = 1.0 - (1.0 - recurrence * (1.0 - mult)) ** (1.0 / GENERATION_YEARS)
+            gap_penalty = wealth * yearly
             if gap_penalty > 0 and bal.get(wid, 0) >= gap_penalty:
                 bal[wid] = bal.get(wid, 0) - gap_penalty
                 bal['sys'] = bal.get('sys', 0) + gap_penalty
@@ -1356,7 +1364,7 @@ def apply_structural_gap(config, rng, workers, retirees, businesses, bal, step, 
             # Also suppress wage growth for disadvantaged groups
             if mult < 1.0:
                 hr = w.get('hourly', 20)
-                wage_penalty = hr * recurrence * (1.0 - mult) * 0.5
+                wage_penalty = hr * yearly * 0.5
                 w['hourly'] = max(hr - wage_penalty, 7.25)
                 w['monthly'] = w['hourly'] * 160
 

@@ -113,9 +113,12 @@ b_fs = make_businesses()
 for b in b_fs:
     b['_base_tfp'] = b['tfp']
 result_fs = apply_forced_savings_externalities(config_fs, rng, w_fs, [], b_fs, {}, 13, {})  # step 13 = annual trigger
-check('Base hourly initialized', '_base_hourly' in w_fs[0])
 check('Wage reduced (liquidity trap)', w_fs[0]['hourly'] < 20.0)
 check('TFP reduced (demand suppression)', b_fs[0]['tfp'] < 1.0)
+# These are level effects: a second year must not cut the wage or the TFP again (D49).
+once = (w_fs[0]['hourly'], b_fs[0]['tfp'])
+apply_forced_savings_externalities(config_fs, rng, w_fs, [], b_fs, {}, 25, {})
+check('Second year does not compound', max(abs(w_fs[0]['hourly'] - once[0]), abs(b_fs[0]['tfp'] - once[1])) < 1e-9)
 
 config_nofs = {'cpf_liquidity_trap': 0.0, 'cpf_demand_suppression': 0.0, 'cpf_housing_feedback': 0.0}
 check('All zero returns empty', apply_forced_savings_externalities(config_nofs, rng, [], [], [], {}, 1, {}) == {})

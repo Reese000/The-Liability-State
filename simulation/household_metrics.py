@@ -27,14 +27,15 @@ YEAR = 12
 MARKET = {'wage', 'coop', 'int', 'financial_income', 'patrimonial_rent',
           'capital_income', 'housing_gain'}
 MARKET_COST = {'housing_cost'}
-DIRECT_TAX = {'itax', 'lvt', 'pen', 'reuni_penalty', 'cpf_contrib'}
+DIRECT_TAX = {'itax', 'lvt', 'pen', 'reuni_penalty'}
 INDIRECT_TAX = {'vat'}
-TRANSFER = {'div', 'welf', 'child_benefit', 'cpf', 'solidarity', 'agri_rebate', 'ubi'}
+TRANSFER = {'div', 'welf', 'child_benefit', 'solidarity', 'agri_rebate', 'ubi'}
 COMPENSATION = {'claim', 'judge', 'restitution'}
 INSURANCE = {'prem', 'health_prem'}
 # Swaps of land for cash, and bonds held in escrow, are not income.
 CAPITAL_TRANSFER = {'bequest', 'inherit', 'loan', 'harberger_bond', 'harberger_bond_refund',
-                    'harberger_sale', 'harberger_refusal_penalty'}
+                    'harberger_sale', 'harberger_refusal_penalty',
+                    'cpf_saving'}  # forced saving: still the worker's own money
 # Taxes paid by businesses: public revenue, but no person's direct tax.
 BUSINESS_TAX = {'ctax', 'carbon_tax'}
 REVENUE = DIRECT_TAX | INDIRECT_TAX | BUSINESS_TAX

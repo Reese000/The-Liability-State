@@ -221,7 +221,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
     wrc = C('wage_ratio_cap', 5)  # Legacy — see top_marginal_surcharge
     # ── Top marginal rate surcharge (replaces arbitrary wage_ratio_cap) ──
     top_surcharge = float(C('top_marginal_surcharge', 0.0))   # Additional rate on top earners (0-1)
-    top_surcharge_thresh = float(C('top_surcharge_threshold', 0.8))  # Top fraction who pay it (default 20%)
+    top_surcharge_thresh = float(C('top_surcharge_threshold', 0.8))  # Rank above which it is paid (0.8 = top 20%)
     uv = C('use_vat', False)
     vat_r = C('vat_rate', 0.20)
     wel_r = C('welfare_rate', 0.0)
@@ -363,6 +363,9 @@ def run_phase8(workers, retirees, businesses, seed, config):
     for c in children:
         bal[c['id']] = c['cash']
     bal.update({'sys': 500_000_000, 'trust': 0, 'bank': bank_reserve})
+    cpf_acct = {}  # each worker's own forced savings (D49); the cash sits in bal['cpf']
+    if cpf_r > 0:
+        bal['cpf'] = 0.0
     if use_harberger:
         bal[HARBERGER_ESCROW] = 0.0
     # Flow check baseline (D21): taken before the Harberger market is built, so any
@@ -411,6 +414,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 _kt = EntityType.CITIZEN
             shadow.register_entity(_k, _kt, initial_cash=_v)
     cum_tr = {a: 0.0 for a in all_c}
+    cum_tr_prev = dict(cum_tr)
+    tr_last = dict(cum_tr)
     hist = {'gini': [], 'wealth': [], 'wmin': [], 'wmean': [], 'div': []}
     pc = 0.0
     run_error = None
@@ -435,17 +440,19 @@ def run_phase8(workers, retirees, businesses, seed, config):
     hh = HouseholdLedger(wid + [r['id'] for r in retirees])  # D43: income and harm per adult
 
     def xf(fr, to, mech, amt):
+        """Move cash and return the amount that moved."""
         if amt <= 0 or fr not in bal or to not in bal:
-            return
+            return 0.0
         amt = min(amt, bal[fr])
         if amt <= 0:
-            return
+            return 0.0
         bal[fr] -= amt
         bal[to] += amt
         hh.flow(fr, to, mech, amt)
         if shadow is not None:
             shadow.transfer(fr, to, mech, amt)
             shadow_n[0] += 1
+        return amt
 
     biz_debt = {}  # D26: loan principal issued to each business (id -> amount)
 
@@ -499,6 +506,9 @@ def run_phase8(workers, retirees, businesses, seed, config):
 
     for step in range(1, STEPS + 1):
         _flow_check()
+        # D49: labour supply reacts to last month's transfers, not to all transfers ever received.
+        tr_last = {a: v - cum_tr_prev.get(a, 0.0) for a, v in cum_tr.items()}
+        cum_tr_prev = dict(cum_tr)
         try:
             dmult = 0.85 if (ue and step == STEPS // 4) else 1.0
 
@@ -539,10 +549,9 @@ def run_phase8(workers, retirees, businesses, seed, config):
                 after = eff_hr * (1 - inc_tx) if tx == 'income' else eff_hr
                 lr = (after / eff_hr) ** labor_elast if eff_hr > 0 else 1.0
                 if ie > 0:
-                    ti = cum_tr[w['id']]
                     bi = w['monthly'] * lr
-                    if bi + ti > 0:
-                        lr *= max(.5, 1 - ie * ti / (bi + ti))
+                    if bi > 0:  # earnings fall by `ie` for each unit of transfers
+                        lr *= max(.5, 1 - ie * tr_last.get(w['id'], 0.0) / bi)
                 # ── Wage dispersion multiplier ──
                 wv_factor = rng.uniform(*WAGE_VARIABILITY)
                 inc = w['monthly'] * lr * wv_factor * un_p
@@ -806,7 +815,8 @@ def run_phase8(workers, retirees, businesses, seed, config):
 
             if tx == 'lvt':
                 if use_harberger and harberger_market is not None:
-                    tt += harberger_market.collect_lvt(bal, collector='trust')
+                    # D49: corruption leaks from this land tax at the same rate as from every other tax.
+                    tt += harberger_market.collect_lvt(bal, collector='trust', leakage=1.0 - clk)
                     _shadow_replay()
                 else:
                     for el, lm in [(workers, wland), (retirees, rland), (businesses, bland)]:
@@ -839,7 +849,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
                         w_sorted_tax = sorted(workers, key=lambda x: bal.get(x['id'], 0))
                         rank_tax = next((j for j, wj in enumerate(w_sorted_tax) if wj['id'] == w['id']), 0)
                         nw_tax = len(w_sorted_tax)
-                        if rank_tax >= nw_tax * (1.0 - top_surcharge_thresh):
+                        if rank_tax >= nw_tax * top_surcharge_thresh:  # D49: the top 20%, not the top 80%
                             t += wage_amt * top_surcharge * clk
                     if t > 0:
                         xf(w['id'], 'sys', 'itax', t)
@@ -865,6 +875,14 @@ def run_phase8(workers, retirees, businesses, seed, config):
                     for c in all_c:
                         xf('trust', c, 'div', pc)
                         cum_tr[c] += pc
+
+            # ── 7b. UBI paid from VAT (D49) ─────────────────────
+            if uv and tt > 0:
+                pu = tt * (1 - blt) / len(all_c)
+                if pu > 0:
+                    for c in all_c:
+                        xf('sys', c, 'ubi', pu)
+                        cum_tr[c] += pu
 
             # ── 8. Courts ───────────────────────────────────────
             elt = ACCIDENT_PROBABILITY * enq
@@ -911,11 +929,10 @@ def run_phase8(workers, retirees, businesses, seed, config):
 
             # ── 10. CPF ─────────────────────────────────────────
             if cpf_r > 0:
-                cpf_t = sum(sw.get(w['id'], 0) * cpf_r for w in workers)
-                if cpf_t > 0:
-                    pcpf = cpf_t / len(all_c)
-                    for a in all_c:
-                        xf('sys', a, 'cpf', pcpf)
+                # D49: forced saving. It leaves the worker's own wage and stays the worker's own.
+                for w in workers:
+                    paid = xf(w['id'], 'cpf', 'cpf_saving', sw.get(w['id'], 0) * cpf_r)
+                    cpf_acct[w['id']] = cpf_acct.get(w['id'], 0.0) + paid
 
             # ── 11. Banking ─────────────────────────────────────
             if bnk > 0 or reserve_req > 0:
@@ -1101,7 +1118,7 @@ def run_phase8(workers, retirees, businesses, seed, config):
     # Net worth
     nw_map = {}
     for w in workers:
-        nw_map[w['id']] = bal.get(w['id'], 0) + wland.get(w['id'], 0)
+        nw_map[w['id']] = bal.get(w['id'], 0) + wland.get(w['id'], 0) + cpf_acct.get(w['id'], 0.0)
     for r in retirees:
         nw_map[r['id']] = bal.get(r['id'], 0) + rland.get(r['id'], 0)
     for b in businesses:
@@ -1293,6 +1310,9 @@ SECTORAL = {
                           'inheritance_flow_fraction': 0.02, 'inheritance_concentration': 0.5,
                           'forced_reinvestment': True, 'reinvestment_rate': 0.4, 'idle_cash_threshold': 0.3},
 }
+# D49: Dual_Compact_LS had no entry and so ran with no wage dispersion, no education gap and no
+# health or education cost. It is LS_Full with a second compact, so it takes LS_Full's values.
+SECTORAL['Dual_Compact_LS'] = dict(SECTORAL['LS_Full'])
 for name, overrides in SECTORAL.items():
     if name in PHASE8_CONFIGS:
         PHASE8_CONFIGS[name].update(overrides)

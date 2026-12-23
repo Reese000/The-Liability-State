@@ -254,6 +254,8 @@ def run_phase6(workers, retirees, businesses, seed, config):
     rland = {r['id']: r['land'] for r in retirees}
     bland = {b['id']: rng.uniform(50000, 200000) for b in businesses}
     cum_tr = {a: 0.0 for a in all_c}
+    cum_tr_prev = dict(cum_tr)
+    tr_last = dict(cum_tr)
     hist = {'gini': [], 'wealth': [], 'wmin': [], 'wmean': [], 'div': []}
     pc = 0.0
 
@@ -325,6 +327,9 @@ def run_phase6(workers, retirees, businesses, seed, config):
 
     # ─── Main loop ──────────────────────────────────────────
     for step in range(1, STEPS + 1):
+        # D49: labour supply reacts to last month's transfers, not to all transfers ever received.
+        tr_last = {a: v - cum_tr_prev.get(a, 0.0) for a, v in cum_tr.items()}
+        cum_tr_prev = dict(cum_tr)
         try:
             dmult = 0.85 if (ue and step == STEPS // 4) else 1.0
 
@@ -334,10 +339,9 @@ def run_phase6(workers, retirees, businesses, seed, config):
                 after = w['hourly'] * (1 - inc_tx) if tx == 'income' else w['hourly']
                 lr = (after / w['hourly']) ** LABOR_SUPPLY_ELASTICITY if w['hourly'] > 0 else 1.0
                 if ie > 0:
-                    ti = cum_tr[w['id']]
                     bi = w['monthly'] * lr
-                    if bi + ti > 0:
-                        lr *= max(.5, 1 - ie * ti / (bi + ti))
+                    if bi > 0:  # earnings fall by `ie` for each unit of transfers
+                        lr *= max(.5, 1 - ie * tr_last.get(w['id'], 0.0) / bi)
                 inc = w['monthly'] * lr * rng.uniform(*WAGE_VARIABILITY) * un_p
                 if min_wage > 0:
                     inc = max(inc, min_wage)
@@ -522,8 +526,9 @@ def run_phase6(workers, retirees, businesses, seed, config):
                         pid = f"wland_{wid_}"
                         if pid in harv.parcels:
                             p = harv.get_parcel(pid)
-                            std = lvt_r * p.assessed_for_lvt
-                            agri = agri_lvt_r * p.assessed_for_lvt
+                            # D49: the bill above is for one month, so the rebate is too.
+                            std = harv.lvt_rate * p.assessed_for_lvt
+                            agri = agri_lvt_r / 12.0 * p.assessed_for_lvt
                             refund = std - agri
                             if refund > 0:
                                 r_amt = min(refund, bal.get('trust', 0))

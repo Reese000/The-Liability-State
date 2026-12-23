@@ -270,11 +270,13 @@ class HarbergerMarketAdapter:
         # Sync LedgerEngine → Phase 8 dict (captures bond locks/unlocks, forced sales)
         self._sync_from_ledger(bal)
 
-    def collect_lvt(self, bal: dict[str, float], collector: str = 'trust') -> float:
+    def collect_lvt(self, bal: dict[str, float], collector: str = 'trust',
+                    leakage: float = 0.0) -> float:
         """Collect LVT using the existing module's assess_lvt.
 
         LVT is assessed on declared_value, using the annual rate (the existing
         module applies the full rate per call — we pass lvt_rate/12 for monthly).
+        `leakage` is the fraction of the bill that corruption leaves uncollected.
         """
         # Sync before LVT
         self._sync_to_ledger(bal)
@@ -282,7 +284,12 @@ class HarbergerMarketAdapter:
         market_before = self._total_cash()
 
         # Use existing module's assess_lvt
-        result = self.market.assess_lvt(collector=collector)
+        full_rate = self.market.lvt_rate
+        self.market.lvt_rate = full_rate * (1.0 - leakage)
+        try:
+            result = self.market.assess_lvt(collector=collector)
+        finally:
+            self.market.lvt_rate = full_rate
         self._check_market(market_before)
         self.ledger.close_step()
 
