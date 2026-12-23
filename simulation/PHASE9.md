@@ -72,7 +72,7 @@ Hours: published elasticities make hours differ more between countries than they
 
 - Police, prisons and fire services are not in its costs in the main run, because the book makes them private and gives no price. Variant: `police_paid`.
 - Nobody is harmed by the loss of rules that work before the damage (inspection, licensing, drug approval). Not modelled.
-- State spending other than services (roads, research, administration) is counted as worth nothing to people. Only other systems pay for it. Variant: `other_state_full`.
+- State spending other than cash, services, defence and order (roads, research, administration) is counted as worth nothing to people. The other countries pay for it in the model. The United States does not: its taxes do not even cover the rest, so nothing is charged and nothing is counted. Variant: `other_state_full`, which changes nothing for the United States.
 - Its extra hours are far outside the range the elasticities were measured in, and sit near the cap.
 - Insurers never fail, and every business is insured.
 - Land taxation lowers the price of land. The owners' loss appears in wealth, but people do not spend less because of it.
@@ -99,5 +99,6 @@ Hours: published elasticities make hours differ more between countries than they
 ```
 python3 compare_phase9.py                    24 variants x 20 seeds and 200 random draws (about 30 minutes)
 python3 compare_phase9.py --seeds 2 --draws 0 --variants main hours_fixed
+python3 breakeven_phase9.py                  where the answer against the US turns over, and all doubts at once
 python3 validate_phase9.py
 ```
