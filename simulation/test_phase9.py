@@ -161,6 +161,9 @@ def check_large_accident():
             assert np.allclose(r['output'][:3], none['output'][:3]), 'the accident acts before it happens'
         assert paid == sorted(paid) and paid[0] < paid[1], f'{s}: more layers must not pay less: {paid}'
         assert (paid[2] > paid[1]) == (s != 'US'), 'only the book has a dividend to cut'
+        assert x['own_cover'] > 0 and x['loss_paid'] > 0.2, 'own cover pays whatever insurers do'
+        less = go(s, dict(event(0.2, ('capital',)), own='pool'))[1]
+        assert less['own_cover'] == 0 and less['claims_paid'] < paid[0], 'own cover on the same insurers strains them more'
         stopped, x = go(s, event(0.2, ('capital',), 6))
         assert abs(stopped['output'][3] / none['output'][3] - (1 - x['stopped'])) < 0.02 and x['stopped'] == 0.5
         assert go(s, dict(event(0.02, stop=6), fail='late'))[1]['stopped'] == 0, 'insurers that can pay do not fail'
@@ -178,9 +181,9 @@ def check_large_accident():
 
 
 def check_police_bill():
-    """What private police cost shows up in income, and only under the book's rules."""
+    """What private police cost shows up in income wherever the state lives on land tax."""
     R = M.Rules(); price = R('security_per_citizen', 'LS')
-    for s in ('LS_A', 'LS_B'):
+    for s in ('LS_A', 'LS_B', 'Georgist_A'):
         a, b = run(s, R, opts=dict(security='nobody'), years=1), run(s, R, years=1)
         cost = (a['mean_net_income'] - b['mean_net_income'])[0]       # the poorer work a little more
         cost = (cost + (b['output'] - a['output'])[0]) * R('adults_per_citizen')

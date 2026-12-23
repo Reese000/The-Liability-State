@@ -23,7 +23,7 @@ Phase 8 could not carry a comparison (D43 to D55 and `LANE-NOTES.md`):
 5. **Injuries** happen at measured US rates. A legal system decides how many are claimed, how many are paid, what lawyers take, and how much injurers are deterred.
 6. **Savings** build up capital. Large differences in wealth come from skill, luck and inheritance.
 
-Every rule is one row in `data/phase9_rules.csv`: 571 rows, of which 243 have a fetched source, 170 are computed from sourced figures, 156 are labelled `assumption`, and 2 come from the book.
+Every rule is one row in `data/phase9_rules.csv`: 577 rows, of which 246 have a fetched source, 172 are computed from sourced figures, 157 are labelled `assumption`, and 2 come from the book.
 
 ## The systems
 
@@ -48,7 +48,7 @@ The headline is `median_net_income`: what the middle adult has in a year from wo
 
 ## Checks
 
-`python3 test_phase9.py` (10 code checks, all pass): books balance in all 19 systems, a leak is noticed, the dividend adds up, switches do something, the result does not depend on hash order.
+`python3 test_phase9.py` (12 code checks, all pass): books balance in all 19 systems, a leak is noticed, the dividend adds up, switches do something, the result does not depend on hash order.
 
 `python3 validate_phase9.py` compares with measured figures of up to nine countries. One number, the spread of skills, is fitted per country to the market-income Gini. The rest is predicted. The bar is a simple guess (the mean of the other countries).
 
@@ -70,11 +70,10 @@ Hours: published elasticities make hours differ more between countries than they
 
 **These favour the Liability State:**
 
-- Police, prisons and fire services are not in its costs in the main run, because the book makes them private and gives no price. Variant: `police_paid`.
 - Nobody is harmed by the loss of rules that work before the damage (inspection, licensing, drug approval). Not modelled.
 - State spending other than cash, services, defence and order (roads, research, administration) is counted as worth nothing to people. The other countries pay for it in the model. The United States does not: its taxes do not even cover the rest, so nothing is charged and nothing is counted. Variant: `other_state_full`, which changes nothing for the United States.
 - Its extra hours are far outside the range the elasticities were measured in, and sit near the cap.
-- Insurers never fail, and every business is insured.
+- Every business is insured, and in the yearly comparison insurers never fail. One accident too large for them is a separate test, below.
 - Land taxation lowers the price of land. The owners' loss appears in wealth, but people do not spend less because of it.
 - The hours people work under a land tax assume jobs exist for them.
 
@@ -87,6 +86,8 @@ Hours: published elasticities make hours differ more between countries than they
 
 **These can go either way:**
 
+- Police, prisons and fire services are private in the book, which gives no price. In the main run every citizen of the systems that live from a land tax (the Liability State, the mutualist and the Georgist ones) pays what these services cost in the United States today, $1,540 a year, and parents pay for their children. In the other systems the state pays. Variants: `police_free` (nobody pays, in any system without a real budget), `police_by_income` (the bill grows with income), `police_by_land` (the land tax pays). Whether private police would cost more or less, or protect the poor as well, is not known.
+
 - How many injured people claim and are paid under the Liability State is an assumption: the claim rates of New Zealand, where payment does not depend on proving fault. That number decides the result on unpaid harm. Variants: `claims_full` (the book's promise), `claims_as_us`.
 - The share of lost pay covered by the book's unemployment insurance (45%) is a guess.
 - What happens to pensions already earned is not in the book. Main run: they end. Variant: `pensions_honoured`.
@@ -94,11 +95,28 @@ Hours: published elasticities make hours differ more between countries than they
 - Public services are the same amount for every adult.
 - `Worker_Coop` does well because the model assumes that sharing capital income costs nothing in efficiency. That is an assumption, not a finding.
 
+## One accident larger than insurers can pay
+
+`catastrophe_phase9.py` lets one accident happen in year 31 and follows ten years. Its harm is the same number of dollars in every system, from 1% to 20% of a year's US output, and falls on 10% of adults. For scale: the Deepwater Horizon spill cost BP [about $65 billion](https://maritime-executive.com/article/bp-s-deepwater-horizon-costs-reach-65-billion), about 0.4% of a year's US output. The opioid epidemic cost [$1,021 billion in 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC8091480), lost lives included, about 5%.
+
+**Who pays.** What victims get from their own cover (health care, sick pay) is paid in full by others, out of a levy on pay, as in any other year. Claims against the firm at fault are the ones that can fail. In every system the capital of all US property and casualty insurers pays them first: $1,266 billion, or 1.3 times their yearly premiums ([NAIC, 2025](https://content.naic.org/sites/default/files/2025-annual-property-and-casualty-and-title-insurance-industries-analysis-report.pdf)). Then comes a levy of 2% of premiums on insured firms, the usual cap of US guaranty funds. After that the book is not of one mind, so three versions are run:
+
+| Version | After capital and levy | Do firms stop work? | Where the book says so |
+|---|---|---|---|
+| `waterfall` | the dividend of all citizens, up to all of it | no | `4_Critiques_and_Risks/16_insurer_cascade.md` ("Waterfall layers 4–6 keep policies paying through insurer failure") |
+| `waterfall_stop` | the same | yes, for 3 months, if their insurer failed | the danger the same chapter describes ("coverage-as-license means economy-wide operating shutdown") and says the waterfall prevents |
+| `proportional` | nobody: every claim is cut | yes, the same | `2_Laws_and_Functions/07_defense_military.md` ("every policy pays a proportional fraction of its face value") |
+
+The United States has the first two payers and no stop.
+
+**What is assumed.** The three months are a guess; 1 and 6 are tried too. After the Australian insurer HIH failed in 2001, finding new cover ["was not a quick process"](https://treasury.gov.au/publication/economic-roundup-issue-1-2015/economic-roundup-issue-1/the-hih-claims-support-scheme/3-aftermath-of-the-hih-collapse) and no page gives a number. Insurers fail in proportion to the capital that is gone. If instead none fails until all capital is gone, an accident of 2% stops nobody. Left out, in every system: reinsurance, catastrophe bonds, money from managers, and help from the government. The book puts the first three between capital and dividend and gives no amounts; each would raise the size that can be paid in full. Whether own cover really holds is not known either. If it rests on the same insurers (test `own_cover_same_insurers`), the United States fails earlier and its middle adult loses less than the Liability State's, so which of the two loses more when nobody stops is open.
+
 ## Running it
 
 ```
 python3 compare_phase9.py                    24 variants x 20 seeds and 200 random draws (about 30 minutes)
 python3 compare_phase9.py --seeds 2 --draws 0 --variants main hours_fixed
+python3 catastrophe_phase9.py                one accident larger than insurers can pay (about 1 minute)
 python3 breakeven_phase9.py                  where the answer against the US turns over, and all doubts at once
 python3 validate_phase9.py
 ```

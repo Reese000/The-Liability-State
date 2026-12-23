@@ -65,7 +65,7 @@ VARIANTS = {
     'full_harm': ({}, dict(full_harm=True), 'awards also pay for lost quality of life'),
     'no_pollution_fee': ({}, dict(price_pollution=False), 'the Liability State does not charge polluters'),
     'ls_costs_high': ({('state_cost_per_citizen', 'LS'): 'high'}, {}, 'defence and courts cost more'),
-    'police_free': ({}, dict(security='nobody'), 'the book\'s systems pay nothing for police, prisons and fire services'),
+    'police_free': ({}, dict(security='nobody'), 'nobody pays for police, prisons and fire services in the systems without a real budget'),
     'police_by_income': ({}, dict(security='income'), 'people pay for private police in proportion to their income'),
     'police_by_land': ({}, dict(security='state'), 'the land tax pays for police, prisons and fire services'),
     'hours_as_measured': ({('hours_elasticity_intensive', 'all'): 0.18, ('hours_elasticity_extensive', 'all'): 0.156}, {},

@@ -8,11 +8,16 @@ The book makes insurance a condition of doing business, so one very large accide
 that matters: chapter 16_insurer_cascade.md calls it the insurer cascade. This script lets one
 accident happen in year 31 and follows ten years.
 
-What the book says pays, in this order: insurers' own capital, a levy on all insured firms, then the
-dividend of every citizen ('waterfall'; cover goes on, so nobody stops working). Chapter
-07_defense_military.md says something else: every claim is cut in proportion ('proportional';
-firms whose insurer failed must find a new one before they may work again). Both are run.
-Reinsurance and catastrophe bonds are not counted, in any system; nor is help from the US government.
+What pays the liability claims here, in the chapter's order: insurers' own capital, a levy (charged to
+insured firms, as in the US guaranty funds; the chapter says an industry pool), then the dividend of
+every citizen ('waterfall'; cover goes on, so nobody stops working). Not counted: reinsurance and
+catastrophe bonds, in any system; the private wealth of insurers' managers, which the chapter puts
+before the dividend and gives no figure for; its cap on what the dividend may lose; help from the US
+government. Chapter 07_defense_military.md says something else: every claim is cut in proportion
+('proportional'; that firms whose insurer failed must then find a new one before they may work again
+follows from chapter 16, "coverage-as-license"). Both are run.
+What victims get from their own cover (health care, sick pay) comes from others and is paid in full;
+the test 'own_cover_same_insurers' drops that.
 
 The dollars of harm are the same in every system. So is the share of adults who are hurt.
 Exit code: 0; the figures are a result, not a check.
@@ -30,7 +35,7 @@ import numpy as np
 OUT = os.path.join(M.HERE, 'output', 'catastrophe_phase9.json')
 CAL = os.path.join(M.HERE, 'output', 'compare_phase9.json')
 WHEN, HURT = 30, 0.10                            # year index; share of adults hurt (assumption)
-SIZES = (0.01, 0.02, 0.05, 0.10, 0.20, 0.50)      # harm as a share of a year's US output
+SIZES = (0.01, 0.02, 0.05, 0.10, 0.20)            # harm as a share of a year's US output
 ALL = ('capital', 'levy', 'dividend')
 DESIGNS = {                                       # name: (what pays, do firms stop, what it means)
     'waterfall': (ALL, False, 'insurers, a levy on firms, then the dividend; cover goes on'),
@@ -41,6 +46,7 @@ TESTS = {                                         # one input at a time: (size, 
     'capital_low': (0.10, {('insurer_capital_ratio', 'all'): 1.0}, {}),
     'capital_high': (0.10, {('insurer_capital_ratio', 'all'): 1.61}, {}),
     'capital_of_these_lines_only': (0.10, {}, dict(pool='lines')),
+    'own_cover_same_insurers': (0.10, {}, dict(own='pool')),
     'few_hurt': (0.10, {}, dict(hurt=0.01)), 'many_hurt': (0.10, {}, dict(hurt=0.5)),
     'stop_1_month': (0.10, {('insurer_stop_months', 'LS'): 1}, {}),
     'stop_6_months': (0.10, {('insurer_stop_months', 'LS'): 6}, {}),
@@ -99,7 +105,7 @@ def main():
     mean = lambda f: float(np.mean([f(r) for r in runs])); R = M.Rules()
     base = {s: {k: mean(lambda r: np.mean(r[s][0][k])) for k in SHOW} for s in ('US', *C.OURS)}
     out = dict(seeds=a.seeds, year=WHEN + 1, hurt=HURT, us_output_per_adult=R('gdp_per_adult'), without_accident=base,
-               designs={d: x[2] for d, x in DESIGNS.items()}, cases={})
+               designs={d: x[2] for d, x in DESIGNS.items()}, cases={}, pays_in_full_up_to={})
     for case in runs[0]:
         if isinstance(case, str):
             continue
@@ -116,10 +122,11 @@ def main():
         y['capital_lost_share'] = ins['from_capital'] / ins['capital']
         y['dividend_cut_share'] = ins['dividend_cut'] / ins['dividend_before'] if ins['dividend_before'] else 0.0
         y['due'], y['capital'], y['levy'] = ins['due'], ins['capital'], ins['levy']
-        if what in SIZES:                         # the largest accident these layers can pay in full
-            layers = DESIGNS[d][0] if d in DESIGNS else ('capital', 'levy')
+        if what == SIZES[-1]:                     # the largest accident these layers can pay in full; the
+            layers = DESIGNS[d][0] if d in DESIGNS else ('capital', 'levy')      # dividend is that of a year in
             room = ins['capital'] * (1 + ('levy' in layers) * R('insurer_levy_cap') / R('insurer_capital_ratio'))
-            y['pays_in_full_up_to'] = what * (room + ('dividend' in layers) * ins['dividend_before']) / ins['due']
+            out['pays_in_full_up_to'].setdefault(s, {})[d] = C.sig(              # which every insurer has failed
+                what * (room + ('dividend' in layers) * ins['dividend_before']) / ins['due'])
         out['cases'].setdefault(s, {}).setdefault(d, {})[str(what)] = {k: C.sig(v) for k, v in y.items()}
     # how often such an accident would have to come to use up what the Liability State is ahead by
     for s in C.OURS:
@@ -141,6 +148,7 @@ def main():
             for what, y in sizes.items():
                 print('%-5s%-15s%-30s' % (s, d, what) + ' '.join('%11.3f' % y[h] for h in head)
                       + '  %s' % y.get('lead_gone_if_every_n_years_median_net_income', ''))
+    print('claims are paid in full up to', out['pays_in_full_up_to'])
     os.makedirs(os.path.dirname(a.out), exist_ok=True)
     with open(a.out, 'w') as f:
         json.dump(out, f, indent=1, sort_keys=True); f.write('\n')

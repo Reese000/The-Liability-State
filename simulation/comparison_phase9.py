@@ -64,8 +64,8 @@ OPTIONS = dict(service_value=1.0,       # worth of a dollar of public services i
                unemployment_cover=True, # the book's compulsory cover against losing a job
                pensions_honoured=False, # do land-tax systems pay the pensions earned before the start?
                rich_return=False,       # do large fortunes earn more than small ones?
-               security='person',       # who pays for police, prisons and fire services under the book's
-                                        # rules: each 'person' the same, by 'income', the 'state', 'nobody'
+               security='person',       # who pays for police, prisons and fire services where the state lives on
+                                        # land tax: each 'person' the same, by 'income', the 'state', 'nobody'
                event=None,              # one accident larger than insurers can pay for (see _event)
                inheritance_tax=0.0)     # share of each estate the book's systems hand out equally
 
@@ -309,11 +309,12 @@ class Economy:
         self.a = 1 - self.c - self.b; self.d = rules('depreciation_rate'); self.g = rules('growth_rate')
         self.per_adult = 1 / rules('adults_per_citizen')
         self.state_cost = rules('state_cost_per_citizen', 'LS') * self.per_adult
-        # the book makes police private, so its citizens get a bill; elsewhere the state pays
+        # the book makes police private, so where the state lives on land tax citizens get a bill;
+        # elsewhere the state pays
         security = rules('security_per_citizen', 'LS') * self.per_adult; how = self.o['security']
         if how not in ('person', 'income', 'state', 'nobody'):
             raise ValueError(how)
-        private = self.book and how in ('person', 'income')
+        private = self.B.land and how in ('person', 'income')
         self.bill, self.bill_by_income = security if private else 0.0, how == 'income'
         if not private and how != 'nobody':
             self.state_cost += security
@@ -526,7 +527,7 @@ class Economy:
     def _event(self, t, premiums, promise):
         """One accident that insurers may be unable to pay for. Its claims come on top of the usual ones.
 
-        o['event'] = dict(year, size, hurt, layers, stop, fail='even', pool='industry'):
+        o['event'] = dict(year, size, hurt, layers, stop, fail='even', pool='industry', own='apart'):
             size    harm done, as a share of a year's US output, the same dollars in every system
             hurt    share of all adults who are hurt
             layers  what pays, in this order: 'capital' (of insurers), 'levy' (on firms, a share of
@@ -536,14 +537,21 @@ class Economy:
                     'late': none fails before all of it is gone, then all do
             pool    whose capital: 'industry' (all property and casualty insurers, the same dollars in
                     every system) or 'lines' (only what stands behind this model's own premiums)
+            own     who pays what victims get from their own cover (health care, sick pay, disability):
+                    'apart': others, in full, out of a levy on pay as in any year. Where liability
+                    insurers fall short, own cover is repaid less. 'pool': the same insurers, so that
+                    it is cut as well
         """
         ev, R, H = self.o['event'], self.R, self.H
         loss = self.P.event(ev['size'] * self.gdp0, ev['hurt'], R('loss_sigma'))
         got, first, fault, lawyers = self._settle(loss, H.first[1], H.fault[1], promise)
-        if ev.get('pool', 'industry') == 'industry':
-            premiums = R('insurer_premiums_per_adult')
-        due = first + fault; capital = R('insurer_capital_ratio') * premiums
-        x = dict(loss=loss, got=got, lawyers=lawyers, due=due, capital=capital, dividend=0.0)
+        apart = ev.get('own', 'apart') == 'apart'
+        premiums = R('insurer_premiums_per_adult') if ev.get('pool', 'industry') == 'industry' else premiums[not apart]
+        due = fault if apart else first + fault; capital = R('insurer_capital_ratio') * premiums
+        x = dict(loss=loss, due=due, capital=capital)
+        # what victims, their own cover and lawyers get when this share of the claims is paid
+        x['paid'] = lambda part: (self._settle(loss, H.first[1], H.fault[1], promise * part) if apart
+                                  else (part * got, 0.0, 0.0, part * lawyers))
         x['from_capital'] = min(due, capital)
         x['levy'] = min(due - x['from_capital'], R('insurer_levy_cap') * premiums) if 'levy' in ev['layers'] else 0.0
         failed = min(1.0, due / capital) if ev.get('fail', 'even') == 'even' else float(due > capital)
@@ -577,7 +585,7 @@ class Economy:
         out = dict(got=got, loss=np.where(business, P.loss[t], 0.0), first=first, paid=paid, care=care,
                    used=paid - fault + lawyers, q=q, promise=promise, event=None)
         if self.o['event'] and t == self.o['event']['year']:
-            x = out['event'] = self._event(t, (first + fault) * load, promise)
+            x = out['event'] = self._event(t, (fault * load, (first + fault) * load), promise)
             out['loss'] = out['loss'] + x['loss']; out['paid'] = paid + x['levy']
         return out
 
@@ -596,7 +604,7 @@ class Economy:
         H = self._harm(t, (pot > 0) & ~old)
         hp = pot * h; Kd = K
         hit = H['event']; open_share = 1 - hit['stopped'] if hit else 1.0
-        make = lambda k: self.A * k ** self.a * hp.mean() ** self.c * open_share
+        make = lambda k: self.A * k ** self.a * hp.mean() ** self.c
         if o['open_capital']:                     # capital moves until owners keep the same return
             keep = (1 - r['capital']) * (1 - self.coop) * (1 - r['levy'])
             if self.r_world is None:
@@ -607,7 +615,7 @@ class Economy:
                 left = 1 - fee_share - abate - fixed / make(Kd)
                 need = self.d + self.r_world / keep + R('liability_cost_of_capital') * self.polluter_pays
                 Kd = 0.5 * Kd + 0.5 * self.a * left * make(Kd) / need
-        Y = make(Kd); fee = fee_share * Y
+        Y = make(Kd) * open_share; fee = fee_share * Y      # a stop is too short to move capital
         net = Y - H['paid'] - H['care'] - fee - abate * Y    # what is left for wages, capital and land
         e, cap, rent, rho = self._factor_income(net, Kd, hp)
         abroad = rho * (Kd - K)                   # income of foreign owners (negative: ours abroad)
@@ -645,11 +653,12 @@ class Economy:
             if B.land and 'dividend' in o['event']['layers']:
                 cut = min(left, dividend); dividend -= cut; div, kids = self._dividend(dividend, t)
             part = 1 - (left - cut) / hit['due'] if hit['due'] else 0.0
-            H['got'] = H['got'] + part * hit['got']; H['used'] += part * hit['lawyers']
+            got, own, _, lawyers = hit['paid'](part); first += own / e.mean()
+            H['got'] = H['got'] + got; H['used'] += lawyers
             pos = np.maximum(self.k, 0); lost = hit['from_capital'] * pos / pos.mean()
             self.insurers = dict(harm=hit['loss'].mean(), due=hit['due'], capital=hit['capital'], from_capital=hit['from_capital'],
                                  levy=hit['levy'], dividend_cut=cut, dividend_before=dividend + cut, claims_paid=part,
-                                 loss_paid=part * hit['got'].mean() / max(hit['loss'].mean(), 1e-9), stopped=hit['stopped'])
+                                 loss_paid=got.mean() / max(hit['loss'].mean(), 1e-9), own_cover=own, stopped=hit['stopped'])
         bill = self._security_bill(up, t) if self.bill else np.zeros(n)
         foreign_tax = r['capital'] * max(abroad, 0.0) if B.country else 0.0
         # spending, saving and the taxes that depend on them (solved together)
