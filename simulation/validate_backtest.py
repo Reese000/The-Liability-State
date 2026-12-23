@@ -5,14 +5,19 @@ Runs 4 chained calibration periods (1960→1980→2000→2020), each 120 steps,
 comparing wealth/Gini trajectories to stylized US historical facts.
 
 Usage:
-    python validate_backtest.py
+    python validate_backtest.py [--write]
 
 Output:
     stdout: text report
-    output/backtest_results.json: full results
+    output/backtest_results.json: full results (only with --write)
+
+Exit code: 0 if wealth and Gini both rise and every period ran all its steps,
+1 otherwise.
 """
 
 import sys, os, copy, json, time, math
+from typing import List, Optional
+
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
@@ -84,6 +89,7 @@ def run_backtest():
     }
 
     periods = []
+    run_errors: List[str] = []
 
     # ─── Helper: transfer funds between accounts ─────────────
     def xf(bal, fr, to, mech, amt):
@@ -347,6 +353,7 @@ def run_backtest():
 
             except Exception as e:
                 print(f"  ERROR at period {label}, step {step}: {e}")
+                run_errors.append(f"period {label}, step {step}: {type(e).__name__}: {e}")
                 break
 
         # ─── Post-period: Inheritance ────────────────────────
@@ -400,6 +407,7 @@ def run_backtest():
     rising_gini = final_gini_total > initial_gini
 
     elapsed = time.time() - t0
+    completed = not run_errors and len(full_trajectory['step']) == TOTAL_STEPS
 
     # ─── Print report ────────────────────────────────────────
     print()
@@ -446,7 +454,10 @@ def run_backtest():
     print(f"  Rising Gini over 60 years:   {'✅ PASS' if rising_gini else '❌ FAIL'}"
           f" ({'rose' if rising_gini else 'fell'} from {initial_gini:.4f}"
           f" to {final_gini_total:.4f})")
-    print(f"  Overall: {'✅ PASS' if rising_wealth and rising_gini else '❌ FAIL'}")
+    print(f"  All periods ran in full:     {'✅ PASS' if completed else '❌ FAIL'}")
+    for err in run_errors:
+        print(f"    cut short: {err}")
+    print(f"  Overall: {'✅ PASS' if completed and rising_wealth and rising_gini else '❌ FAIL'}")
     print()
     print(f"  Time: {elapsed:.1f}s")
     print()
@@ -459,6 +470,8 @@ def run_backtest():
             'total_steps': TOTAL_STEPS,
             'elapsed_seconds': round(elapsed, 1),
         },
+        'completed': completed,
+        'run_error': '; '.join(run_errors) or None,
         'calibrations': CALIBRATIONS,
         'periods': periods,
         'full_trajectory': {k: [float(x) for x in v]
@@ -481,14 +494,19 @@ def run_backtest():
         'pass_fail': {
             'rising_wealth': rising_wealth,
             'rising_gini': rising_gini,
-            'overall_pass': rising_wealth and rising_gini,
+            'overall_pass': completed and rising_wealth and rising_gini,
         },
     }
 
     return result
 
 
-def main():
+def main(argv: Optional[List[str]] = None) -> int:
+    """Run the chained US backtest and print the report.
+
+    Returns 0 if every check passes, else 1. Output files are written only with --write.
+    """
+    write = '--write' in (sys.argv[1:] if argv is None else argv)
     print("=" * 90)
     print("  US HISTORICAL BACKTEST — VALIDATION SCRIPT")
     print(f"  Seed: {SEED}  |  Periods: {len(CALIBRATIONS)}"
@@ -506,13 +524,16 @@ def main():
     # Save
     sim_dir = os.path.dirname(os.path.abspath(__file__))
     output_dir = os.path.join(sim_dir, 'output')
-    os.makedirs(output_dir, exist_ok=True)
     outpath = os.path.join(output_dir, 'backtest_results.json')
-    with open(outpath, 'w') as f:
-        json.dump(result, f, indent=2)
-    print(f"  Saved: {outpath}")
+    if write:
+        os.makedirs(output_dir, exist_ok=True)
+        with open(outpath, 'w') as f:
+            json.dump(result, f, indent=2)
+        print(f"  Saved: {outpath}")
+    else:
+        print(f"  Not saved (use --write): {outpath}")
 
-    return 0
+    return 0 if result['pass_fail']['overall_pass'] else 1
 
 
 if __name__ == '__main__':

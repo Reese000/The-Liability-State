@@ -603,3 +603,48 @@ Each fix below is a coding error, not a choice of values. None was chosen by its
 What counts as a system's own rule is the `POLICY` list in that file: tax type and rates, welfare rate, minimum wage, wage cap, ownership form and similar. Wage spread, education gaps, court quality, corruption, inheritance and similar outcomes are not rules, so they are made equal.
 
 Rule set before the first full run: a comparison "holds" only if one system is ahead in at least 95% of the seeds in every variant. If the leader changes between variants, it "flips". Otherwise it is "open".
+
+## D52: loans can be repaid, the Harberger bridge has one cash record, injured parties are paid (2026-12-23)
+
+- Loans (open since D26). New switches in `PHASE8_DEFAULTS`: `loan_repayment` (default off), `loan_term_months` 60, `loan_default_months` 3. The three numbers are assumptions. With the switch off, results are the same as before. With it on, each loan is repaid in equal principal parts; a borrower who cannot pay in full for three months in a row defaults. One check in `test_loan_repayment.py` fails and stays: "less principal outstanding than with it off". Repaid money is lent again, so outstanding principal goes up, not down (seed-averaged 2.6M to 5.3M in the test). The model has no lending limit other than the bank's cash.
+- Harberger bridge (open since D11): the bridge no longer keeps its own cash dict. The model's `bal` is the only record. All 18 compared result sets are identical.
+- Business injuries in `src/agents/business.py`: the insurer or the business now pays the injured person. Before, the cost left the business and reached nobody. This affects `runner.py` and the older comparison runners, not Phase 8.
+
+Undo: set `loan_repayment` False (already the default); the other two are plain reverts.
+
+## D53: holdout backtest: no skill shown (2026-12-23)
+
+The older country backtests set `wage_dispersion_mult` by hand per country and period next to the Gini they are compared with, so they are fits. `validate_holdout.py` fits that one number on some data and predicts other data. The rule was written before the first run: the model shows skill only if its mean absolute error is below a simple baseline in all three tests.
+
+| Test | Model error | Baseline error | Countries where the model is better |
+|---|---|---|---|
+| A: fit the first year, predict later years | 0.0414 | 0.0401 (no change) | 3 of 9 |
+| B: fit the last year, predict earlier years | 0.0557 | 0.0319 (no change) | 2 of 9 |
+| C: fit eight countries, predict the ninth | 0.0712 | 0.0693 (mean of the others) | 5 of 9 |
+
+Countries: United States, United Kingdom, Germany, France, Sweden, Japan, South Korea, Brazil, China. India and Singapore have data files but no Gini of disposable income on the same concept, so they are not in the test. Data: `data/holdout/*.json`, one source per series, each figure checked against the source by a second reader.
+
+So the model cannot be said to predict inequality better than "nothing changes".
+
+## D54: stages V5 to V9 and the top-1% share are built; most have missed targets (2026-12-23)
+
+Thresholds are those of `specs/VALIDATION_FRAMEWORK.md` 6.1 to 6.5. None was changed.
+
+| Check | Criteria met | Missed |
+|---|---|---|
+| V5 dividend | 3 of 6 | dividend cuts hours by 13.2% (limit 2%); output is not steadier (0.97, limit 0.85); the poorest fifth would not pay to be a member |
+| V6 insurance | 3 of 5 | premium cycle and market concentration cannot be measured: every insurer fails at the first catastrophe |
+| V7 fraud | 4 of 6 | deterrence threshold for two of four fraud types; 8.4% false positives (limit 5%) |
+| V8 courts | 4 of 6 | no steady state in the backlog; 99.5% of judgments are appealed (limit 10%) |
+| V9 guilds | 3 of 10 | see the script; with voluntary membership the guild has no members |
+| Top-1% wealth share, US 1990 to 2026 | 0 | model 5.7% to 7.7%, FRED series 22.8% to 29.0% |
+
+V5 to V9 are separate small models (V6, V8 and V9 use the project's insurance, court and guild code). They test the theory, not the Phase 8 comparison.
+
+Top-1% share: the model has 65 households, so one household is 1.5% of them; the share is estimated from a fitted tail. The direction is right (+2.0 points, actual +6.2) and the level is wrong by a factor of four. When business wealth is given to the owners, the direction is wrong too (17.0% to 10.9%).
+
+## D55: scripts that check something now fail when the check fails (2026-12-23)
+
+25 validation and test scripts can be imported, return 0 or 1 by result (2 for a missed validation target in the new ones), and write to `output/` only with `--write`. No threshold changed. This made visible failures that used to exit 0: `validate_backtest.py`, `validate_backtest_historical.py` (US Gini falls, should rise), `validate_kuznets.py` (0 of 21), `validate_laffer.py` (peak at 0.55 to 0.70, band 0.25 to 0.45), `test_money_creation.py`, `test_pareto_validation.py` (10 of 11), `check_backtests_with_mechs.py` (7 of 9), `test_final_summary.py` (8 of 9).
+
+`check_backtests_with_mechs.py` guessed each country's expected trend by searching the script text for "RISING". It now has the trend each country's own script asserts.

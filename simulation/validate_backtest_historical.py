@@ -11,10 +11,15 @@ The simulator uses a closed system (total wealth conserved at ~$507M). It cannot
 reproduce GDP growth but CAN reproduce Gini trajectories and tax ratios.
 
 Usage:
-    python validate_backtest_historical.py
+    python validate_backtest_historical.py [--write]
+
+Exit code: 0 if every system matches the actual Gini trend, 1 if one does not
+or a run raises. output/backtest_historical.json is written only with --write.
 """
 
 import sys, os, copy, json, math
+from typing import List, Optional
+
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
@@ -541,10 +546,14 @@ def classify_trend(values):
     return "RISING" if slope > 0 else "FALLING"
 
 
-def main():
+def main(argv: Optional[List[str]] = None) -> int:
+    """Run the three historical backtests and print the report.
+
+    Returns 0 if every system passes, else 1. Output files are written only with --write.
+    """
+    write = '--write' in (sys.argv[1:] if argv is None else argv)
     np.random.seed(42)
     out_dir = os.path.join(os.path.dirname(__file__), 'output')
-    os.makedirs(out_dir, exist_ok=True)
 
     all_results = {}
 
@@ -688,10 +697,16 @@ def main():
 
     # ── Save JSON ───────────────────────────────────────────
     output_path = os.path.join(out_dir, 'backtest_historical.json')
-    with open(output_path, 'w') as f:
-        json.dump(all_results, f, indent=2)
-    print(f"\n  Saved: {output_path}")
+    if write:
+        os.makedirs(out_dir, exist_ok=True)
+        with open(output_path, 'w') as f:
+            json.dump(all_results, f, indent=2)
+        print(f"\n  Saved: {output_path}")
+    else:
+        print(f"\n  Not saved (use --write): {output_path}")
+
+    return 0 if all_results and all_pass else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

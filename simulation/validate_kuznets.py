@@ -7,10 +7,16 @@ system with 3 different starting wealth inequality levels (low/mid/high)
 and measuring end-state Gini.
 
 Usage:
-    python validate_kuznets.py
+    python validate_kuznets.py [--write]
+
+Exit code: 0 if every system gets a pattern marked ✓ in both phases and every
+run finished, 1 otherwise. output/kuznets_data.json and
+output/kuznets_curve.png are written only with --write.
 """
 
 import sys, os, json
+from typing import List, Optional
+
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
@@ -20,6 +26,7 @@ from comparison_phase4 import (
     HOURS_PER_STEP,
 )
 from comparison_phase5 import run_phase5, PHASE5_CONFIGS
+from run_guard import runner_errors
 
 # ═══════════════════════════════════════════════════════════════
 #  Custom Population Generators for Inequality Levels
@@ -128,9 +135,89 @@ INEQUALITY_LEVELS = {
 EXCLUDE_SYSTEMS = set()
 
 
-def main():
+def save_outputs(rows: list, all_configs: list, seed: int, out_dir: str) -> bool:
+    """Write the data file and the plot. Returns False if the plot failed."""
+    plot_ok = True
+    # ── Save JSON data ──────────────────────────────────────
+    os.makedirs(out_dir, exist_ok=True)
+    data_path = os.path.join(out_dir, 'kuznets_data.json')
+    with open(data_path, 'w') as f:
+        json.dump(rows, f, indent=2)
+    print(f"\n  Data saved → {data_path}")
+
+    # ── Plot ────────────────────────────────────────────────
+    try:
+        import matplotlib
+        matplotlib.use('Agg')
+        import matplotlib.pyplot as plt
+
+        fig, axes = plt.subplots(2, 1, figsize=(14, 12), sharex=False)
+
+        for pi, (phase_name, configs, _) in enumerate(all_configs):
+            ax = axes[pi]
+            cmap = plt.colormaps.get('tab20', plt.colormaps['tab20'])
+            colors = [cmap(i) for i in np.linspace(0, 1, len(configs))]
+
+            for ci, cfg in enumerate(configs):
+                sys_name = cfg['system_name']
+                if sys_name in EXCLUDE_SYSTEMS:
+                    continue
+                sys_rows = [
+                    r for r in rows
+                    if r['system'] == sys_name and r['phase'] == phase_name
+                ]
+                if sys_rows:
+                    # Sort by initial Gini
+                    pairs = sorted((r['initial_gini'], r['final_gini']) for r in sys_rows)
+                    inits_s, finals_s = zip(*pairs)
+                    ax.plot(
+                        inits_s, finals_s,
+                        marker='o', linewidth=1.8,
+                        color=colors[ci % len(colors)],
+                        label=sys_name,
+                    )
+
+            ax.set_xlabel('Initial Gini (starting wealth inequality)')
+            ax.set_ylabel('Final Gini (end-state inequality)')
+            ax.set_title(f'{phase_name} — Kuznets Curve (seed={seed})')
+            ax.legend(fontsize=7, loc='best', ncol=2)
+            ax.grid(True, alpha=0.3)
+
+            # Reference line y=x
+            xlim = ax.get_xlim()
+            ylim = ax.get_ylim()
+            lo = min(xlim[0], ylim[0])
+            hi = max(xlim[1], ylim[1])
+            ax.plot([lo, hi], [lo, hi], 'k--', alpha=0.25, linewidth=1,
+                    label='y=x (no change)')
+            ax.set_xlim(lo, hi)
+            ax.set_ylim(lo, hi)
+
+        plt.tight_layout()
+        out = os.path.join(out_dir, 'kuznets_curve.png')
+        plt.savefig(out, dpi=150, bbox_inches='tight')
+        plt.close()
+        print(f"  Plot saved  → {out}")
+
+    except ImportError:
+        print("  matplotlib not available — skipping plot")
+    except Exception as e:
+        print(f"  Plot error: {e}")
+        plot_ok = False
+    return plot_ok
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    """Run every system at three starting inequality levels.
+
+    Returns 0 if every check passes, else 1. Output files are written only with --write.
+    """
+    write = '--write' in (sys.argv[1:] if argv is None else argv)
     seed = 1
-    os.makedirs("output", exist_ok=True)
+    out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output')
+    cut_short: List[str] = []
+    not_marked: List[str] = []
+    checked = 0
 
     # ── Run Phase 4 and Phase 5 configs ─────────────────────
     all_configs = [
@@ -152,7 +239,11 @@ def main():
                 pop = pop_gen(seed)
                 init_gini = measure_initial_gini(pop)
 
-                result = runner(*pop, seed, cfg)
+                with runner_errors() as errors:
+                    result = runner(*pop, seed, cfg)
+                if errors or not result.get('completed', True) or result.get('run_error'):
+                    cut_short.append(f"{phase_name}/{sys_name}/{level_name}: "
+                                     f"{errors or result.get('run_error')}")
                 final_gini = result['gini']
 
                 print(f"    {level_desc:<22}  init G={init_gini:.4f}  →  final G={final_gini:.4f}")
@@ -217,6 +308,7 @@ def main():
             high_r = get_row('high')
             if not (low_r and mid_r and high_r):
                 continue
+            checked += 1
 
             l_f = low_r['final_gini']
             m_f = mid_r['final_gini']
@@ -239,6 +331,8 @@ def main():
                 pattern = "Inverse-U (peak at mid) ✓"
             else:
                 pattern = "Other"
+            if '✓' not in pattern:
+                not_marked.append(f"{phase_name}/{sys_name}: {pattern}")
 
             print(
                 f"{sys_name:<22} "
@@ -246,71 +340,21 @@ def main():
                 f"{pattern:<24}"
             )
 
-    # ── Save JSON data ──────────────────────────────────────
-    json.dump(rows, open("output/kuznets_data.json", "w"), indent=2)
-    print(f"\n  Data saved → output/kuznets_data.json")
+    plot_ok = True
+    if write:
+        plot_ok = save_outputs(rows, all_configs, seed, out_dir)
+    else:
+        print("\n  Not saved (use --write): output/kuznets_data.json, output/kuznets_curve.png")
 
-    # ── Plot ────────────────────────────────────────────────
-    try:
-        import matplotlib
-        matplotlib.use('Agg')
-        import matplotlib.pyplot as plt
-
-        fig, axes = plt.subplots(2, 1, figsize=(14, 12), sharex=False)
-
-        for pi, (phase_name, configs, _) in enumerate(all_configs):
-            ax = axes[pi]
-            cmap = plt.colormaps.get('tab20', plt.colormaps['tab20'])
-            colors = [cmap(i) for i in np.linspace(0, 1, len(configs))]
-
-            for ci, cfg in enumerate(configs):
-                sys_name = cfg['system_name']
-                if sys_name in EXCLUDE_SYSTEMS:
-                    continue
-                sys_rows = [
-                    r for r in rows
-                    if r['system'] == sys_name and r['phase'] == phase_name
-                ]
-                if sys_rows:
-                    # Sort by initial Gini
-                    pairs = sorted((r['initial_gini'], r['final_gini']) for r in sys_rows)
-                    inits_s, finals_s = zip(*pairs)
-                    ax.plot(
-                        inits_s, finals_s,
-                        marker='o', linewidth=1.8,
-                        color=colors[ci % len(colors)],
-                        label=sys_name,
-                    )
-
-            ax.set_xlabel('Initial Gini (starting wealth inequality)')
-            ax.set_ylabel('Final Gini (end-state inequality)')
-            ax.set_title(f'{phase_name} — Kuznets Curve (seed={seed})')
-            ax.legend(fontsize=7, loc='best', ncol=2)
-            ax.grid(True, alpha=0.3)
-
-            # Reference line y=x
-            xlim = ax.get_xlim()
-            ylim = ax.get_ylim()
-            lo = min(xlim[0], ylim[0])
-            hi = max(xlim[1], ylim[1])
-            ax.plot([lo, hi], [lo, hi], 'k--', alpha=0.25, linewidth=1,
-                    label='y=x (no change)')
-            ax.set_xlim(lo, hi)
-            ax.set_ylim(lo, hi)
-
-        plt.tight_layout()
-        out = "output/kuznets_curve.png"
-        plt.savefig(out, dpi=150, bbox_inches='tight')
-        plt.close()
-        print(f"  Plot saved  → {out}")
-
-    except ImportError:
-        print("  matplotlib not available — skipping plot")
-    except Exception as e:
-        print(f"  Plot error: {e}")
-
+    # ── Verdict ─────────────────────────────────────────────
+    print(f"\n  Systems with a ✓ pattern: {checked - len(not_marked)} of {checked}")
+    for line in not_marked:
+        print(f"    no ✓  {line}")
+    for line in cut_short:
+        print(f"    cut short  {line}")
     print("\nDone.")
+    return 0 if checked and not not_marked and not cut_short and plot_ok else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

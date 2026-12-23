@@ -15,13 +15,18 @@ Runs TWICE:
   RUN 1: All 5 OFF (baseline — should match existing stable Gini ~0.185)
   RUN 2: All 5 ON with historically calibrated values
 
-Saves results to output/backtest_us_fix.json.
+Saves results to output/backtest_us_fix.json only with --write.
+
+Exit code: 0 if the run with all five mechanisms has a RISING Gini trend, 1 if
+it does not or a run raises.
 
 Usage:
-    python validate_backtest_us_fix.py
+    python validate_backtest_us_fix.py [--write]
 """
 
 import sys, os, copy, json, math
+from typing import List, Optional
+
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
@@ -650,10 +655,14 @@ def run_us_backtest(label, inequality_params_by_period, base_config):
 #  Main: run TWICE and compare
 # ═══════════════════════════════════════════════════════════════════════
 
-def main():
+def main(argv: Optional[List[str]] = None) -> int:
+    """Run the US backtest with the mechanisms off and on.
+
+    Returns 0 if the trend check passes, else 1. Output files are written only with --write.
+    """
+    write = '--write' in (sys.argv[1:] if argv is None else argv)
     np.random.seed(42)
     out_dir = os.path.join(os.path.dirname(__file__), 'output')
-    os.makedirs(out_dir, exist_ok=True)
 
     system_name = 'US_Style'
 
@@ -830,10 +839,16 @@ def main():
     }
 
     output_path = os.path.join(out_dir, 'backtest_us_fix.json')
-    with open(output_path, 'w') as f:
-        json.dump(result, f, indent=2)
-    print(f"\n  Saved: {output_path}")
+    if write:
+        os.makedirs(out_dir, exist_ok=True)
+        with open(output_path, 'w') as f:
+            json.dump(result, f, indent=2)
+        print(f"\n  Saved: {output_path}")
+    else:
+        print(f"\n  Not saved (use --write): {output_path}")
+
+    return 0 if direction_match else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

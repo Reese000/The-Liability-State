@@ -10,10 +10,15 @@ Also runs a sensitivity analysis with higher labor supply elasticity
 to illustrate the classic Laffer curve shape.
 
 Usage:
-    python validate_laffer.py [--quick] [--no-plot]
+    python validate_laffer.py [--write] [--quick] [--no-plot]
+
+Exit code: 0 if the revenue peak of both passes lies in 0.25-0.45 and every run
+finished, 1 otherwise. Plot and data files are written only with --write.
 """
 
 import sys, os, copy, json, math
+from typing import List, Optional
+
 import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
@@ -118,6 +123,7 @@ def run_us_with_tax_rate(income_tax_rate, steps=SIM_STEPS, seed=SEED,
     # ── Tax revenue tracking ──────────────────────────────────────
     tt_accumulated = 0.0
     revenue_by_step = []
+    run_error = None
 
     LABOR_SUPPLY_ELASTICITY = float(labor_supply_elasticity)
     WAGE_VARIABILITY = (0.92, 1.0)
@@ -290,6 +296,7 @@ def run_us_with_tax_rate(income_tax_rate, steps=SIM_STEPS, seed=SEED,
 
         except Exception as e:
             print(f"  [ERROR] Step {step}: {e}", file=sys.stderr)
+            run_error = f"step {step}: {type(e).__name__}: {e}"
             break
 
     # ── Post-sim: Inheritance ─────────────────────────────────────
@@ -312,6 +319,8 @@ def run_us_with_tax_rate(income_tax_rate, steps=SIM_STEPS, seed=SEED,
         'w_max': round(max(ww), 2) if ww else 0,
         'div': round(pc, 2),
         'steps': steps,
+        'completed': run_error is None,
+        'run_error': run_error,
         'total_tax_revenue': round(tt_accumulated, 2),
         'revenue_by_step': [round(r, 2) for r in revenue_by_step],
     }
@@ -343,6 +352,11 @@ def print_table(results, label="Laffer Curve — Tax Rate vs. Total Revenue"):
         print(f"  {s['tax_rate']:>10.2f} | ${s['total_tax_revenue']:>13,.2f} | ${s['wealth']:>11,.0f}")
 
 
+def peak_in_range(rate: float) -> bool:
+    """True if the revenue-maximizing rate lies in the empirical range."""
+    return bool(0.25 <= rate <= 0.45)
+
+
 def find_peak(rates, revenues, label=""):
     """Find and report the revenue-maximizing tax rate."""
     rev_arr = np.array(revenues)
@@ -354,7 +368,7 @@ def find_peak(rates, revenues, label=""):
     print(f"\n  ★ Revenue-maximizing tax rate{label}: {peak_rate:.2f}")
     print(f"  ★ Maximum revenue{label}: ${peak_rev:,.2f}")
 
-    if 0.25 <= peak_rate <= 0.45:
+    if peak_in_range(peak_rate):
         print(f"  ★ ✓ Consistent with empirical Laffer curve (peak in 0.25–0.45)")
     elif peak_rate >= 0.69:
         print(f"  ★ Note: peak at upper bound of tested range — the true maximum may be higher.")
@@ -433,16 +447,19 @@ def make_plot(rates_dict, output_dir):
     print(f"  Plot saved: {plot_path}")
 
 
-def main():
-    quick = '--quick' in sys.argv
-    no_plot = '--no-plot' in sys.argv
+def main(argv: Optional[List[str]] = None) -> int:
+    """Scan tax rates at two elasticities and print the report.
+
+    Returns 0 if both peaks are in range, else 1. Output files are written only with --write.
+    """
+    write = '--write' in (sys.argv[1:] if argv is None else argv)
+    no_plot = '--no-plot' in (sys.argv[1:] if argv is None else argv)
 
     print("=" * 70)
     print("  Laffer Curve Validation — US_Style (Phase 5)")
     print("=" * 70)
 
     output_dir = os.path.join(os.path.dirname(__file__), 'output')
-    os.makedirs(output_dir, exist_ok=True)
 
     # ────────────────────────────────────────────────────────────────
     #  PASS 1: Base model (LABOR_SUPPLY_ELASTICITY = 0.2)
@@ -461,15 +478,14 @@ def main():
     print(f"  • US_Style uses LABOR_SUPPLY_ELASTICITY=0.2, meaning labor supply")
     print(f"    barely contracts when taxes rise — only ~{100*(1-0.3**0.2):.0f}% reduction at 70% tax.")
     print(f"  • No tax evasion/avoidance channel exists in the model.")
-    print(f"  • TFP_TAX_ELASTICITY (=-0.15) is imported but never applied in the loop.")
-    print(f"  • With only weak behavioral responses, revenue scales nearly linearly with rate.")
+    print(f"  • TFP_TAX_ELASTICITY is not applied in this loop.")
     print(f"  • Theoretical peak with σ=0.2: t* = 1/(1+σ) ≈ {THEORETICAL_PEAK_BASE_ELASTICITY:.0%}.")
 
     # ────────────────────────────────────────────────────────────────
     #  PASS 2: Higher elasticity (LSE = 1.0) to show classic Laffer shape
     # ────────────────────────────────────────────────────────────────
     print(f"\n  ── PASS 2: Higher elasticity (LSE=1.0) for comparison ──")
-    print(f"  (Demonstrates the classic Laffer shape with peak ~0.30–0.50)")
+    print(f"  (A stronger labor response should move the peak lower.)")
     results2, revs2 = run_laffer_scan(TAX_RATES, labor_supply_elasticity=1.0)
 
     print(f"\n  {'='*50}")
@@ -484,17 +500,11 @@ def main():
     print(f"  {'='*70}")
     print(f"  DISCUSSION")
     print(f"  {'='*70}")
-    print(f"  The base model (PASS 1) does NOT produce a Laffer curve peaking in the")
-    print(f"  empirically expected 0.30–0.40 range. The peak is at {peak_rate_1:.2f},")
-    print(f"  beyond the tested range, because:")
-    print(f"    1. LABOR_SUPPLY_ELASTICITY = 0.2 is too low — empirical estimates suggest")
-    print(f"       ~0.3–0.5 for prime-age workers and higher for secondary earners.")
-    print(f"    2. No tax evasion/avoidance channel — the model assumes perfect compliance.")
-    print(f"    3. No TFP disincentive — TFP_TAX_ELASTICITY is imported but never applied.")
-    print(f"    4. Minimum wage ($1160/mo) creates a floor preventing wage erosion.")
-    print(f"  ")
-    print(f"  When elasticity is raised to a more realistic 1.0 (PASS 2), the peak appears")
-    print(f"  at {peak_rate_2:.2f} — squarely in the empirically expected Laffer range.")
+    for label, peak in (('PASS 1 (LSE=0.2)', peak_rate_1), ('PASS 2 (LSE=1.0)', peak_rate_2)):
+        where = 'inside' if peak_in_range(peak) else 'outside'
+        print(f"  {label}: revenue peak at {peak:.2f}, {where} the 0.25–0.45 range.")
+    print(f"  Model limits: no tax evasion or avoidance channel, no TFP disincentive")
+    print(f"  in this loop, and a minimum wage floor.")
     print(f"  {'='*70}")
 
     # ────────────────────────────────────────────────────────────────
@@ -504,11 +514,22 @@ def main():
         'Base (LSE=0.2)': {'rates': list(TAX_RATES), 'revenues': revs1},
         'High Elasticity (LSE=1.0)': {'rates': list(TAX_RATES), 'revenues': revs2},
     }
-    make_plot(rates_dict, output_dir)
+    if write and not no_plot:
+        os.makedirs(output_dir, exist_ok=True)
+        make_plot(rates_dict, output_dir)
+    else:
+        print("  No files written (use --write, without --no-plot).")
 
+    # ── Verdict ─────────────────────────────────────────────────────
+    cut_short = [r for r in results1 + results2 if not r['completed']]
+    for r in cut_short:
+        print(f"  CUT SHORT at tax rate {r['tax_rate']:.2f}: {r['run_error']}")
+    passed = (not cut_short and peak_in_range(peak_rate_1)
+              and peak_in_range(peak_rate_2))
+    print(f"  Overall: {'PASS' if passed else 'FAIL'}")
     print("  Done.\n")
-    return results1, revs1, results2, revs2
+    return 0 if passed else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

@@ -18,9 +18,10 @@ Sources:
 
 Usage:
     python validate_germany_backtest.py
-Exit code: 0 = PASS, 1 = FAIL, 2 = FATAL
+Exit code: 0 = PASS, 1 = a check failed, or a run raised or did not complete.
+Results are saved to output/ only with --write.
 """
-import sys, os, json, traceback
+import argparse, sys, os, json, traceback
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 from comparison_phase8 import run_phase8, gen_population
 
@@ -57,12 +58,14 @@ PERIODS = {
 YEARS = [1960, 1990, 2020]
 LEVEL_THRESHOLD = 10.0
 
-def classify_trend(delta):
+def classify_trend(delta: float) -> str:
+    """Label a Gini change as STABLE, RISING or FALLING."""
     if abs(delta) <= 0.02:
         return 'STABLE'
     return 'RISING' if delta > 0 else 'FALLING'
 
-def validate_germany():
+def validate_germany() -> tuple[int, dict]:
+    """Run every period and assert the checks. Return (exit code, results)."""
     print("=" * 70)
     print("GERMANY HISTORICAL BACKTEST — 3-Period Validation")
     print("Period-varying wage_disp: 2.0→1.5→1.8")
@@ -88,8 +91,8 @@ def validate_germany():
         w, r, b = gen_population(42)
         res = run_phase8(w, r, b, 42, cfg)
         
-        if 'error' in res:
-            raise RuntimeError(f"{year}: {res['error']}")
+        if 'error' in res or res.get('run_error') or not res.get('completed'):
+            raise RuntimeError(f"{year}: run did not complete: {res.get('run_error') or res.get('error')}")
         
         gini = res['gini']
         nw_gini = res.get('net_worth_gini', 0)
@@ -135,24 +138,32 @@ def validate_germany():
     print("=" * 70)
     return 0, results
 
-def main():
+def main(argv: list[str] | None = None) -> int:
+    """Run the backtest. Return 0 if every check passed, 1 otherwise."""
+    ap = argparse.ArgumentParser(description="Germany historical backtest.")
+    ap.add_argument('--write', action='store_true',
+                    help='save output/germany_backtest_results.json')
+    args = ap.parse_args(argv)
     try:
         exit_code, results = validate_germany()
-        os.makedirs("output", exist_ok=True)
-        with open("output/germany_backtest_results.json", "w") as f:
-            json.dump(results, f, indent=2)
-        print(f"Saved: output/germany_backtest_results.json")
-        sys.exit(exit_code)
+        if args.write:
+            out_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
+            os.makedirs(out_dir, exist_ok=True)
+            with open(os.path.join(out_dir, "germany_backtest_results.json"), "w") as f:
+                json.dump(results, f, indent=2)
+            print("Saved: output/germany_backtest_results.json")
+        return exit_code
     except AssertionError as e:
         print(f"FAIL: {e}")
-        sys.exit(1)
+        return 1
     except (ValueError, RuntimeError) as e:
         print(f"ERROR: {e}", file=sys.stderr)
-        sys.exit(1)
+        return 1
     except Exception as e:
         print(f"FATAL: {e}", file=sys.stderr)
         traceback.print_exc(file=sys.stderr)
-        sys.exit(2)
+        return 1
+
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

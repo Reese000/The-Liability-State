@@ -6,9 +6,18 @@ Runs LS_Full, US_Style, Pure_Georgist (from PHASE5_CONFIGS) at seeds=[42, 43],
 extracts 'gini_by_decade' from each run_phase5 result, and prints a table
 showing System × Seed × Decade → Gini.  Optionally plots to
 output/intergen_gini.png.
+
+Usage:
+    python validate_intergen.py [--write]
+
+This script has no pass/fail check on the Gini values. Exit code: 0 if every
+run finished, 1 if one raised or was cut short. output/intergen_gini.json and
+output/intergen_gini.png are written only with --write.
 """
 
 import sys, os, copy, json
+
+from typing import List, Optional
 
 import numpy as np
 
@@ -16,6 +25,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 
 from comparison_phase4 import gen_population
 from comparison_phase5 import run_phase5, PHASE5_CONFIGS
+from run_guard import runner_errors
 
 # ── Systems to validate ─────────────────────────────────────
 TARGET_SYSTEMS = ['LS_Full', 'US_Style', 'Pure_Georgist']
@@ -23,8 +33,70 @@ SEEDS = [42, 43]
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'output')
 
 
-def main():
-    os.makedirs(OUT_DIR, exist_ok=True)
+def save_outputs(results: dict, out_dir: str) -> bool:
+    """Write the plot and the data file. Returns False if the plot failed."""
+    os.makedirs(out_dir, exist_ok=True)
+    plot_ok = True
+    # ── Optional plot ────────────────────────────────────────
+    try:
+        import matplotlib
+        matplotlib.use('Agg')
+        import matplotlib.pyplot as plt
+
+        fig, ax = plt.subplots(figsize=(10, 6))
+        markers = {'LS_Full': 'o', 'US_Style': 's', 'Pure_Georgist': '^'}
+        colors = {'LS_Full': '#2E86AB', 'US_Style': '#A23B72',
+                  'Pure_Georgist': '#F18F01'}
+
+        for sys_name in TARGET_SYSTEMS:
+            for i, seed in enumerate(SEEDS):
+                gbd = results[sys_name][i].get('gini_by_decade', [])
+                decades = list(range(1, len(gbd) + 1))
+                label = f"{sys_name} (seed={seed})"
+                ax.plot(decades, gbd, marker=markers.get(sys_name, 'o'),
+                        color=colors.get(sys_name, 'gray'),
+                        linestyle='--' if i == 1 else '-',
+                        alpha=0.7, label=label)
+
+        ax.set_xlabel("Decade", fontsize=12)
+        ax.set_ylabel("Gini Coefficient", fontsize=12)
+        ax.set_title("Intergenerational Gini by System", fontsize=14)
+        ax.legend(fontsize=8, loc='best')
+        ax.grid(alpha=0.3)
+        fig.tight_layout()
+
+        plot_path = os.path.join(out_dir, 'intergen_gini.png')
+        fig.savefig(plot_path, dpi=150)
+        plt.close(fig)
+        print(f"\nPlot saved: {plot_path}")
+    except ImportError:
+        print("\n(Plotting skipped — matplotlib not available)")
+    except Exception as e:
+        print(f"\n(Plotting failed: {e})")
+        plot_ok = False
+
+    # ── Save raw data ────────────────────────────────────────
+    data_path = os.path.join(out_dir, 'intergen_gini.json')
+    with open(data_path, 'w') as f:
+        json.dump({
+            sys_name: [
+                {'seed': seed, 'gini_by_decade': results[sys_name][i].get('gini_by_decade', [])}
+                for i, seed in enumerate(SEEDS)
+            ]
+            for sys_name in TARGET_SYSTEMS
+        }, f, indent=2)
+    print(f"Raw data saved: {data_path}")
+    return plot_ok
+
+
+def main(argv: Optional[List[str]] = None) -> int:
+    """Run the three systems and print Gini by decade.
+
+    Returns 0 if every run finished, else 1. Output files are written only with --write.
+    """
+    write = '--write' in (sys.argv[1:] if argv is None else argv)
+    cut_short: List[str] = []
+    plot_ok = True
 
     # Gather results: dict[system_name][seed_index] -> result dict
     results = {}
@@ -37,7 +109,10 @@ def main():
 
         for seed in SEEDS:
             pop = gen_population(seed)
-            r = run_phase5(*pop, seed, cfg)
+            with runner_errors() as errors:
+                r = run_phase5(*pop, seed, cfg)
+            if errors or not r.get('completed', True) or r.get('run_error'):
+                cut_short.append(f"{sys_name} seed={seed}: {errors or r.get('run_error')}")
             results[sys_name].append(r)
             gbd = r.get('gini_by_decade', [])
             print(f"    seed={seed}:  {len(gbd)} decade entries, "
@@ -77,54 +152,17 @@ def main():
         else:
             print(f"{sys_name:<18} {'N/A':>10} {'N/A':>8} {'N/A':>8} {'0':>8}")
 
-    # ── Optional plot ────────────────────────────────────────
-    try:
-        import matplotlib
-        matplotlib.use('Agg')
-        import matplotlib.pyplot as plt
+    if write:
+        plot_ok = save_outputs(results, OUT_DIR)
+    else:
+        print("\nNot saved (use --write): output/intergen_gini.json, output/intergen_gini.png")
 
-        fig, ax = plt.subplots(figsize=(10, 6))
-        markers = {'LS_Full': 'o', 'US_Style': 's', 'Pure_Georgist': '^'}
-        colors = {'LS_Full': '#2E86AB', 'US_Style': '#A23B72',
-                  'Pure_Georgist': '#F18F01'}
-
-        for sys_name in TARGET_SYSTEMS:
-            for i, seed in enumerate(SEEDS):
-                gbd = results[sys_name][i].get('gini_by_decade', [])
-                decades = list(range(1, len(gbd) + 1))
-                label = f"{sys_name} (seed={seed})"
-                ax.plot(decades, gbd, marker=markers.get(sys_name, 'o'),
-                        color=colors.get(sys_name, 'gray'),
-                        linestyle='--' if i == 1 else '-',
-                        alpha=0.7, label=label)
-
-        ax.set_xlabel("Decade", fontsize=12)
-        ax.set_ylabel("Gini Coefficient", fontsize=12)
-        ax.set_title("Intergenerational Gini by System", fontsize=14)
-        ax.legend(fontsize=8, loc='best')
-        ax.grid(alpha=0.3)
-        fig.tight_layout()
-
-        plot_path = os.path.join(OUT_DIR, 'intergen_gini.png')
-        fig.savefig(plot_path, dpi=150)
-        plt.close(fig)
-        print(f"\nPlot saved: {plot_path}")
-    except ImportError:
-        print("\n(Plotting skipped — matplotlib not available)")
-    except Exception as e:
-        print(f"\n(Plotting failed: {e})")
-
-    # ── Save raw data ────────────────────────────────────────
-    data_path = os.path.join(OUT_DIR, 'intergen_gini.json')
-    json.dump({
-        sys_name: [
-            {'seed': seed, 'gini_by_decade': results[sys_name][i].get('gini_by_decade', [])}
-            for i, seed in enumerate(SEEDS)
-        ]
-        for sys_name in TARGET_SYSTEMS
-    }, open(data_path, 'w'), indent=2)
-    print(f"Raw data saved: {data_path}")
+    for line in cut_short:
+        print(f"CUT SHORT: {line}")
+    print(f"Runs finished: {len(TARGET_SYSTEMS) * len(SEEDS) - len(cut_short)} of "
+          f"{len(TARGET_SYSTEMS) * len(SEEDS)} (no check on Gini values)")
+    return 0 if not cut_short and plot_ok else 1
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

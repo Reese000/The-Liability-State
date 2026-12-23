@@ -4,12 +4,13 @@ run_all_backtests.py — Unified 9-country backtest runner.
 
 Imports period configs from each country's validate script and runs all
 periods for all 9 countries (US_fix, UK, Germany, France, Brazil, Japan,
-India, China, South Korea). Produces a consolidated results table and
-saves to output/all_backtest_results.json.
+India, China, South Korea). Produces a consolidated results table and, with
+--write, saves it to output/all_backtest_results.json.
 
-Exit code: 0 = ALL PASS, 1 = ANY FAIL
+Exit code: 0 = all pass; 1 = a check failed, a script was missing or did not
+load, or a run raised or did not complete.
 """
-import sys, os, json, traceback, importlib.util
+import argparse, sys, os, json, traceback, importlib.util
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'src'))
 from comparison_phase8 import run_phase8, gen_population
@@ -17,12 +18,13 @@ from comparison_phase8 import run_phase8, gen_population
 TREND_THRESHOLD = 0.02
 LEVEL_THRESHOLD = 10.0  # Max acceptable % level error
 
-def classify_trend(delta):
+def classify_trend(delta: float) -> str:
+    """Label a Gini change as STABLE, RISING or FALLING."""
     if abs(delta) <= TREND_THRESHOLD:
         return 'STABLE'
     return 'RISING' if delta > 0 else 'FALLING'
 
-def load_country(name, filepath):
+def load_country(name: str, filepath: str) -> tuple[dict, list]:
     """Load PERIODS dict from a validate script by importing it."""
     spec = importlib.util.spec_from_file_location(f"validate_{name}", filepath)
     if spec is None or spec.loader is None:
@@ -73,7 +75,7 @@ US_YEARS = [1960, 2020]
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 
-def check_trend(results, years, expected):
+def check_trend(results: dict, years: list, expected: str | tuple) -> tuple[bool, str]:
     """Check trend against expectation. Returns (pass_bool, detail_str)."""
     if len(years) < 2:
         return True, "N/A (1 period)"
@@ -104,7 +106,8 @@ def check_trend(results, years, expected):
     return ok, f"overall={overall_trend} (expected {expected})"
 
 
-def run_country(name, periods, years, expected, seed=42):
+def run_country(name: str, periods: dict, years: list, expected: str | tuple,
+                seed: int = 42) -> tuple[bool, dict, str]:
     """Run a full backtest for one country. Returns (pass_bool, results_dict, details_str)."""
     results = {}
     prev_gini = None
@@ -115,8 +118,9 @@ def run_country(name, periods, years, expected, seed=42):
         actual = cfg['gini_actual']
         w, r, b = gen_population(seed)
         res = run_phase8(w, r, b, seed, cfg)
-        if 'error' in res:
-            return False, results, f"ERROR at {year}s: {res['error']}"
+        if 'error' in res or res.get('run_error') or not res.get('completed'):
+            reason = res.get('run_error') or res.get('error')
+            return False, results, f"ERROR at {year}s: run did not complete: {reason}"
         gini = res['gini']
         err_pct = abs(gini - actual) / max(actual, 0.01) * 100
         
@@ -151,7 +155,7 @@ def run_country(name, periods, years, expected, seed=42):
     return (level_pass and trend_pass), results, '\n'.join(details)
 
 
-def expected_str(expected):
+def expected_str(expected: str | tuple) -> str:
     """Human-readable expected trend."""
     if isinstance(expected, tuple):
         pattern, peak = expected
@@ -160,8 +164,12 @@ def expected_str(expected):
     return str(expected)
 
 
-def main():
-    os.makedirs("output", exist_ok=True)
+def main(argv: list[str] | None = None) -> int:
+    """Run all nine backtests. Return 0 if all passed, 1 otherwise."""
+    ap = argparse.ArgumentParser(description="Unified 9-country backtest runner.")
+    ap.add_argument('--write', action='store_true',
+                    help='save output/all_backtest_results.json')
+    args = ap.parse_args(argv)
     all_results = {}
     pass_count = 0
     fail_count = 0
@@ -184,12 +192,14 @@ def main():
         if not os.path.exists(script_path):
             print(f"\n--- {name} ---")
             print(f"  SKIPPED: {script_name} not found")
+            fail_count += 1
             continue
         try:
             periods, years = load_country(name, script_path)
         except Exception as e:
             print(f"\n--- {name} ---")
             print(f"  LOAD ERROR: {e}")
+            fail_count += 1
             continue
         
         print(f"\n--- {name} ---")
@@ -221,6 +231,11 @@ def main():
             print(f"{country_name:<14} {'SKIPPED':<20}")
             continue
         results = all_results[country_name]
+        wanted = US_YEARS if country_name == 'US' else load_country(
+            country_name, os.path.join(SCRIPT_DIR, COUNTRIES[country_name][0]))[1]
+        if len(results) < len(wanted):
+            print(f"{country_name:<14} {'INCOMPLETE RUN':<20} FAIL")
+            continue
         years = sorted(results.keys())
         first = results[years[0]]
         last = results[years[-1]]
@@ -245,9 +260,12 @@ def main():
     print(f"  PASS: {pass_count}  FAIL: {fail_count}  TOTAL: {pass_count + fail_count}")
     
     # Save consolidated results
-    with open("output/all_backtest_results.json", "w") as f:
-        json.dump(all_results, f, indent=2)
-    print(f"\n  Saved: output/all_backtest_results.json")
+    if args.write:
+        out_dir = os.path.join(SCRIPT_DIR, "output")
+        os.makedirs(out_dir, exist_ok=True)
+        with open(os.path.join(out_dir, "all_backtest_results.json"), "w") as f:
+            json.dump(all_results, f, indent=2)
+        print("\n  Saved: output/all_backtest_results.json")
     
     return 0 if fail_count == 0 else 1
 
@@ -257,4 +275,4 @@ if __name__ == '__main__':
     except Exception as e:
         print(f"FATAL: {e}")
         traceback.print_exc()
-        sys.exit(2)
+        sys.exit(1)
