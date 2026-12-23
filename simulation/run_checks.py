@@ -68,6 +68,11 @@ CHECKS: List[Check] = [
     _c('test_reinvest_full.py'),
     _c('test_iter1.py'),
     _c('test_calibration_mapping.py'),
+    _c('test_import_displacement.py'),
+    _c('test_phase4_dynamics.py'),
+    _c('validate_elasticities.py'),
+    _c('validate_new_models.py'),
+    _c('validate_stress.py'),                # fails when a run crashes or gives no number
     _c('validate_intergen.py'),
     # V1 to V9: the project's rules against published theory results
     _t('validation/v1_adverse_selection.py'),
@@ -82,6 +87,7 @@ CHECKS: List[Check] = [
     # History. The fitted ones say how well the model was tuned, not how well
     # it predicts; validate_holdout.py is the test of prediction.
     _t('run_all_backtests.py'),
+    _t('test_iter5_final.py'),
     _t('check_backtests_with_mechs.py', known='7 of 9 trends'),
     _t('validate_backtest.py', known='misses its own targets'),
     _t('validate_backtest_historical.py', known='misses its own targets'),
@@ -98,6 +104,22 @@ CHECKS: List[Check] = [
     _t('validate_phase9.py',
        known='old people come out too unequal, survey poverty is wrong, wealth shares drift down'),
 ]
+
+# Scripts with a test's name that are not in the list, and why.
+LEFT_OUT = {
+    'validate_100.py': 'checks the wording of 100_improvements.md, not the model',
+    'validate_sensitivity.py': 'a study with no pass mark; see regenerate_output.py',
+}
+
+
+def unlisted() -> List[str]:
+    """Test scripts that no check runs and that LEFT_OUT does not explain."""
+    listed = {c.command[0] for c in CHECKS} | set(LEFT_OUT)
+    listed |= {p.name for p in HERE.glob('validate_*_backtest.py')}  # run_all_backtests
+    listed.add('validate_backtest_us_fix.py')                        # run_all_backtests
+    found = [p.name for pattern in ('test_*.py', 'validate_*.py')
+             for p in HERE.glob(pattern)]
+    return sorted(set(found) - listed)
 
 
 def run_one(check: Check) -> Tuple[Check, str, float, str]:
@@ -138,6 +160,9 @@ def main() -> int:
               and (not args.only or any(word in c.name for word in args.only))]
     if not chosen:
         print('No check matches.')
+        return 1
+    if unlisted():
+        print('Add to CHECKS or explain in LEFT_OUT: ' + ', '.join(unlisted()))
         return 1
 
     results = []
