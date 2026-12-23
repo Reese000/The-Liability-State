@@ -1,23 +1,23 @@
 {
   "1960": {
-    "gini": 0.3365,
+    "gini": 0.3366,
     "actual": 0.35,
-    "err_pct": 3.86,
+    "err_pct": 3.83,
     "delta": null,
     "trend": "START"
   },
   "1985": {
-    "gini": 0.3697,
+    "gini": 0.3698,
     "actual": 0.36,
-    "err_pct": 2.69,
+    "err_pct": 2.72,
     "delta": 0.0332,
     "trend": "RISING"
   },
   "2020": {
-    "gini": 0.3986,
+    "gini": 0.3989,
     "actual": 0.4,
-    "err_pct": 0.35,
-    "delta": 0.0289,
+    "err_pct": 0.28,
+    "delta": 0.0291,
     "trend": "RISING"
   }
 }

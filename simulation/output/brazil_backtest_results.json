@@ -14,10 +14,10 @@
     "trend": "STABLE"
   },
   "2020": {
-    "gini": 0.526,
+    "gini": 0.5261,
     "actual": 0.53,
-    "err_pct": 0.75,
-    "delta": -0.0308,
+    "err_pct": 0.74,
+    "delta": -0.0307,
     "trend": "FALLING"
   }
 }

@@ -2,7 +2,7 @@
 
 Written by `report_phase9.py` from `compare_phase9.json`. Do not edit. What it means is in [RESULTS.md](../RESULTS.md).
 
-2 seeds, 200 random draws of all inputs, 24 variants. US dollars of 2025 per adult and year with growth taken out, mean of years 31 to 40.
+20 seeds, 200 random draws of all inputs, 24 variants. US dollars of 2025 per adult and year with growth taken out, mean of years 31 to 40.
 
 ## Every system, main run
 

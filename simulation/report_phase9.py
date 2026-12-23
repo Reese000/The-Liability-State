@@ -66,7 +66,7 @@ def main(argv=None):
     systems = sorted(main_means, key=lambda s: -main_means[s]['median_net_income'][1])
     out = ['# Phase 9: all tables', '',
            'Written by `report_phase9.py` from `compare_phase9.json`. Do not edit. What it means is in [RESULTS.md](../RESULTS.md).',
-           '', f"{len(d['seeds'])} seeds, {d['draws']} random draws of all inputs, {len(d['variants'])} variants. "
+           '', f"{d['seeds'][1]} seeds, {d['draws']} random draws of all inputs, {len(d['variants'])} variants. "
            'US dollars of 2025 per adult and year with growth taken out, mean of years 31 to 40.', '',
            '## Every system, main run', '']
     cols = [k for k in keys if k != 'harm_caused'] + ['poverty_old', 'hours']

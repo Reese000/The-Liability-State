@@ -8,19 +8,19 @@
     "trend": "START"
   },
   "1990": {
-    "gini": 0.2782,
+    "gini": 0.2783,
     "actual": 0.28,
-    "err_pct": 0.64,
-    "net_worth_gini": 0.3915,
-    "delta": -0.0198,
+    "err_pct": 0.61,
+    "net_worth_gini": 0.3916,
+    "delta": -0.0197,
     "trend": "STABLE"
   },
   "2020": {
-    "gini": 0.3024,
+    "gini": 0.3026,
     "actual": 0.3,
-    "err_pct": 0.8,
-    "net_worth_gini": 0.3872,
-    "delta": 0.0242,
+    "err_pct": 0.87,
+    "net_worth_gini": 0.3874,
+    "delta": 0.0243,
     "trend": "RISING"
   }
 }

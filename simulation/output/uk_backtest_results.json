@@ -7,10 +7,10 @@
     "trend": "START"
   },
   "2020": {
-    "gini": 0.4214,
+    "gini": 0.4216,
     "actual": 0.42,
-    "err_pct": 0.33,
-    "delta": 0.1497,
+    "err_pct": 0.38,
+    "delta": 0.1499,
     "trend": "RISING"
   }
 }

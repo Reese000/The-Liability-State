@@ -1,16 +1,16 @@
 {
   "1980": {
-    "gini": 0.3273,
+    "gini": 0.3274,
     "actual": 0.33,
-    "err_pct": 0.82,
+    "err_pct": 0.79,
     "delta": null,
     "trend": "START"
   },
   "2020": {
-    "gini": 0.3259,
+    "gini": 0.3262,
     "actual": 0.33,
-    "err_pct": 1.24,
-    "delta": -0.0014,
+    "err_pct": 1.15,
+    "delta": -0.0012,
     "trend": "STABLE"
   }
 }

@@ -7,17 +7,17 @@
     "trend": "START"
   },
   "2000": {
-    "gini": 0.4289,
+    "gini": 0.429,
     "actual": 0.43,
-    "err_pct": 0.26,
-    "delta": 0.1611,
+    "err_pct": 0.23,
+    "delta": 0.1612,
     "trend": "RISING"
   },
   "2020": {
-    "gini": 0.3648,
+    "gini": 0.3651,
     "actual": 0.36,
-    "err_pct": 1.33,
-    "delta": -0.0641,
+    "err_pct": 1.42,
+    "delta": -0.0639,
     "trend": "FALLING"
   }
 }
