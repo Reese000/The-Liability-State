@@ -1,0 +1,2675 @@
+{
+ "excluded": {
+  "India": "no data for gini_disposable, cash_transfers_gdp",
+  "Singapore": "no data for gini_disposable, cash_transfers_gdp"
+ },
+ "fitted": [
+  {
+   "bound": "high",
+   "country": "Brazil",
+   "fit_year": 1998,
+   "mult": 10.0,
+   "test": "A"
+  },
+  {
+   "bound": null,
+   "country": "China",
+   "fit_year": 2003,
+   "mult": 2.249,
+   "test": "A"
+  },
+  {
+   "bound": "low",
+   "country": "France",
+   "fit_year": 1996,
+   "mult": 1.0,
+   "test": "A"
+  },
+  {
+   "bound": "low",
+   "country": "Germany",
+   "fit_year": 1978,
+   "mult": 1.0,
+   "test": "A"
+  },
+  {
+   "bound": "low",
+   "country": "Japan",
+   "fit_year": 1985,
+   "mult": 1.0,
+   "test": "A"
+  },
+  {
+   "bound": "low",
+   "country": "South Korea",
+   "fit_year": 2011,
+   "mult": 1.0,
+   "test": "A"
+  },
+  {
+   "bound": "low",
+   "country": "Sweden",
+   "fit_year": 1983,
+   "mult": 1.0,
+   "test": "A"
+  },
+  {
+   "bound": "low",
+   "country": "United Kingdom",
+   "fit_year": 1978,
+   "mult": 1.0,
+   "test": "A"
+  },
+  {
+   "bound": "low",
+   "country": "United States",
+   "fit_year": 1978,
+   "mult": 1.0,
+   "test": "A"
+  },
+  {
+   "bound": null,
+   "country": "Brazil",
+   "fit_year": 2023,
+   "mult": 9.929,
+   "test": "B"
+  },
+  {
+   "bound": null,
+   "country": "China",
+   "fit_year": 2022,
+   "mult": 2.353,
+   "test": "B"
+  },
+  {
+   "bound": "low",
+   "country": "France",
+   "fit_year": 2024,
+   "mult": 1.0,
+   "test": "B"
+  },
+  {
+   "bound": "low",
+   "country": "Germany",
+   "fit_year": 2023,
+   "mult": 1.0,
+   "test": "B"
+  },
+  {
+   "bound": "low",
+   "country": "Japan",
+   "fit_year": 2021,
+   "mult": 1.0,
+   "test": "B"
+  },
+  {
+   "bound": "low",
+   "country": "South Korea",
+   "fit_year": 2016,
+   "mult": 1.0,
+   "test": "B"
+  },
+  {
+   "bound": "low",
+   "country": "Sweden",
+   "fit_year": 2023,
+   "mult": 1.0,
+   "test": "B"
+  },
+  {
+   "bound": "low",
+   "country": "United Kingdom",
+   "fit_year": 2024,
+   "mult": 1.0,
+   "test": "B"
+  },
+  {
+   "bound": null,
+   "country": "United States",
+   "fit_year": 2024,
+   "mult": 1.396,
+   "test": "B"
+  },
+  {
+   "bound": "low",
+   "country": "Brazil",
+   "fit_year": null,
+   "mult": 1.0,
+   "test": "C"
+  },
+  {
+   "bound": "low",
+   "country": "China",
+   "fit_year": null,
+   "mult": 1.0,
+   "test": "C"
+  },
+  {
+   "bound": null,
+   "country": "France",
+   "fit_year": null,
+   "mult": 1.239,
+   "test": "C"
+  },
+  {
+   "bound": null,
+   "country": "Germany",
+   "fit_year": null,
+   "mult": 1.24,
+   "test": "C"
+  },
+  {
+   "bound": null,
+   "country": "Japan",
+   "fit_year": null,
+   "mult": 1.227,
+   "test": "C"
+  },
+  {
+   "bound": null,
+   "country": "South Korea",
+   "fit_year": null,
+   "mult": 1.266,
+   "test": "C"
+  },
+  {
+   "bound": null,
+   "country": "Sweden",
+   "fit_year": null,
+   "mult": 1.311,
+   "test": "C"
+  },
+  {
+   "bound": null,
+   "country": "United Kingdom",
+   "fit_year": null,
+   "mult": 1.258,
+   "test": "C"
+  },
+  {
+   "bound": "low",
+   "country": "United States",
+   "fit_year": null,
+   "mult": 1.0,
+   "test": "C"
+  }
+ ],
+ "inputs": {
+  "Brazil": [
+   {
+    "gini": 0.596,
+    "input_years": {
+     "cash_transfers_gdp": 2000,
+     "tax_gdp": 1998,
+     "unemployment": 1998
+    },
+    "inputs": [
+     0.2664,
+     0.4607,
+     0.1015
+    ],
+    "market": null,
+    "market_year": null,
+    "welfare_cap_binds": false,
+    "year": 1998
+   },
+   {
+    "gini": 0.565,
+    "input_years": {
+     "cash_transfers_gdp": 2004,
+     "tax_gdp": 2004,
+     "unemployment": 2004
+    },
+    "inputs": [
+     0.3151,
+     0.4256,
+     0.1007
+    ],
+    "market": 0.6863,
+    "market_year": 2004,
+    "welfare_cap_binds": false,
+    "year": 2004
+   },
+   {
+    "gini": 0.529,
+    "input_years": {
+     "cash_transfers_gdp": 2011,
+     "tax_gdp": 2011,
+     "unemployment": 2011
+    },
+    "inputs": [
+     0.3252,
+     0.418,
+     0.0758
+    ],
+    "market": 0.6791,
+    "market_year": 2012,
+    "welfare_cap_binds": false,
+    "year": 2011
+   },
+   {
+    "gini": 0.533,
+    "input_years": {
+     "cash_transfers_gdp": 2017,
+     "tax_gdp": 2017,
+     "unemployment": 2017
+    },
+    "inputs": [
+     0.3165,
+     0.5785,
+     0.1279
+    ],
+    "market": 0.6853,
+    "market_year": 2017,
+    "welfare_cap_binds": false,
+    "year": 2017
+   },
+   {
+    "gini": 0.515,
+    "input_years": {
+     "cash_transfers_gdp": 2021,
+     "tax_gdp": 2023,
+     "unemployment": 2023
+    },
+    "inputs": [
+     0.3166,
+     0.5172,
+     0.0795
+    ],
+    "market": 0.6973,
+    "market_year": 2022,
+    "welfare_cap_binds": false,
+    "year": 2023
+   }
+  ],
+  "China": [
+   {
+    "gini": 0.479,
+    "input_years": {
+     "cash_transfers_gdp": 2003,
+     "tax_gdp": 2005,
+     "unemployment": 2003
+    },
+    "inputs": [
+     0.1834,
+     0.1311,
+     0.0458
+    ],
+    "market": 0.5398,
+    "market_year": 2003,
+    "welfare_cap_binds": false,
+    "year": 2003
+   },
+   {
+    "gini": 0.491,
+    "input_years": {
+     "cash_transfers_gdp": 2008,
+     "tax_gdp": 2008,
+     "unemployment": 2008
+    },
+    "inputs": [
+     0.2176,
+     0.1101,
+     0.0459
+    ],
+    "market": 0.56,
+    "market_year": 2008,
+    "welfare_cap_binds": false,
+    "year": 2008
+   },
+   {
+    "gini": 0.474,
+    "input_years": {
+     "cash_transfers_gdp": 2012,
+     "tax_gdp": 2012,
+     "unemployment": 2012
+    },
+    "inputs": [
+     0.2435,
+     0.1318,
+     0.0458
+    ],
+    "market": 0.5517,
+    "market_year": 2012,
+    "welfare_cap_binds": false,
+    "year": 2012
+   },
+   {
+    "gini": 0.467,
+    "input_years": {
+     "cash_transfers_gdp": 2017,
+     "tax_gdp": 2017,
+     "unemployment": 2017
+    },
+    "inputs": [
+     0.2396,
+     0.2067,
+     0.0447
+    ],
+    "market": 0.5536,
+    "market_year": 2015,
+    "welfare_cap_binds": false,
+    "year": 2017
+   },
+   {
+    "gini": 0.467,
+    "input_years": {
+     "cash_transfers_gdp": 2022,
+     "tax_gdp": 2022,
+     "unemployment": 2022
+    },
+    "inputs": [
+     0.2122,
+     0.2526,
+     0.0498
+    ],
+    "market": null,
+    "market_year": null,
+    "welfare_cap_binds": false,
+    "year": 2022
+   }
+  ],
+  "France": [
+   {
+    "gini": 0.279,
+    "input_years": {
+     "cash_transfers_gdp": 1996,
+     "tax_gdp": 1996,
+     "unemployment": 1996
+    },
+    "inputs": [
+     0.4383,
+     0.3908,
+     0.1056
+    ],
+    "market": 0.473,
+    "market_year": 1996,
+    "welfare_cap_binds": false,
+    "year": 1996
+   },
+   {
+    "gini": 0.28,
+    "input_years": {
+     "cash_transfers_gdp": 2003,
+     "tax_gdp": 2003,
+     "unemployment": 2003
+    },
+    "inputs": [
+     0.4266,
+     0.4006,
+     0.0813
+    ],
+    "market": 0.485,
+    "market_year": 2005,
+    "welfare_cap_binds": false,
+    "year": 2003
+   },
+   {
+    "gini": 0.303,
+    "input_years": {
+     "cash_transfers_gdp": 2010,
+     "tax_gdp": 2010,
+     "unemployment": 2010
+    },
+    "inputs": [
+     0.4224,
+     0.4403,
+     0.0885
+    ],
+    "market": 0.505,
+    "market_year": 2010,
+    "welfare_cap_binds": false,
+    "year": 2010
+   },
+   {
+    "gini": 0.289,
+    "input_years": {
+     "cash_transfers_gdp": 2017,
+     "tax_gdp": 2017,
+     "unemployment": 2017
+    },
+    "inputs": [
+     0.4624,
+     0.4115,
+     0.0943
+    ],
+    "market": 0.519,
+    "market_year": 2017,
+    "welfare_cap_binds": false,
+    "year": 2017
+   },
+   {
+    "gini": 0.302,
+    "input_years": {
+     "cash_transfers_gdp": 2022,
+     "tax_gdp": 2024,
+     "unemployment": 2024
+    },
+    "inputs": [
+     0.4335,
+     0.4321,
+     0.0745
+    ],
+    "market": 0.525,
+    "market_year": 2024,
+    "welfare_cap_binds": false,
+    "year": 2024
+   }
+  ],
+  "Germany": [
+   {
+    "gini": 0.263,
+    "input_years": {
+     "cash_transfers_gdp": 1980,
+     "tax_gdp": 1978,
+     "unemployment": 1978
+    },
+    "inputs": [
+     0.3668,
+     0.4022,
+     0.0289
+    ],
+    "market": 0.4146,
+    "market_year": 1978,
+    "welfare_cap_binds": false,
+    "year": 1978
+   },
+   {
+    "gini": 0.2522,
+    "input_years": {
+     "cash_transfers_gdp": 1989,
+     "tax_gdp": 1989,
+     "unemployment": 1989
+    },
+    "inputs": [
+     0.3623,
+     0.3851,
+     0.0531
+    ],
+    "market": 0.4295,
+    "market_year": 1989,
+    "welfare_cap_binds": false,
+    "year": 1989
+   },
+   {
+    "gini": 0.2564,
+    "input_years": {
+     "cash_transfers_gdp": 2000,
+     "tax_gdp": 2000,
+     "unemployment": 2000
+    },
+    "inputs": [
+     0.3602,
+     0.4209,
+     0.0776
+    ],
+    "market": 0.468,
+    "market_year": 2000,
+    "welfare_cap_binds": false,
+    "year": 2000
+   },
+   {
+    "gini": 0.2905,
+    "input_years": {
+     "cash_transfers_gdp": 2012,
+     "tax_gdp": 2012,
+     "unemployment": 2012
+    },
+    "inputs": [
+     0.3662,
+     0.3758,
+     0.0538
+    ],
+    "market": 0.5104,
+    "market_year": 2012,
+    "welfare_cap_binds": false,
+    "year": 2012
+   },
+   {
+    "gini": 0.3126,
+    "input_years": {
+     "cash_transfers_gdp": 2021,
+     "tax_gdp": 2023,
+     "unemployment": 2023
+    },
+    "inputs": [
+     0.3732,
+     0.4006,
+     0.0306
+    ],
+    "market": 0.5063,
+    "market_year": 2023,
+    "welfare_cap_binds": false,
+    "year": 2023
+   }
+  ],
+  "Japan": [
+   {
+    "gini": 0.304,
+    "input_years": {
+     "cash_transfers_gdp": 1985,
+     "tax_gdp": 1985,
+     "unemployment": 1985
+    },
+    "inputs": [
+     0.2592,
+     0.2189,
+     0.026
+    ],
+    "market": 0.345,
+    "market_year": 1985,
+    "welfare_cap_binds": false,
+    "year": 1985
+   },
+   {
+    "gini": 0.323,
+    "input_years": {
+     "cash_transfers_gdp": 1995,
+     "tax_gdp": 1995,
+     "unemployment": 1995
+    },
+    "inputs": [
+     0.254,
+     0.2711,
+     0.032
+    ],
+    "market": 0.403,
+    "market_year": 1995,
+    "welfare_cap_binds": false,
+    "year": 1995
+   },
+   {
+    "gini": 0.321,
+    "input_years": {
+     "cash_transfers_gdp": 2003,
+     "tax_gdp": 2003,
+     "unemployment": 2003
+    },
+    "inputs": [
+     0.2414,
+     0.3678,
+     0.053
+    ],
+    "market": 0.443,
+    "market_year": 2003,
+    "welfare_cap_binds": false,
+    "year": 2003
+   },
+   {
+    "gini": 0.33,
+    "input_years": {
+     "cash_transfers_gdp": 2012,
+     "tax_gdp": 2012,
+     "unemployment": 2012
+    },
+    "inputs": [
+     0.2795,
+     0.4114,
+     0.043
+    ],
+    "market": 0.488,
+    "market_year": 2012,
+    "welfare_cap_binds": false,
+    "year": 2012
+   },
+   {
+    "gini": 0.338,
+    "input_years": {
+     "cash_transfers_gdp": 2021,
+     "tax_gdp": 2021,
+     "unemployment": 2021
+    },
+    "inputs": [
+     0.3388,
+     0.3465,
+     0.028
+    ],
+    "market": 0.513,
+    "market_year": 2021,
+    "welfare_cap_binds": false,
+    "year": 2021
+   }
+  ],
+  "South Korea": [
+   {
+    "gini": 0.387,
+    "input_years": {
+     "cash_transfers_gdp": 2011,
+     "tax_gdp": 2011,
+     "unemployment": 2011
+    },
+    "inputs": [
+     0.2222,
+     0.1286,
+     0.0299
+    ],
+    "market": 0.418,
+    "market_year": 2011,
+    "welfare_cap_binds": false,
+    "year": 2011
+   },
+   {
+    "gini": 0.383,
+    "input_years": {
+     "cash_transfers_gdp": 2012,
+     "tax_gdp": 2012,
+     "unemployment": 2012
+    },
+    "inputs": [
+     0.2268,
+     0.1346,
+     0.0281
+    ],
+    "market": 0.411,
+    "market_year": 2012,
+    "welfare_cap_binds": false,
+    "year": 2012
+   },
+   {
+    "gini": 0.37,
+    "input_years": {
+     "cash_transfers_gdp": 2013,
+     "tax_gdp": 2013,
+     "unemployment": 2013
+    },
+    "inputs": [
+     0.2211,
+     0.1471,
+     0.0307
+    ],
+    "market": 0.401,
+    "market_year": 2013,
+    "welfare_cap_binds": false,
+    "year": 2013
+   },
+   {
+    "gini": 0.35,
+    "input_years": {
+     "cash_transfers_gdp": 2015,
+     "tax_gdp": 2015,
+     "unemployment": 2014
+    },
+    "inputs": [
+     0.2261,
+     0.1668,
+     0.0308
+    ],
+    "market": 0.396,
+    "market_year": 2015,
+    "welfare_cap_binds": false,
+    "year": 2015
+   },
+   {
+    "gini": 0.353,
+    "input_years": {
+     "cash_transfers_gdp": 2016,
+     "tax_gdp": 2016,
+     "unemployment": 2014
+    },
+    "inputs": [
+     0.235,
+     0.1592,
+     0.0308
+    ],
+    "market": 0.402,
+    "market_year": 2016,
+    "welfare_cap_binds": false,
+    "year": 2016
+   }
+  ],
+  "Sweden": [
+   {
+    "gini": 0.198,
+    "input_years": {
+     "cash_transfers_gdp": 1983,
+     "tax_gdp": 1983,
+     "unemployment": 1983
+    },
+    "inputs": [
+     0.4414,
+     0.3106,
+     0.0466
+    ],
+    "market": 0.404,
+    "market_year": 1983,
+    "welfare_cap_binds": false,
+    "year": 1983
+   },
+   {
+    "gini": 0.209,
+    "input_years": {
+     "cash_transfers_gdp": 1991,
+     "tax_gdp": 1991,
+     "unemployment": 1991
+    },
+    "inputs": [
+     0.4692,
+     0.3396,
+     0.0384
+    ],
+    "market": 0.408,
+    "market_year": 1991,
+    "welfare_cap_binds": false,
+    "year": 1991
+   },
+   {
+    "gini": 0.234,
+    "input_years": {
+     "cash_transfers_gdp": 2004,
+     "tax_gdp": 2004,
+     "unemployment": 2004
+    },
+    "inputs": [
+     0.4601,
+     0.313,
+     0.0751
+    ],
+    "market": 0.432,
+    "market_year": 2004,
+    "welfare_cap_binds": false,
+    "year": 2004
+   },
+   {
+    "gini": 0.267,
+    "input_years": {
+     "cash_transfers_gdp": 2013,
+     "tax_gdp": 2013,
+     "unemployment": 2013
+    },
+    "inputs": [
+     0.427,
+     0.3041,
+     0.0813
+    ],
+    "market": 0.424,
+    "market_year": 2013,
+    "welfare_cap_binds": false,
+    "year": 2013
+   },
+   {
+    "gini": 0.289,
+    "input_years": {
+     "cash_transfers_gdp": 2021,
+     "tax_gdp": 2023,
+     "unemployment": 2023
+    },
+    "inputs": [
+     0.4171,
+     0.2751,
+     0.0766
+    ],
+    "market": 0.432,
+    "market_year": 2023,
+    "welfare_cap_binds": false,
+    "year": 2023
+   }
+  ],
+  "United Kingdom": [
+   {
+    "gini": 0.25,
+    "input_years": {
+     "cash_transfers_gdp": 1980,
+     "tax_gdp": 1978,
+     "unemployment": 1978
+    },
+    "inputs": [
+     0.3162,
+     0.3417,
+     0.055
+    ],
+    "market": 0.371,
+    "market_year": 1978,
+    "welfare_cap_binds": false,
+    "year": 1978
+   },
+   {
+    "gini": 0.327,
+    "input_years": {
+     "cash_transfers_gdp": 1989,
+     "tax_gdp": 1989,
+     "unemployment": 1989
+    },
+    "inputs": [
+     0.3301,
+     0.3122,
+     0.072
+    ],
+    "market": 0.449,
+    "market_year": 1989,
+    "welfare_cap_binds": false,
+    "year": 1989
+   },
+   {
+    "gini": 0.359,
+    "input_years": {
+     "cash_transfers_gdp": 2001,
+     "tax_gdp": 2001,
+     "unemployment": 2001
+    },
+    "inputs": [
+     0.3205,
+     0.3546,
+     0.051
+    ],
+    "market": 0.505,
+    "market_year": 2001,
+    "welfare_cap_binds": false,
+    "year": 2001
+   },
+   {
+    "gini": 0.344,
+    "input_years": {
+     "cash_transfers_gdp": 2012,
+     "tax_gdp": 2012,
+     "unemployment": 2012
+    },
+    "inputs": [
+     0.3199,
+     0.4099,
+     0.079
+    ],
+    "market": 0.52,
+    "market_year": 2012,
+    "welfare_cap_binds": false,
+    "year": 2012
+   },
+   {
+    "gini": 0.327,
+    "input_years": {
+     "cash_transfers_gdp": 2022,
+     "tax_gdp": 2024,
+     "unemployment": 2024
+    },
+    "inputs": [
+     0.3385,
+     0.3236,
+     0.043
+    ],
+    "market": 0.471,
+    "market_year": 2024,
+    "welfare_cap_binds": false,
+    "year": 2024
+   }
+  ],
+  "United States": [
+   {
+    "gini": 0.3103,
+    "input_years": {
+     "cash_transfers_gdp": 1980,
+     "tax_gdp": 1978,
+     "unemployment": 1978
+    },
+    "inputs": [
+     0.2502,
+     0.3292,
+     0.061
+    ],
+    "market": 0.4173,
+    "market_year": 1978,
+    "welfare_cap_binds": false,
+    "year": 1978
+   },
+   {
+    "gini": 0.3473,
+    "input_years": {
+     "cash_transfers_gdp": 1989,
+     "tax_gdp": 1989,
+     "unemployment": 1989
+    },
+    "inputs": [
+     0.2566,
+     0.2901,
+     0.053
+    ],
+    "market": 0.454,
+    "market_year": 1989,
+    "welfare_cap_binds": false,
+    "year": 1989
+   },
+   {
+    "gini": 0.3744,
+    "input_years": {
+     "cash_transfers_gdp": 2001,
+     "tax_gdp": 2001,
+     "unemployment": 2001
+    },
+    "inputs": [
+     0.2726,
+     0.2694,
+     0.047
+    ],
+    "market": 0.4855,
+    "market_year": 2001,
+    "welfare_cap_binds": false,
+    "year": 2001
+   },
+   {
+    "gini": 0.383,
+    "input_years": {
+     "cash_transfers_gdp": 2012,
+     "tax_gdp": 2012,
+     "unemployment": 2012
+    },
+    "inputs": [
+     0.2392,
+     0.3744,
+     0.081
+    ],
+    "market": 0.5118,
+    "market_year": 2012,
+    "welfare_cap_binds": false,
+    "year": 2012
+   },
+   {
+    "gini": 0.3943,
+    "input_years": {
+     "cash_transfers_gdp": 2023,
+     "tax_gdp": 2024,
+     "unemployment": 2024
+    },
+    "inputs": [
+     0.2545,
+     0.3361,
+     0.04
+    ],
+    "market": 0.5087,
+    "market_year": 2024,
+    "welfare_cap_binds": false,
+    "year": 2024
+   }
+  ]
+ },
+ "predicted": [
+  {
+   "actual": 0.565,
+   "actual_change": -0.031,
+   "baseline": 0.596,
+   "baseline_error": 0.031,
+   "country": "Brazil",
+   "fit_year": 1998,
+   "market_actual": 0.6863,
+   "market_model": 0.6653,
+   "market_model_error": 0.021,
+   "model": 0.5638,
+   "model_error": 0.0012,
+   "predicted_change": -0.0129,
+   "sign_right": true,
+   "test": "A",
+   "year": 2004
+  },
+  {
+   "actual": 0.529,
+   "actual_change": -0.067,
+   "baseline": 0.596,
+   "baseline_error": 0.067,
+   "country": "Brazil",
+   "fit_year": 1998,
+   "market_actual": 0.6791,
+   "market_model": 0.6588,
+   "market_model_error": 0.0203,
+   "model": 0.5558,
+   "model_error": 0.0268,
+   "predicted_change": -0.0208,
+   "sign_right": true,
+   "test": "A",
+   "year": 2011
+  },
+  {
+   "actual": 0.533,
+   "actual_change": -0.063,
+   "baseline": 0.596,
+   "baseline_error": 0.063,
+   "country": "Brazil",
+   "fit_year": 1998,
+   "market_actual": 0.6853,
+   "market_model": 0.6685,
+   "market_model_error": 0.0168,
+   "model": 0.5363,
+   "model_error": 0.0033,
+   "predicted_change": -0.0403,
+   "sign_right": true,
+   "test": "A",
+   "year": 2017
+  },
+  {
+   "actual": 0.515,
+   "actual_change": -0.081,
+   "baseline": 0.596,
+   "baseline_error": 0.081,
+   "country": "Brazil",
+   "fit_year": 1998,
+   "market_actual": 0.6973,
+   "market_model": 0.6588,
+   "market_model_error": 0.0385,
+   "model": 0.5398,
+   "model_error": 0.0248,
+   "predicted_change": -0.0368,
+   "sign_right": true,
+   "test": "A",
+   "year": 2023
+  },
+  {
+   "actual": 0.491,
+   "actual_change": 0.012,
+   "baseline": 0.479,
+   "baseline_error": 0.012,
+   "country": "China",
+   "fit_year": 2003,
+   "market_actual": 0.56,
+   "market_baseline_error": 0.0202,
+   "market_model": 0.5249,
+   "market_model_error": 0.0351,
+   "model": 0.5105,
+   "model_error": 0.0195,
+   "predicted_change": -0.0005,
+   "sign_right": false,
+   "test": "A",
+   "year": 2008
+  },
+  {
+   "actual": 0.474,
+   "actual_change": -0.005,
+   "baseline": 0.479,
+   "baseline_error": 0.005,
+   "country": "China",
+   "fit_year": 2003,
+   "market_actual": 0.5517,
+   "market_baseline_error": 0.0119,
+   "market_model": 0.5249,
+   "market_model_error": 0.0268,
+   "model": 0.5052,
+   "model_error": 0.0312,
+   "predicted_change": -0.0059,
+   "sign_right": true,
+   "test": "A",
+   "year": 2012
+  },
+  {
+   "actual": 0.467,
+   "actual_change": -0.012,
+   "baseline": 0.479,
+   "baseline_error": 0.012,
+   "country": "China",
+   "fit_year": 2003,
+   "market_actual": 0.5536,
+   "market_baseline_error": 0.0138,
+   "market_model": 0.5249,
+   "market_model_error": 0.0287,
+   "model": 0.4952,
+   "model_error": 0.0282,
+   "predicted_change": -0.0158,
+   "sign_right": true,
+   "test": "A",
+   "year": 2017
+  },
+  {
+   "actual": 0.467,
+   "actual_change": -0.012,
+   "baseline": 0.479,
+   "baseline_error": 0.012,
+   "country": "China",
+   "fit_year": 2003,
+   "model": 0.494,
+   "model_error": 0.027,
+   "predicted_change": -0.0171,
+   "sign_right": true,
+   "test": "A",
+   "year": 2022
+  },
+  {
+   "actual": 0.28,
+   "actual_change": 0.001,
+   "baseline": 0.279,
+   "baseline_error": 0.001,
+   "country": "France",
+   "fit_year": 1996,
+   "market_actual": 0.485,
+   "market_baseline_error": 0.012,
+   "market_model": 0.4443,
+   "market_model_error": 0.0407,
+   "model": 0.3487,
+   "model_error": 0.0687,
+   "predicted_change": -0.0087,
+   "sign_right": false,
+   "test": "A",
+   "year": 2003
+  },
+  {
+   "actual": 0.303,
+   "actual_change": 0.024,
+   "baseline": 0.279,
+   "baseline_error": 0.024,
+   "country": "France",
+   "fit_year": 1996,
+   "market_actual": 0.505,
+   "market_baseline_error": 0.032,
+   "market_model": 0.4443,
+   "market_model_error": 0.0607,
+   "model": 0.3427,
+   "model_error": 0.0397,
+   "predicted_change": -0.0147,
+   "sign_right": false,
+   "test": "A",
+   "year": 2010
+  },
+  {
+   "actual": 0.289,
+   "actual_change": 0.01,
+   "baseline": 0.279,
+   "baseline_error": 0.01,
+   "country": "France",
+   "fit_year": 1996,
+   "market_actual": 0.519,
+   "market_baseline_error": 0.046,
+   "market_model": 0.4443,
+   "market_model_error": 0.0747,
+   "model": 0.3351,
+   "model_error": 0.0461,
+   "predicted_change": -0.0223,
+   "sign_right": false,
+   "test": "A",
+   "year": 2017
+  },
+  {
+   "actual": 0.302,
+   "actual_change": 0.023,
+   "baseline": 0.279,
+   "baseline_error": 0.023,
+   "country": "France",
+   "fit_year": 1996,
+   "market_actual": 0.525,
+   "market_baseline_error": 0.052,
+   "market_model": 0.4314,
+   "market_model_error": 0.0936,
+   "model": 0.3308,
+   "model_error": 0.0288,
+   "predicted_change": -0.0266,
+   "sign_right": false,
+   "test": "A",
+   "year": 2024
+  },
+  {
+   "actual": 0.2522,
+   "actual_change": -0.0108,
+   "baseline": 0.263,
+   "baseline_error": 0.0108,
+   "country": "Germany",
+   "fit_year": 1978,
+   "market_actual": 0.4295,
+   "market_baseline_error": 0.0149,
+   "market_model": 0.42,
+   "market_model_error": 0.0095,
+   "model": 0.3496,
+   "model_error": 0.0974,
+   "predicted_change": 0.0147,
+   "sign_right": false,
+   "test": "A",
+   "year": 1989
+  },
+  {
+   "actual": 0.2564,
+   "actual_change": -0.0066,
+   "baseline": 0.263,
+   "baseline_error": 0.0066,
+   "country": "Germany",
+   "fit_year": 1978,
+   "market_actual": 0.468,
+   "market_baseline_error": 0.0533,
+   "market_model": 0.4314,
+   "market_model_error": 0.0366,
+   "model": 0.3542,
+   "model_error": 0.0978,
+   "predicted_change": 0.0192,
+   "sign_right": false,
+   "test": "A",
+   "year": 2000
+  },
+  {
+   "actual": 0.2905,
+   "actual_change": 0.0275,
+   "baseline": 0.263,
+   "baseline_error": 0.0275,
+   "country": "Germany",
+   "fit_year": 1978,
+   "market_actual": 0.5104,
+   "market_baseline_error": 0.0958,
+   "market_model": 0.42,
+   "market_model_error": 0.0904,
+   "model": 0.3501,
+   "model_error": 0.0595,
+   "predicted_change": 0.0151,
+   "sign_right": true,
+   "test": "A",
+   "year": 2012
+  },
+  {
+   "actual": 0.3126,
+   "actual_change": 0.0496,
+   "baseline": 0.263,
+   "baseline_error": 0.0496,
+   "country": "Germany",
+   "fit_year": 1978,
+   "market_actual": 0.5063,
+   "market_baseline_error": 0.0917,
+   "market_model": 0.4067,
+   "market_model_error": 0.0996,
+   "model": 0.3336,
+   "model_error": 0.0209,
+   "predicted_change": -0.0014,
+   "sign_right": false,
+   "test": "A",
+   "year": 2023
+  },
+  {
+   "actual": 0.323,
+   "actual_change": 0.019,
+   "baseline": 0.304,
+   "baseline_error": 0.019,
+   "country": "Japan",
+   "fit_year": 1985,
+   "market_actual": 0.403,
+   "market_baseline_error": 0.058,
+   "market_model": 0.4067,
+   "market_model_error": 0.0037,
+   "model": 0.3749,
+   "model_error": 0.0519,
+   "predicted_change": -0.0051,
+   "sign_right": false,
+   "test": "A",
+   "year": 1995
+  },
+  {
+   "actual": 0.321,
+   "actual_change": 0.017,
+   "baseline": 0.304,
+   "baseline_error": 0.017,
+   "country": "Japan",
+   "fit_year": 1985,
+   "market_actual": 0.443,
+   "market_baseline_error": 0.098,
+   "market_model": 0.42,
+   "market_model_error": 0.023,
+   "model": 0.3792,
+   "model_error": 0.0582,
+   "predicted_change": -0.0008,
+   "sign_right": false,
+   "test": "A",
+   "year": 2003
+  },
+  {
+   "actual": 0.33,
+   "actual_change": 0.026,
+   "baseline": 0.304,
+   "baseline_error": 0.026,
+   "country": "Japan",
+   "fit_year": 1985,
+   "market_actual": 0.488,
+   "market_baseline_error": 0.143,
+   "market_model": 0.42,
+   "market_model_error": 0.068,
+   "model": 0.3662,
+   "model_error": 0.0362,
+   "predicted_change": -0.0137,
+   "sign_right": false,
+   "test": "A",
+   "year": 2012
+  },
+  {
+   "actual": 0.338,
+   "actual_change": 0.034,
+   "baseline": 0.304,
+   "baseline_error": 0.034,
+   "country": "Japan",
+   "fit_year": 1985,
+   "market_actual": 0.513,
+   "market_baseline_error": 0.168,
+   "market_model": 0.4067,
+   "market_model_error": 0.1063,
+   "model": 0.3496,
+   "model_error": 0.0116,
+   "predicted_change": -0.0303,
+   "sign_right": false,
+   "test": "A",
+   "year": 2021
+  },
+  {
+   "actual": 0.383,
+   "actual_change": -0.004,
+   "baseline": 0.387,
+   "baseline_error": 0.004,
+   "country": "South Korea",
+   "fit_year": 2011,
+   "market_actual": 0.411,
+   "market_baseline_error": 0.007,
+   "market_model": 0.4067,
+   "market_model_error": 0.0043,
+   "model": 0.3925,
+   "model_error": 0.0095,
+   "predicted_change": -0.001,
+   "sign_right": true,
+   "test": "A",
+   "year": 2012
+  },
+  {
+   "actual": 0.37,
+   "actual_change": -0.017,
+   "baseline": 0.387,
+   "baseline_error": 0.017,
+   "country": "South Korea",
+   "fit_year": 2011,
+   "market_actual": 0.401,
+   "market_baseline_error": 0.017,
+   "market_model": 0.4067,
+   "market_model_error": 0.0057,
+   "model": 0.3917,
+   "model_error": 0.0217,
+   "predicted_change": -0.0017,
+   "sign_right": true,
+   "test": "A",
+   "year": 2013
+  },
+  {
+   "actual": 0.35,
+   "actual_change": -0.037,
+   "baseline": 0.387,
+   "baseline_error": 0.037,
+   "country": "South Korea",
+   "fit_year": 2011,
+   "market_actual": 0.396,
+   "market_baseline_error": 0.022,
+   "market_model": 0.4067,
+   "market_model_error": 0.0107,
+   "model": 0.3893,
+   "model_error": 0.0393,
+   "predicted_change": -0.0041,
+   "sign_right": true,
+   "test": "A",
+   "year": 2015
+  },
+  {
+   "actual": 0.353,
+   "actual_change": -0.034,
+   "baseline": 0.387,
+   "baseline_error": 0.034,
+   "country": "South Korea",
+   "fit_year": 2011,
+   "market_actual": 0.402,
+   "market_baseline_error": 0.016,
+   "market_model": 0.4067,
+   "market_model_error": 0.0047,
+   "model": 0.3892,
+   "model_error": 0.0362,
+   "predicted_change": -0.0042,
+   "sign_right": true,
+   "test": "A",
+   "year": 2016
+  },
+  {
+   "actual": 0.209,
+   "actual_change": 0.011,
+   "baseline": 0.198,
+   "baseline_error": 0.011,
+   "country": "Sweden",
+   "fit_year": 1983,
+   "market_actual": 0.408,
+   "market_baseline_error": 0.004,
+   "market_model": 0.4067,
+   "market_model_error": 0.0013,
+   "model": 0.3187,
+   "model_error": 0.1097,
+   "predicted_change": -0.024,
+   "sign_right": false,
+   "test": "A",
+   "year": 1991
+  },
+  {
+   "actual": 0.234,
+   "actual_change": 0.036,
+   "baseline": 0.198,
+   "baseline_error": 0.036,
+   "country": "Sweden",
+   "fit_year": 1983,
+   "market_actual": 0.432,
+   "market_baseline_error": 0.028,
+   "market_model": 0.4314,
+   "market_model_error": 0.0006,
+   "model": 0.3464,
+   "model_error": 0.1124,
+   "predicted_change": 0.0037,
+   "sign_right": true,
+   "test": "A",
+   "year": 2004
+  },
+  {
+   "actual": 0.267,
+   "actual_change": 0.069,
+   "baseline": 0.198,
+   "baseline_error": 0.069,
+   "country": "Sweden",
+   "fit_year": 1983,
+   "market_actual": 0.424,
+   "market_baseline_error": 0.02,
+   "market_model": 0.4443,
+   "market_model_error": 0.0203,
+   "model": 0.3676,
+   "model_error": 0.1006,
+   "predicted_change": 0.025,
+   "sign_right": true,
+   "test": "A",
+   "year": 2013
+  },
+  {
+   "actual": 0.289,
+   "actual_change": 0.091,
+   "baseline": 0.198,
+   "baseline_error": 0.091,
+   "country": "Sweden",
+   "fit_year": 1983,
+   "market_actual": 0.432,
+   "market_baseline_error": 0.028,
+   "market_model": 0.4314,
+   "market_model_error": 0.0006,
+   "model": 0.3652,
+   "model_error": 0.0762,
+   "predicted_change": 0.0226,
+   "sign_right": true,
+   "test": "A",
+   "year": 2023
+  },
+  {
+   "actual": 0.327,
+   "actual_change": 0.077,
+   "baseline": 0.25,
+   "baseline_error": 0.077,
+   "country": "United Kingdom",
+   "fit_year": 1978,
+   "market_actual": 0.449,
+   "market_baseline_error": 0.078,
+   "market_model": 0.4314,
+   "market_model_error": 0.0176,
+   "model": 0.3779,
+   "model_error": 0.0509,
+   "predicted_change": 0.0112,
+   "sign_right": true,
+   "test": "A",
+   "year": 1989
+  },
+  {
+   "actual": 0.359,
+   "actual_change": 0.109,
+   "baseline": 0.25,
+   "baseline_error": 0.109,
+   "country": "United Kingdom",
+   "fit_year": 1978,
+   "market_actual": 0.505,
+   "market_baseline_error": 0.134,
+   "market_model": 0.42,
+   "market_model_error": 0.085,
+   "model": 0.364,
+   "model_error": 0.005,
+   "predicted_change": -0.0027,
+   "sign_right": false,
+   "test": "A",
+   "year": 2001
+  },
+  {
+   "actual": 0.344,
+   "actual_change": 0.094,
+   "baseline": 0.25,
+   "baseline_error": 0.094,
+   "country": "United Kingdom",
+   "fit_year": 1978,
+   "market_actual": 0.52,
+   "market_baseline_error": 0.149,
+   "market_model": 0.4314,
+   "market_model_error": 0.0886,
+   "model": 0.3664,
+   "model_error": 0.0224,
+   "predicted_change": -0.0003,
+   "sign_right": false,
+   "test": "A",
+   "year": 2012
+  },
+  {
+   "actual": 0.327,
+   "actual_change": 0.077,
+   "baseline": 0.25,
+   "baseline_error": 0.077,
+   "country": "United Kingdom",
+   "fit_year": 1978,
+   "market_actual": 0.471,
+   "market_baseline_error": 0.1,
+   "market_model": 0.42,
+   "market_model_error": 0.051,
+   "model": 0.3645,
+   "model_error": 0.0375,
+   "predicted_change": -0.0022,
+   "sign_right": false,
+   "test": "A",
+   "year": 2024
+  },
+  {
+   "actual": 0.3473,
+   "actual_change": 0.037,
+   "baseline": 0.3103,
+   "baseline_error": 0.037,
+   "country": "United States",
+   "fit_year": 1978,
+   "market_actual": 0.454,
+   "market_baseline_error": 0.0367,
+   "market_model": 0.42,
+   "market_model_error": 0.034,
+   "model": 0.3846,
+   "model_error": 0.0373,
+   "predicted_change": -0.0072,
+   "sign_right": false,
+   "test": "A",
+   "year": 1989
+  },
+  {
+   "actual": 0.3744,
+   "actual_change": 0.0641,
+   "baseline": 0.3103,
+   "baseline_error": 0.0641,
+   "country": "United States",
+   "fit_year": 1978,
+   "market_actual": 0.4855,
+   "market_baseline_error": 0.0683,
+   "market_model": 0.42,
+   "market_model_error": 0.0655,
+   "model": 0.3843,
+   "model_error": 0.0099,
+   "predicted_change": -0.0075,
+   "sign_right": false,
+   "test": "A",
+   "year": 2001
+  },
+  {
+   "actual": 0.383,
+   "actual_change": 0.0727,
+   "baseline": 0.3103,
+   "baseline_error": 0.0727,
+   "country": "United States",
+   "fit_year": 1978,
+   "market_actual": 0.5118,
+   "market_baseline_error": 0.0946,
+   "market_model": 0.4443,
+   "market_model_error": 0.0675,
+   "model": 0.4009,
+   "model_error": 0.0179,
+   "predicted_change": 0.0091,
+   "sign_right": true,
+   "test": "A",
+   "year": 2012
+  },
+  {
+   "actual": 0.3943,
+   "actual_change": 0.0841,
+   "baseline": 0.3103,
+   "baseline_error": 0.0841,
+   "country": "United States",
+   "fit_year": 1978,
+   "market_actual": 0.5087,
+   "market_baseline_error": 0.0915,
+   "market_model": 0.4067,
+   "market_model_error": 0.102,
+   "model": 0.3679,
+   "model_error": 0.0264,
+   "predicted_change": -0.0239,
+   "sign_right": false,
+   "test": "A",
+   "year": 2024
+  },
+  {
+   "actual": 0.596,
+   "actual_change": 0.081,
+   "baseline": 0.515,
+   "baseline_error": 0.081,
+   "country": "Brazil",
+   "fit_year": 2023,
+   "model": 0.5763,
+   "model_error": 0.0197,
+   "predicted_change": 0.0368,
+   "sign_right": true,
+   "test": "B",
+   "year": 1998
+  },
+  {
+   "actual": 0.565,
+   "actual_change": 0.05,
+   "baseline": 0.515,
+   "baseline_error": 0.05,
+   "country": "Brazil",
+   "fit_year": 2023,
+   "market_actual": 0.6863,
+   "market_baseline_error": 0.011,
+   "market_model": 0.6649,
+   "market_model_error": 0.0214,
+   "model": 0.5634,
+   "model_error": 0.0016,
+   "predicted_change": 0.024,
+   "sign_right": true,
+   "test": "B",
+   "year": 2004
+  },
+  {
+   "actual": 0.529,
+   "actual_change": 0.014,
+   "baseline": 0.515,
+   "baseline_error": 0.014,
+   "country": "Brazil",
+   "fit_year": 2023,
+   "market_actual": 0.6791,
+   "market_baseline_error": 0.0182,
+   "market_model": 0.6583,
+   "market_model_error": 0.0208,
+   "model": 0.5554,
+   "model_error": 0.0264,
+   "predicted_change": 0.016,
+   "sign_right": true,
+   "test": "B",
+   "year": 2011
+  },
+  {
+   "actual": 0.533,
+   "actual_change": 0.018,
+   "baseline": 0.515,
+   "baseline_error": 0.018,
+   "country": "Brazil",
+   "fit_year": 2023,
+   "market_actual": 0.6853,
+   "market_baseline_error": 0.012,
+   "market_model": 0.6681,
+   "market_model_error": 0.0172,
+   "model": 0.536,
+   "model_error": 0.003,
+   "predicted_change": -0.0034,
+   "sign_right": false,
+   "test": "B",
+   "year": 2017
+  },
+  {
+   "actual": 0.479,
+   "actual_change": 0.012,
+   "baseline": 0.467,
+   "baseline_error": 0.012,
+   "country": "China",
+   "fit_year": 2022,
+   "market_actual": 0.5398,
+   "market_model": 0.5299,
+   "market_model_error": 0.0099,
+   "model": 0.516,
+   "model_error": 0.037,
+   "predicted_change": 0.0172,
+   "sign_right": true,
+   "test": "B",
+   "year": 2003
+  },
+  {
+   "actual": 0.491,
+   "actual_change": 0.024,
+   "baseline": 0.467,
+   "baseline_error": 0.024,
+   "country": "China",
+   "fit_year": 2022,
+   "market_actual": 0.56,
+   "market_model": 0.5299,
+   "market_model_error": 0.0301,
+   "model": 0.5154,
+   "model_error": 0.0244,
+   "predicted_change": 0.0167,
+   "sign_right": true,
+   "test": "B",
+   "year": 2008
+  },
+  {
+   "actual": 0.474,
+   "actual_change": 0.007,
+   "baseline": 0.467,
+   "baseline_error": 0.007,
+   "country": "China",
+   "fit_year": 2022,
+   "market_actual": 0.5517,
+   "market_model": 0.5299,
+   "market_model_error": 0.0218,
+   "model": 0.51,
+   "model_error": 0.036,
+   "predicted_change": 0.0113,
+   "sign_right": true,
+   "test": "B",
+   "year": 2012
+  },
+  {
+   "actual": 0.467,
+   "actual_change": 0.0,
+   "baseline": 0.467,
+   "baseline_error": 0.0,
+   "country": "China",
+   "fit_year": 2022,
+   "market_actual": 0.5536,
+   "market_model": 0.5299,
+   "market_model_error": 0.0237,
+   "model": 0.5,
+   "model_error": 0.033,
+   "predicted_change": 0.0012,
+   "sign_right": false,
+   "test": "B",
+   "year": 2017
+  },
+  {
+   "actual": 0.279,
+   "actual_change": -0.023,
+   "baseline": 0.302,
+   "baseline_error": 0.023,
+   "country": "France",
+   "fit_year": 2024,
+   "market_actual": 0.473,
+   "market_baseline_error": 0.052,
+   "market_model": 0.4577,
+   "market_model_error": 0.0153,
+   "model": 0.3574,
+   "model_error": 0.0784,
+   "predicted_change": 0.0266,
+   "sign_right": false,
+   "test": "B",
+   "year": 1996
+  },
+  {
+   "actual": 0.28,
+   "actual_change": -0.022,
+   "baseline": 0.302,
+   "baseline_error": 0.022,
+   "country": "France",
+   "fit_year": 2024,
+   "market_actual": 0.485,
+   "market_baseline_error": 0.04,
+   "market_model": 0.4443,
+   "market_model_error": 0.0407,
+   "model": 0.3487,
+   "model_error": 0.0687,
+   "predicted_change": 0.0179,
+   "sign_right": false,
+   "test": "B",
+   "year": 2003
+  },
+  {
+   "actual": 0.303,
+   "actual_change": 0.001,
+   "baseline": 0.302,
+   "baseline_error": 0.001,
+   "country": "France",
+   "fit_year": 2024,
+   "market_actual": 0.505,
+   "market_baseline_error": 0.02,
+   "market_model": 0.4443,
+   "market_model_error": 0.0607,
+   "model": 0.3427,
+   "model_error": 0.0397,
+   "predicted_change": 0.012,
+   "sign_right": true,
+   "test": "B",
+   "year": 2010
+  },
+  {
+   "actual": 0.289,
+   "actual_change": -0.013,
+   "baseline": 0.302,
+   "baseline_error": 0.013,
+   "country": "France",
+   "fit_year": 2024,
+   "market_actual": 0.519,
+   "market_baseline_error": 0.006,
+   "market_model": 0.4443,
+   "market_model_error": 0.0747,
+   "model": 0.3351,
+   "model_error": 0.0461,
+   "predicted_change": 0.0044,
+   "sign_right": false,
+   "test": "B",
+   "year": 2017
+  },
+  {
+   "actual": 0.263,
+   "actual_change": -0.0496,
+   "baseline": 0.3126,
+   "baseline_error": 0.0496,
+   "country": "Germany",
+   "fit_year": 2023,
+   "market_actual": 0.4146,
+   "market_baseline_error": 0.0917,
+   "market_model": 0.4067,
+   "market_model_error": 0.0079,
+   "model": 0.3349,
+   "model_error": 0.0719,
+   "predicted_change": 0.0014,
+   "sign_right": false,
+   "test": "B",
+   "year": 1978
+  },
+  {
+   "actual": 0.2522,
+   "actual_change": -0.0604,
+   "baseline": 0.3126,
+   "baseline_error": 0.0604,
+   "country": "Germany",
+   "fit_year": 2023,
+   "market_actual": 0.4295,
+   "market_baseline_error": 0.0768,
+   "market_model": 0.42,
+   "market_model_error": 0.0095,
+   "model": 0.3496,
+   "model_error": 0.0974,
+   "predicted_change": 0.0161,
+   "sign_right": false,
+   "test": "B",
+   "year": 1989
+  },
+  {
+   "actual": 0.2564,
+   "actual_change": -0.0562,
+   "baseline": 0.3126,
+   "baseline_error": 0.0562,
+   "country": "Germany",
+   "fit_year": 2023,
+   "market_actual": 0.468,
+   "market_baseline_error": 0.0384,
+   "market_model": 0.4314,
+   "market_model_error": 0.0366,
+   "model": 0.3542,
+   "model_error": 0.0978,
+   "predicted_change": 0.0206,
+   "sign_right": false,
+   "test": "B",
+   "year": 2000
+  },
+  {
+   "actual": 0.2905,
+   "actual_change": -0.0221,
+   "baseline": 0.3126,
+   "baseline_error": 0.0221,
+   "country": "Germany",
+   "fit_year": 2023,
+   "market_actual": 0.5104,
+   "market_baseline_error": 0.0041,
+   "market_model": 0.42,
+   "market_model_error": 0.0904,
+   "model": 0.3501,
+   "model_error": 0.0595,
+   "predicted_change": 0.0165,
+   "sign_right": false,
+   "test": "B",
+   "year": 2012
+  },
+  {
+   "actual": 0.304,
+   "actual_change": -0.034,
+   "baseline": 0.338,
+   "baseline_error": 0.034,
+   "country": "Japan",
+   "fit_year": 2021,
+   "market_actual": 0.345,
+   "market_baseline_error": 0.168,
+   "market_model": 0.4067,
+   "market_model_error": 0.0617,
+   "model": 0.38,
+   "model_error": 0.076,
+   "predicted_change": 0.0303,
+   "sign_right": false,
+   "test": "B",
+   "year": 1985
+  },
+  {
+   "actual": 0.323,
+   "actual_change": -0.015,
+   "baseline": 0.338,
+   "baseline_error": 0.015,
+   "country": "Japan",
+   "fit_year": 2021,
+   "market_actual": 0.403,
+   "market_baseline_error": 0.11,
+   "market_model": 0.4067,
+   "market_model_error": 0.0037,
+   "model": 0.3749,
+   "model_error": 0.0519,
+   "predicted_change": 0.0253,
+   "sign_right": false,
+   "test": "B",
+   "year": 1995
+  },
+  {
+   "actual": 0.321,
+   "actual_change": -0.017,
+   "baseline": 0.338,
+   "baseline_error": 0.017,
+   "country": "Japan",
+   "fit_year": 2021,
+   "market_actual": 0.443,
+   "market_baseline_error": 0.07,
+   "market_model": 0.42,
+   "market_model_error": 0.023,
+   "model": 0.3792,
+   "model_error": 0.0582,
+   "predicted_change": 0.0296,
+   "sign_right": false,
+   "test": "B",
+   "year": 2003
+  },
+  {
+   "actual": 0.33,
+   "actual_change": -0.008,
+   "baseline": 0.338,
+   "baseline_error": 0.008,
+   "country": "Japan",
+   "fit_year": 2021,
+   "market_actual": 0.488,
+   "market_baseline_error": 0.025,
+   "market_model": 0.42,
+   "market_model_error": 0.068,
+   "model": 0.3662,
+   "model_error": 0.0362,
+   "predicted_change": 0.0166,
+   "sign_right": false,
+   "test": "B",
+   "year": 2012
+  },
+  {
+   "actual": 0.387,
+   "actual_change": 0.034,
+   "baseline": 0.353,
+   "baseline_error": 0.034,
+   "country": "South Korea",
+   "fit_year": 2016,
+   "market_actual": 0.418,
+   "market_baseline_error": 0.016,
+   "market_model": 0.4067,
+   "market_model_error": 0.0113,
+   "model": 0.3934,
+   "model_error": 0.0064,
+   "predicted_change": 0.0042,
+   "sign_right": true,
+   "test": "B",
+   "year": 2011
+  },
+  {
+   "actual": 0.383,
+   "actual_change": 0.03,
+   "baseline": 0.353,
+   "baseline_error": 0.03,
+   "country": "South Korea",
+   "fit_year": 2016,
+   "market_actual": 0.411,
+   "market_baseline_error": 0.009,
+   "market_model": 0.4067,
+   "market_model_error": 0.0043,
+   "model": 0.3925,
+   "model_error": 0.0095,
+   "predicted_change": 0.0033,
+   "sign_right": true,
+   "test": "B",
+   "year": 2012
+  },
+  {
+   "actual": 0.37,
+   "actual_change": 0.017,
+   "baseline": 0.353,
+   "baseline_error": 0.017,
+   "country": "South Korea",
+   "fit_year": 2016,
+   "market_actual": 0.401,
+   "market_baseline_error": 0.001,
+   "market_model": 0.4067,
+   "market_model_error": 0.0057,
+   "model": 0.3917,
+   "model_error": 0.0217,
+   "predicted_change": 0.0025,
+   "sign_right": true,
+   "test": "B",
+   "year": 2013
+  },
+  {
+   "actual": 0.35,
+   "actual_change": -0.003,
+   "baseline": 0.353,
+   "baseline_error": 0.003,
+   "country": "South Korea",
+   "fit_year": 2016,
+   "market_actual": 0.396,
+   "market_baseline_error": 0.006,
+   "market_model": 0.4067,
+   "market_model_error": 0.0107,
+   "model": 0.3893,
+   "model_error": 0.0393,
+   "predicted_change": 0.0001,
+   "sign_right": false,
+   "test": "B",
+   "year": 2015
+  },
+  {
+   "actual": 0.198,
+   "actual_change": -0.091,
+   "baseline": 0.289,
+   "baseline_error": 0.091,
+   "country": "Sweden",
+   "fit_year": 2023,
+   "market_actual": 0.404,
+   "market_baseline_error": 0.028,
+   "market_model": 0.42,
+   "market_model_error": 0.016,
+   "model": 0.3427,
+   "model_error": 0.1447,
+   "predicted_change": -0.0226,
+   "sign_right": true,
+   "test": "B",
+   "year": 1983
+  },
+  {
+   "actual": 0.209,
+   "actual_change": -0.08,
+   "baseline": 0.289,
+   "baseline_error": 0.08,
+   "country": "Sweden",
+   "fit_year": 2023,
+   "market_actual": 0.408,
+   "market_baseline_error": 0.024,
+   "market_model": 0.4067,
+   "market_model_error": 0.0013,
+   "model": 0.3187,
+   "model_error": 0.1097,
+   "predicted_change": -0.0465,
+   "sign_right": true,
+   "test": "B",
+   "year": 1991
+  },
+  {
+   "actual": 0.234,
+   "actual_change": -0.055,
+   "baseline": 0.289,
+   "baseline_error": 0.055,
+   "country": "Sweden",
+   "fit_year": 2023,
+   "market_actual": 0.432,
+   "market_baseline_error": 0.0,
+   "market_model": 0.4314,
+   "market_model_error": 0.0006,
+   "model": 0.3464,
+   "model_error": 0.1124,
+   "predicted_change": -0.0189,
+   "sign_right": true,
+   "test": "B",
+   "year": 2004
+  },
+  {
+   "actual": 0.267,
+   "actual_change": -0.022,
+   "baseline": 0.289,
+   "baseline_error": 0.022,
+   "country": "Sweden",
+   "fit_year": 2023,
+   "market_actual": 0.424,
+   "market_baseline_error": 0.008,
+   "market_model": 0.4443,
+   "market_model_error": 0.0203,
+   "model": 0.3676,
+   "model_error": 0.1006,
+   "predicted_change": 0.0024,
+   "sign_right": false,
+   "test": "B",
+   "year": 2013
+  },
+  {
+   "actual": 0.25,
+   "actual_change": -0.077,
+   "baseline": 0.327,
+   "baseline_error": 0.077,
+   "country": "United Kingdom",
+   "fit_year": 2024,
+   "market_actual": 0.371,
+   "market_baseline_error": 0.1,
+   "market_model": 0.42,
+   "market_model_error": 0.049,
+   "model": 0.3667,
+   "model_error": 0.1167,
+   "predicted_change": 0.0022,
+   "sign_right": false,
+   "test": "B",
+   "year": 1978
+  },
+  {
+   "actual": 0.327,
+   "actual_change": 0.0,
+   "baseline": 0.327,
+   "baseline_error": 0.0,
+   "country": "United Kingdom",
+   "fit_year": 2024,
+   "market_actual": 0.449,
+   "market_baseline_error": 0.022,
+   "market_model": 0.4314,
+   "market_model_error": 0.0176,
+   "model": 0.3779,
+   "model_error": 0.0509,
+   "predicted_change": 0.0134,
+   "sign_right": false,
+   "test": "B",
+   "year": 1989
+  },
+  {
+   "actual": 0.359,
+   "actual_change": 0.032,
+   "baseline": 0.327,
+   "baseline_error": 0.032,
+   "country": "United Kingdom",
+   "fit_year": 2024,
+   "market_actual": 0.505,
+   "market_baseline_error": 0.034,
+   "market_model": 0.42,
+   "market_model_error": 0.085,
+   "model": 0.364,
+   "model_error": 0.005,
+   "predicted_change": -0.0005,
+   "sign_right": false,
+   "test": "B",
+   "year": 2001
+  },
+  {
+   "actual": 0.344,
+   "actual_change": 0.017,
+   "baseline": 0.327,
+   "baseline_error": 0.017,
+   "country": "United Kingdom",
+   "fit_year": 2024,
+   "market_actual": 0.52,
+   "market_baseline_error": 0.049,
+   "market_model": 0.4314,
+   "market_model_error": 0.0886,
+   "model": 0.3664,
+   "model_error": 0.0224,
+   "predicted_change": 0.0019,
+   "sign_right": true,
+   "test": "B",
+   "year": 2012
+  },
+  {
+   "actual": 0.3103,
+   "actual_change": -0.0841,
+   "baseline": 0.3943,
+   "baseline_error": 0.0841,
+   "country": "United States",
+   "fit_year": 2024,
+   "market_actual": 0.4173,
+   "market_baseline_error": 0.0915,
+   "market_model": 0.4731,
+   "market_model_error": 0.0558,
+   "model": 0.4296,
+   "model_error": 0.1194,
+   "predicted_change": 0.0143,
+   "sign_right": false,
+   "test": "B",
+   "year": 1978
+  },
+  {
+   "actual": 0.3473,
+   "actual_change": -0.047,
+   "baseline": 0.3943,
+   "baseline_error": 0.047,
+   "country": "United States",
+   "fit_year": 2024,
+   "market_actual": 0.454,
+   "market_baseline_error": 0.0547,
+   "market_model": 0.4661,
+   "market_model_error": 0.0122,
+   "model": 0.4268,
+   "model_error": 0.0795,
+   "predicted_change": 0.0115,
+   "sign_right": false,
+   "test": "B",
+   "year": 1989
+  },
+  {
+   "actual": 0.3744,
+   "actual_change": -0.0199,
+   "baseline": 0.3943,
+   "baseline_error": 0.0199,
+   "country": "United States",
+   "fit_year": 2024,
+   "market_actual": 0.4855,
+   "market_baseline_error": 0.0232,
+   "market_model": 0.4661,
+   "market_model_error": 0.0194,
+   "model": 0.4265,
+   "model_error": 0.0521,
+   "predicted_change": 0.0112,
+   "sign_right": false,
+   "test": "B",
+   "year": 2001
+  },
+  {
+   "actual": 0.383,
+   "actual_change": -0.0114,
+   "baseline": 0.3943,
+   "baseline_error": 0.0114,
+   "country": "United States",
+   "fit_year": 2024,
+   "market_actual": 0.5118,
+   "market_baseline_error": 0.0031,
+   "market_model": 0.48,
+   "market_model_error": 0.0318,
+   "model": 0.4331,
+   "model_error": 0.0501,
+   "predicted_change": 0.0178,
+   "sign_right": false,
+   "test": "B",
+   "year": 2012
+  },
+  {
+   "actual": 0.515,
+   "actual_change": 0.1671,
+   "baseline": 0.3479,
+   "baseline_error": 0.1671,
+   "country": "Brazil",
+   "fit_year": null,
+   "market_actual": 0.6973,
+   "market_baseline_error": 0.2176,
+   "market_model": 0.4314,
+   "market_model_error": 0.2659,
+   "model": 0.3535,
+   "model_error": 0.1615,
+   "predicted_change": 0.0056,
+   "sign_right": true,
+   "test": "C",
+   "year": 2023
+  },
+  {
+   "actual": 0.467,
+   "actual_change": 0.1131,
+   "baseline": 0.3539,
+   "baseline_error": 0.1131,
+   "country": "China",
+   "fit_year": null,
+   "model": 0.3953,
+   "model_error": 0.0717,
+   "predicted_change": 0.0414,
+   "sign_right": true,
+   "test": "C",
+   "year": 2022
+  },
+  {
+   "actual": 0.302,
+   "actual_change": -0.0725,
+   "baseline": 0.3745,
+   "baseline_error": 0.0725,
+   "country": "France",
+   "fit_year": null,
+   "market_actual": 0.525,
+   "market_baseline_error": 0.0207,
+   "market_model": 0.4566,
+   "market_model_error": 0.0684,
+   "model": 0.3501,
+   "model_error": 0.0481,
+   "predicted_change": -0.0244,
+   "sign_right": true,
+   "test": "C",
+   "year": 2024
+  },
+  {
+   "actual": 0.3126,
+   "actual_change": -0.0605,
+   "baseline": 0.3732,
+   "baseline_error": 0.0605,
+   "country": "Germany",
+   "fit_year": null,
+   "market_actual": 0.5063,
+   "market_baseline_error": 0.0007,
+   "market_model": 0.4423,
+   "market_model_error": 0.0641,
+   "model": 0.3627,
+   "model_error": 0.05,
+   "predicted_change": -0.0105,
+   "sign_right": true,
+   "test": "C",
+   "year": 2023
+  },
+  {
+   "actual": 0.338,
+   "actual_change": -0.032,
+   "baseline": 0.37,
+   "baseline_error": 0.032,
+   "country": "Japan",
+   "fit_year": null,
+   "market_actual": 0.513,
+   "market_baseline_error": 0.0069,
+   "market_model": 0.4407,
+   "market_model_error": 0.0723,
+   "model": 0.3788,
+   "model_error": 0.0408,
+   "predicted_change": 0.0088,
+   "sign_right": false,
+   "test": "C",
+   "year": 2021
+  },
+  {
+   "actual": 0.353,
+   "actual_change": -0.0151,
+   "baseline": 0.3681,
+   "baseline_error": 0.0151,
+   "country": "South Korea",
+   "fit_year": null,
+   "market_actual": 0.402,
+   "market_baseline_error": 0.1199,
+   "market_model": 0.4453,
+   "market_model_error": 0.0433,
+   "model": 0.4261,
+   "model_error": 0.0731,
+   "predicted_change": 0.058,
+   "sign_right": false,
+   "test": "C",
+   "year": 2016
+  },
+  {
+   "actual": 0.289,
+   "actual_change": -0.0871,
+   "baseline": 0.3761,
+   "baseline_error": 0.0871,
+   "country": "Sweden",
+   "fit_year": null,
+   "market_actual": 0.432,
+   "market_baseline_error": 0.0856,
+   "market_model": 0.4643,
+   "market_model_error": 0.0323,
+   "model": 0.3931,
+   "model_error": 0.1041,
+   "predicted_change": 0.017,
+   "sign_right": false,
+   "test": "C",
+   "year": 2023
+  },
+  {
+   "actual": 0.327,
+   "actual_change": -0.0444,
+   "baseline": 0.3714,
+   "baseline_error": 0.0444,
+   "country": "United Kingdom",
+   "fit_year": null,
+   "market_actual": 0.471,
+   "market_baseline_error": 0.0411,
+   "market_model": 0.4515,
+   "market_model_error": 0.0195,
+   "model": 0.3918,
+   "model_error": 0.0648,
+   "predicted_change": 0.0204,
+   "sign_right": false,
+   "test": "C",
+   "year": 2024
+  },
+  {
+   "actual": 0.3943,
+   "actual_change": 0.0314,
+   "baseline": 0.363,
+   "baseline_error": 0.0314,
+   "country": "United States",
+   "fit_year": null,
+   "market_actual": 0.5087,
+   "market_baseline_error": 0.0021,
+   "market_model": 0.4067,
+   "market_model_error": 0.102,
+   "model": 0.3679,
+   "model_error": 0.0264,
+   "predicted_change": 0.0049,
+   "sign_right": true,
+   "test": "C",
+   "year": 2024
+  }
+ ],
+ "rule": "skill if pooled model MAE < baseline MAE in A, B and C",
+ "settings": {
+  "fit_seeds": [
+   1,
+   2
+  ],
+  "mult_bounds": [
+   1.0,
+   10.0
+  ],
+  "prediction_seeds": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "steps": 120
+ },
+ "skill_shown": false,
+ "tests": {
+  "A": {
+   "baseline_mae": 0.0401,
+   "by_country": {
+    "Brazil": {
+     "baseline_mae": 0.0605,
+     "model_beats_baseline": true,
+     "model_mae": 0.014,
+     "points": 4,
+     "signs_right": 4
+    },
+    "China": {
+     "baseline_mae": 0.0102,
+     "model_beats_baseline": false,
+     "model_mae": 0.0265,
+     "points": 4,
+     "signs_right": 3
+    },
+    "France": {
+     "baseline_mae": 0.0145,
+     "model_beats_baseline": false,
+     "model_mae": 0.0458,
+     "points": 4,
+     "signs_right": 0
+    },
+    "Germany": {
+     "baseline_mae": 0.0236,
+     "model_beats_baseline": false,
+     "model_mae": 0.0689,
+     "points": 4,
+     "signs_right": 1
+    },
+    "Japan": {
+     "baseline_mae": 0.024,
+     "model_beats_baseline": false,
+     "model_mae": 0.0395,
+     "points": 4,
+     "signs_right": 0
+    },
+    "South Korea": {
+     "baseline_mae": 0.023,
+     "model_beats_baseline": false,
+     "model_mae": 0.0267,
+     "points": 4,
+     "signs_right": 4
+    },
+    "Sweden": {
+     "baseline_mae": 0.0517,
+     "model_beats_baseline": false,
+     "model_mae": 0.0997,
+     "points": 4,
+     "signs_right": 3
+    },
+    "United Kingdom": {
+     "baseline_mae": 0.0892,
+     "model_beats_baseline": true,
+     "model_mae": 0.0289,
+     "points": 4,
+     "signs_right": 1
+    },
+    "United States": {
+     "baseline_mae": 0.0645,
+     "model_beats_baseline": true,
+     "model_mae": 0.0229,
+     "points": 4,
+     "signs_right": 1
+    }
+   },
+   "change_correlation": 0.4492,
+   "countries": 9,
+   "countries_model_beats_baseline": 3,
+   "market_baseline_mae": 0.0582,
+   "market_model_mae": 0.0438,
+   "market_points": 31,
+   "model_mae": 0.0414,
+   "points": 36,
+   "signs_right": 17
+  },
+  "B": {
+   "baseline_mae": 0.0319,
+   "by_country": {
+    "Brazil": {
+     "baseline_mae": 0.0407,
+     "model_beats_baseline": true,
+     "model_mae": 0.0127,
+     "points": 4,
+     "signs_right": 3
+    },
+    "China": {
+     "baseline_mae": 0.0107,
+     "model_beats_baseline": false,
+     "model_mae": 0.0326,
+     "points": 4,
+     "signs_right": 3
+    },
+    "France": {
+     "baseline_mae": 0.0147,
+     "model_beats_baseline": false,
+     "model_mae": 0.0582,
+     "points": 4,
+     "signs_right": 1
+    },
+    "Germany": {
+     "baseline_mae": 0.0471,
+     "model_beats_baseline": false,
+     "model_mae": 0.0817,
+     "points": 4,
+     "signs_right": 0
+    },
+    "Japan": {
+     "baseline_mae": 0.0185,
+     "model_beats_baseline": false,
+     "model_mae": 0.0556,
+     "points": 4,
+     "signs_right": 0
+    },
+    "South Korea": {
+     "baseline_mae": 0.021,
+     "model_beats_baseline": true,
+     "model_mae": 0.0192,
+     "points": 4,
+     "signs_right": 3
+    },
+    "Sweden": {
+     "baseline_mae": 0.062,
+     "model_beats_baseline": false,
+     "model_mae": 0.1168,
+     "points": 4,
+     "signs_right": 3
+    },
+    "United Kingdom": {
+     "baseline_mae": 0.0315,
+     "model_beats_baseline": false,
+     "model_mae": 0.0488,
+     "points": 4,
+     "signs_right": 1
+    },
+    "United States": {
+     "baseline_mae": 0.0406,
+     "model_beats_baseline": false,
+     "model_mae": 0.0753,
+     "points": 4,
+     "signs_right": 0
+    }
+   },
+   "change_correlation": 0.3892,
+   "countries": 9,
+   "countries_model_beats_baseline": 2,
+   "market_baseline_mae": 0.0391,
+   "market_model_mae": 0.0317,
+   "market_points": 31,
+   "model_mae": 0.0557,
+   "points": 36,
+   "signs_right": 14
+  },
+  "C": {
+   "baseline_mae": 0.0693,
+   "by_country": {
+    "Brazil": {
+     "baseline_mae": 0.1671,
+     "model_beats_baseline": true,
+     "model_mae": 0.1615,
+     "points": 1,
+     "signs_right": 1
+    },
+    "China": {
+     "baseline_mae": 0.1131,
+     "model_beats_baseline": true,
+     "model_mae": 0.0717,
+     "points": 1,
+     "signs_right": 1
+    },
+    "France": {
+     "baseline_mae": 0.0725,
+     "model_beats_baseline": true,
+     "model_mae": 0.0481,
+     "points": 1,
+     "signs_right": 1
+    },
+    "Germany": {
+     "baseline_mae": 0.0605,
+     "model_beats_baseline": true,
+     "model_mae": 0.05,
+     "points": 1,
+     "signs_right": 1
+    },
+    "Japan": {
+     "baseline_mae": 0.032,
+     "model_beats_baseline": false,
+     "model_mae": 0.0408,
+     "points": 1,
+     "signs_right": 0
+    },
+    "South Korea": {
+     "baseline_mae": 0.0151,
+     "model_beats_baseline": false,
+     "model_mae": 0.0731,
+     "points": 1,
+     "signs_right": 0
+    },
+    "Sweden": {
+     "baseline_mae": 0.0871,
+     "model_beats_baseline": false,
+     "model_mae": 0.1041,
+     "points": 1,
+     "signs_right": 0
+    },
+    "United Kingdom": {
+     "baseline_mae": 0.0444,
+     "model_beats_baseline": false,
+     "model_mae": 0.0648,
+     "points": 1,
+     "signs_right": 0
+    },
+    "United States": {
+     "baseline_mae": 0.0314,
+     "model_beats_baseline": true,
+     "model_mae": 0.0264,
+     "points": 1,
+     "signs_right": 1
+    }
+   },
+   "change_correlation": 0.2647,
+   "countries": 9,
+   "countries_model_beats_baseline": 5,
+   "market_baseline_mae": 0.0618,
+   "market_model_mae": 0.0835,
+   "market_points": 8,
+   "model_mae": 0.0712,
+   "points": 9,
+   "signs_right": 5
+  }
+ }
+}

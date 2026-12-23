@@ -1,0 +1,2290 @@
+{
+ "country": "Germany",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 1973,
+    "value": 0.271466,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification; earlier survey (EVS income and consumption survey), not the SOEP panel used from 1984",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1973,0.27146626"
+   },
+   {
+    "year": 1978,
+    "value": 0.263023,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification; earlier survey (EVS income and consumption survey), not the SOEP panel used from 1984",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1978,0.2630232"
+   },
+   {
+    "year": 1983,
+    "value": 0.260473,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification; earlier survey (EVS income and consumption survey), not the SOEP panel used from 1984",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1983,0.2604727"
+   },
+   {
+    "year": 1984,
+    "value": 0.254588,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1984,0.25458798"
+   },
+   {
+    "year": 1985,
+    "value": 0.251602,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1985,0.25160185"
+   },
+   {
+    "year": 1986,
+    "value": 0.245056,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1986,0.24505629"
+   },
+   {
+    "year": 1987,
+    "value": 0.246468,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1987,0.24646817"
+   },
+   {
+    "year": 1988,
+    "value": 0.248844,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1988,0.2488445"
+   },
+   {
+    "year": 1989,
+    "value": 0.252236,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1989,0.252236"
+   },
+   {
+    "year": 1990,
+    "value": 0.252189,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1990,0.25218943"
+   },
+   {
+    "year": 1991,
+    "value": 0.26282,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1991,0.26282015"
+   },
+   {
+    "year": 1992,
+    "value": 0.259138,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1992,0.25913775"
+   },
+   {
+    "year": 1993,
+    "value": 0.25364,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1993,0.2536396"
+   },
+   {
+    "year": 1994,
+    "value": 0.259962,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1994,0.25996247"
+   },
+   {
+    "year": 1995,
+    "value": 0.257848,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1995,0.25784773"
+   },
+   {
+    "year": 1996,
+    "value": 0.24945,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1996,0.24944966"
+   },
+   {
+    "year": 1997,
+    "value": 0.249526,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1997,0.24952638"
+   },
+   {
+    "year": 1998,
+    "value": 0.250455,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1998,0.25045487"
+   },
+   {
+    "year": 1999,
+    "value": 0.258202,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,1999,0.25820202"
+   },
+   {
+    "year": 2000,
+    "value": 0.256403,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2000,0.25640318"
+   },
+   {
+    "year": 2001,
+    "value": 0.272659,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2001,0.2726585"
+   },
+   {
+    "year": 2002,
+    "value": 0.269041,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2002,0.26904136"
+   },
+   {
+    "year": 2003,
+    "value": 0.26625,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2003,0.26624963"
+   },
+   {
+    "year": 2004,
+    "value": 0.268635,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2004,0.26863492"
+   },
+   {
+    "year": 2005,
+    "value": 0.285004,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2005,0.28500432"
+   },
+   {
+    "year": 2006,
+    "value": 0.283125,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2006,0.28312543"
+   },
+   {
+    "year": 2007,
+    "value": 0.283076,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2007,0.28307563"
+   },
+   {
+    "year": 2008,
+    "value": 0.285995,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2008,0.2859949"
+   },
+   {
+    "year": 2009,
+    "value": 0.284118,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2009,0.28411818"
+   },
+   {
+    "year": 2010,
+    "value": 0.285569,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2010,0.2855694"
+   },
+   {
+    "year": 2011,
+    "value": 0.284355,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2011,0.28435475"
+   },
+   {
+    "year": 2012,
+    "value": 0.290543,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2012,0.290543"
+   },
+   {
+    "year": 2013,
+    "value": 0.292342,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2013,0.2923421"
+   },
+   {
+    "year": 2014,
+    "value": 0.289413,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2014,0.28941345"
+   },
+   {
+    "year": 2015,
+    "value": 0.293127,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2015,0.29312715"
+   },
+   {
+    "year": 2016,
+    "value": 0.29494,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2016,0.2949402"
+   },
+   {
+    "year": 2017,
+    "value": 0.291047,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2017,0.29104686"
+   },
+   {
+    "year": 2018,
+    "value": 0.296092,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2018,0.29609177"
+   },
+   {
+    "year": 2019,
+    "value": 0.299821,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2019,0.29982138"
+   },
+   {
+    "year": 2020,
+    "value": 0.306993,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2020,0.30699334"
+   },
+   {
+    "year": 2021,
+    "value": 0.323123,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2021,0.3231233"
+   },
+   {
+    "year": 2022,
+    "value": 0.304457,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2022,0.3044571"
+   },
+   {
+    "year": 2023,
+    "value": 0.31265,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2023,0.3126496"
+   },
+   {
+    "year": 2024,
+    "value": 0.312332,
+    "concept": "LIS disposable household income (after taxes and benefits), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-tax-lis.csv?csvType=full",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (after tax)",
+    "quote": "Germany,DEU,2024,0.31233153"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 1973,
+    "value": 0.377177,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification; earlier survey (EVS income and consumption survey), not the SOEP panel used from 1984",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1973,0.37717724"
+   },
+   {
+    "year": 1978,
+    "value": 0.414643,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification; earlier survey (EVS income and consumption survey), not the SOEP panel used from 1984",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1978,0.41464314"
+   },
+   {
+    "year": 1983,
+    "value": 0.409854,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification; earlier survey (EVS income and consumption survey), not the SOEP panel used from 1984",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1983,0.4098537"
+   },
+   {
+    "year": 1985,
+    "value": 0.435681,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1985,0.4356806"
+   },
+   {
+    "year": 1986,
+    "value": 0.423293,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1986,0.42329347"
+   },
+   {
+    "year": 1987,
+    "value": 0.426022,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1987,0.4260218"
+   },
+   {
+    "year": 1988,
+    "value": 0.427073,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1988,0.42707327"
+   },
+   {
+    "year": 1989,
+    "value": 0.429509,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1989,0.42950854"
+   },
+   {
+    "year": 1990,
+    "value": 0.418862,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1990,0.41886225"
+   },
+   {
+    "year": 1991,
+    "value": 0.433076,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1991,0.43307558"
+   },
+   {
+    "year": 1992,
+    "value": 0.436846,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1992,0.4368456"
+   },
+   {
+    "year": 1993,
+    "value": 0.435828,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1993,0.4358277"
+   },
+   {
+    "year": 1994,
+    "value": 0.446812,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1994,0.4468119"
+   },
+   {
+    "year": 1995,
+    "value": 0.454368,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1995,0.45436782"
+   },
+   {
+    "year": 1996,
+    "value": 0.455822,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1996,0.45582154"
+   },
+   {
+    "year": 1997,
+    "value": 0.461691,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1997,0.46169144"
+   },
+   {
+    "year": 1998,
+    "value": 0.459336,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1998,0.4593358"
+   },
+   {
+    "year": 1999,
+    "value": 0.464057,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,1999,0.46405718"
+   },
+   {
+    "year": 2000,
+    "value": 0.467972,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2000,0.46797168"
+   },
+   {
+    "year": 2001,
+    "value": 0.48806,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2001,0.48806"
+   },
+   {
+    "year": 2002,
+    "value": 0.491886,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2002,0.49188575"
+   },
+   {
+    "year": 2003,
+    "value": 0.49747,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2003,0.49747014"
+   },
+   {
+    "year": 2004,
+    "value": 0.499004,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2004,0.49900374"
+   },
+   {
+    "year": 2005,
+    "value": 0.51397,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2005,0.51396996"
+   },
+   {
+    "year": 2006,
+    "value": 0.509638,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2006,0.5096379"
+   },
+   {
+    "year": 2007,
+    "value": 0.50956,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2007,0.5095603"
+   },
+   {
+    "year": 2008,
+    "value": 0.505426,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2008,0.50542593"
+   },
+   {
+    "year": 2009,
+    "value": 0.504714,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2009,0.5047139"
+   },
+   {
+    "year": 2010,
+    "value": 0.503278,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2010,0.50327754"
+   },
+   {
+    "year": 2011,
+    "value": 0.505085,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2011,0.5050854"
+   },
+   {
+    "year": 2012,
+    "value": 0.510421,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2012,0.5104208"
+   },
+   {
+    "year": 2013,
+    "value": 0.51391,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2013,0.5139098"
+   },
+   {
+    "year": 2014,
+    "value": 0.508377,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2014,0.5083767"
+   },
+   {
+    "year": 2015,
+    "value": 0.511887,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2015,0.51188743"
+   },
+   {
+    "year": 2016,
+    "value": 0.51207,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2016,0.5120704"
+   },
+   {
+    "year": 2017,
+    "value": 0.510313,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2017,0.5103135"
+   },
+   {
+    "year": 2018,
+    "value": 0.510744,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2018,0.51074445"
+   },
+   {
+    "year": 2019,
+    "value": 0.515755,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2019,0.5157549"
+   },
+   {
+    "year": 2020,
+    "value": 0.51888,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2020,0.51887995"
+   },
+   {
+    "year": 2021,
+    "value": 0.516786,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2021,0.51678604"
+   },
+   {
+    "year": 2022,
+    "value": 0.499785,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2022,0.49978465"
+   },
+   {
+    "year": 2023,
+    "value": 0.506343,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2023,0.50634336"
+   },
+   {
+    "year": 2024,
+    "value": 0.498831,
+    "concept": "LIS market income (before taxes and government benefits; public pensions not counted), square-root equivalence scale; West Germany before reunification",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-lis.csv?csvType=full&welfare_type=mi",
+    "source_title": "Luxembourg Income Study via Our World in Data: Gini coefficient (before tax)",
+    "quote": "Germany,DEU,2024,0.4988305"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1965,
+    "value": 0.316731,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1965: 31.67309199894705"
+   },
+   {
+    "year": 1966,
+    "value": 0.322591,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1966: 32.25906333927284"
+   },
+   {
+    "year": 1967,
+    "value": 0.322815,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1967: 32.28146124966202"
+   },
+   {
+    "year": 1968,
+    "value": 0.322334,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1968: 32.233424380554254"
+   },
+   {
+    "year": 1969,
+    "value": 0.339351,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1969: 33.93507023221513"
+   },
+   {
+    "year": 1970,
+    "value": 0.315761,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1970: 31.576088184877975"
+   },
+   {
+    "year": 1971,
+    "value": 0.320696,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1971: 32.06961599922546"
+   },
+   {
+    "year": 1972,
+    "value": 0.33561,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1972: 33.56098053276577"
+   },
+   {
+    "year": 1973,
+    "value": 0.350399,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1973: 35.03987375516851"
+   },
+   {
+    "year": 1974,
+    "value": 0.348962,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1974: 34.896230060396945"
+   },
+   {
+    "year": 1975,
+    "value": 0.343307,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1975: 34.330669075604796"
+   },
+   {
+    "year": 1976,
+    "value": 0.353034,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1976: 35.30339516415635"
+   },
+   {
+    "year": 1977,
+    "value": 0.366748,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1977: 36.674826936176835"
+   },
+   {
+    "year": 1978,
+    "value": 0.366794,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1978: 36.6793902505538"
+   },
+   {
+    "year": 1979,
+    "value": 0.363941,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1979: 36.39413308813349"
+   },
+   {
+    "year": 1980,
+    "value": 0.364446,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1980: 36.44464840839801"
+   },
+   {
+    "year": 1981,
+    "value": 0.358713,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1981: 35.87131824384892"
+   },
+   {
+    "year": 1982,
+    "value": 0.355539,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1982: 35.55389226205462"
+   },
+   {
+    "year": 1983,
+    "value": 0.355768,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1983: 35.57683527038418"
+   },
+   {
+    "year": 1984,
+    "value": 0.357249,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1984: 35.724886602571125"
+   },
+   {
+    "year": 1985,
+    "value": 0.360947,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1985: 36.09471077150984"
+   },
+   {
+    "year": 1986,
+    "value": 0.35835,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1986: 35.834968289236635"
+   },
+   {
+    "year": 1987,
+    "value": 0.362961,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1987: 36.29611217385765"
+   },
+   {
+    "year": 1988,
+    "value": 0.359556,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1988: 35.95558697514711"
+   },
+   {
+    "year": 1989,
+    "value": 0.362329,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1989: 36.232856456915364"
+   },
+   {
+    "year": 1990,
+    "value": 0.34803,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1990: 34.80304844299522"
+   },
+   {
+    "year": 1991,
+    "value": 0.347465,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1991: 34.74649175729419"
+   },
+   {
+    "year": 1992,
+    "value": 0.355939,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1992: 35.593945421382664"
+   },
+   {
+    "year": 1993,
+    "value": 0.356492,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1993: 35.64917716934401"
+   },
+   {
+    "year": 1994,
+    "value": 0.360188,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1994: 36.01881365697925"
+   },
+   {
+    "year": 1995,
+    "value": 0.362102,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1995: 36.21019087291058"
+   },
+   {
+    "year": 1996,
+    "value": 0.355328,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1996: 35.53279207172087"
+   },
+   {
+    "year": 1997,
+    "value": 0.352415,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1997: 35.24152547083236"
+   },
+   {
+    "year": 1998,
+    "value": 0.354001,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1998: 35.40005702371249"
+   },
+   {
+    "year": 1999,
+    "value": 0.359434,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "1999: 35.94336522757891"
+   },
+   {
+    "year": 2000,
+    "value": 0.360173,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2000: 36.017251580064425"
+   },
+   {
+    "year": 2001,
+    "value": 0.347588,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2001: 34.758805390953434"
+   },
+   {
+    "year": 2002,
+    "value": 0.341668,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2002: 34.16684657455383"
+   },
+   {
+    "year": 2003,
+    "value": 0.342912,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2003: 34.291171496021526"
+   },
+   {
+    "year": 2004,
+    "value": 0.340612,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2004: 34.06115898545163"
+   },
+   {
+    "year": 2005,
+    "value": 0.340914,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2005: 34.09143874343749"
+   },
+   {
+    "year": 2006,
+    "value": 0.346164,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2006: 34.61643406507349"
+   },
+   {
+    "year": 2007,
+    "value": 0.350976,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2007: 35.097552532825645"
+   },
+   {
+    "year": 2008,
+    "value": 0.355812,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2008: 35.581165420503"
+   },
+   {
+    "year": 2009,
+    "value": 0.364027,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2009: 36.40268327205219"
+   },
+   {
+    "year": 2010,
+    "value": 0.351715,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2010: 35.171531702392876"
+   },
+   {
+    "year": 2011,
+    "value": 0.358782,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2011: 35.87816856030959"
+   },
+   {
+    "year": 2012,
+    "value": 0.366223,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2012: 36.622274299105484"
+   },
+   {
+    "year": 2013,
+    "value": 0.369501,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2013: 36.950092099020395"
+   },
+   {
+    "year": 2014,
+    "value": 0.368948,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2014: 36.894758533340934"
+   },
+   {
+    "year": 2015,
+    "value": 0.373023,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2015: 37.30226139687661"
+   },
+   {
+    "year": 2016,
+    "value": 0.377889,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2016: 37.78887772634663"
+   },
+   {
+    "year": 2017,
+    "value": 0.377654,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2017: 37.7653602791387"
+   },
+   {
+    "year": 2018,
+    "value": 0.384135,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2018: 38.413525799133964"
+   },
+   {
+    "year": 2019,
+    "value": 0.386241,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2019: 38.62411231228514"
+   },
+   {
+    "year": 2020,
+    "value": 0.381509,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2020: 38.150936616126494"
+   },
+   {
+    "year": 2021,
+    "value": 0.390781,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2021: 39.07814053020633"
+   },
+   {
+    "year": 2022,
+    "value": 0.386299,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2022: 38.629940918285754"
+   },
+   {
+    "year": 2023,
+    "value": 0.373184,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2023: 37.318376701403785"
+   },
+   {
+    "year": 2024,
+    "value": 0.380358,
+    "concept": "Total tax revenue including social security contributions, general government, % of GDP; West Germany before 1991",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/DEU..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics, comparative table",
+    "quote": "2024: 38.03583762419236"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1980,
+    "value": 0.14752,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1980: 14.752"
+   },
+   {
+    "year": 1981,
+    "value": 0.15109,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1981: 15.109"
+   },
+   {
+    "year": 1982,
+    "value": 0.15262,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1982: 15.262"
+   },
+   {
+    "year": 1983,
+    "value": 0.15073,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1983: 15.073"
+   },
+   {
+    "year": 1984,
+    "value": 0.14729,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1984: 14.729"
+   },
+   {
+    "year": 1985,
+    "value": 0.14474,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1985: 14.474"
+   },
+   {
+    "year": 1986,
+    "value": 0.14267,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1986: 14.267"
+   },
+   {
+    "year": 1987,
+    "value": 0.14544,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1987: 14.544"
+   },
+   {
+    "year": 1988,
+    "value": 0.14363,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1988: 14.363"
+   },
+   {
+    "year": 1989,
+    "value": 0.13954,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1989: 13.954"
+   },
+   {
+    "year": 1990,
+    "value": 0.13333,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1990: 13.333"
+   },
+   {
+    "year": 1991,
+    "value": 0.13503,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1991: 13.503"
+   },
+   {
+    "year": 1992,
+    "value": 0.13902,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1992: 13.902"
+   },
+   {
+    "year": 1993,
+    "value": 0.14707,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1993: 14.707"
+   },
+   {
+    "year": 1994,
+    "value": 0.14861,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1994: 14.861"
+   },
+   {
+    "year": 1995,
+    "value": 0.15145,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1995: 15.145"
+   },
+   {
+    "year": 1996,
+    "value": 0.15375,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1996: 15.375"
+   },
+   {
+    "year": 1997,
+    "value": 0.15355,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1997: 15.355"
+   },
+   {
+    "year": 1998,
+    "value": 0.15259,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1998: 15.259"
+   },
+   {
+    "year": 1999,
+    "value": 0.15145,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 1999: 15.145"
+   },
+   {
+    "year": 2000,
+    "value": 0.15159,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2000: 15.159"
+   },
+   {
+    "year": 2001,
+    "value": 0.15165,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2001: 15.165"
+   },
+   {
+    "year": 2002,
+    "value": 0.15571,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2002: 15.571"
+   },
+   {
+    "year": 2003,
+    "value": 0.15873,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2003: 15.873"
+   },
+   {
+    "year": 2004,
+    "value": 0.1571,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2004: 15.71"
+   },
+   {
+    "year": 2005,
+    "value": 0.15673,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2005: 15.673"
+   },
+   {
+    "year": 2006,
+    "value": 0.14701,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2006: 14.701"
+   },
+   {
+    "year": 2007,
+    "value": 0.14046,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2007: 14.046"
+   },
+   {
+    "year": 2008,
+    "value": 0.13959,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2008: 13.959"
+   },
+   {
+    "year": 2009,
+    "value": 0.15248,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2009: 15.248"
+   },
+   {
+    "year": 2010,
+    "value": 0.14709,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2010: 14.709"
+   },
+   {
+    "year": 2011,
+    "value": 0.13852,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2011: 13.852"
+   },
+   {
+    "year": 2012,
+    "value": 0.13763,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2012: 13.763"
+   },
+   {
+    "year": 2013,
+    "value": 0.13707,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2013: 13.707"
+   },
+   {
+    "year": 2014,
+    "value": 0.13548,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2014: 13.548"
+   },
+   {
+    "year": 2015,
+    "value": 0.13635,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2015: 13.635"
+   },
+   {
+    "year": 2016,
+    "value": 0.13635,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2016: 13.635"
+   },
+   {
+    "year": 2017,
+    "value": 0.13586,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2017: 13.586"
+   },
+   {
+    "year": 2018,
+    "value": 0.13579,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2018: 13.579"
+   },
+   {
+    "year": 2019,
+    "value": 0.13816,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2019: 13.816"
+   },
+   {
+    "year": 2020,
+    "value": 0.15648,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2020: 15.648"
+   },
+   {
+    "year": 2021,
+    "value": 0.14948,
+    "concept": "Public social expenditure in cash (includes old-age and survivor pensions), % of GDP; not total social spending",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/DEU.......?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "EXPEND_SOURCE=ES10, SPENDING_TYPE=C, PROGRAMME_TYPE=_T, PT_B1GQ, 2021: 14.948"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1962,
+    "value": 0.004484,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1962-01-01 0.4483673"
+   },
+   {
+    "year": 1963,
+    "value": 0.005359,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1963-01-01 0.5358563"
+   },
+   {
+    "year": 1964,
+    "value": 0.004891,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1964-01-01 0.4890992"
+   },
+   {
+    "year": 1965,
+    "value": 0.004244,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1965-01-01 0.4244338"
+   },
+   {
+    "year": 1966,
+    "value": 0.004658,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1966-01-01 0.4658349"
+   },
+   {
+    "year": 1967,
+    "value": 0.013491,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1967-01-01 1.3490860"
+   },
+   {
+    "year": 1968,
+    "value": 0.009567,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1968-01-01 0.9567447"
+   },
+   {
+    "year": 1969,
+    "value": 0.00524,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1969-01-01 0.5239989"
+   },
+   {
+    "year": 1970,
+    "value": 0.004316,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1970-01-01 0.4315552"
+   },
+   {
+    "year": 1971,
+    "value": 0.005331,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1971-01-01 0.5330700"
+   },
+   {
+    "year": 1972,
+    "value": 0.007096,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1972-01-01 0.7095753"
+   },
+   {
+    "year": 1973,
+    "value": 0.007814,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1973-01-01 0.7813607"
+   },
+   {
+    "year": 1974,
+    "value": 0.016665,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1974-01-01 1.6665240"
+   },
+   {
+    "year": 1975,
+    "value": 0.031038,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1975-01-01 3.1037510"
+   },
+   {
+    "year": 1976,
+    "value": 0.030907,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1976-01-01 3.0906830"
+   },
+   {
+    "year": 1977,
+    "value": 0.030091,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1977-01-01 3.0090560"
+   },
+   {
+    "year": 1978,
+    "value": 0.028898,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1978-01-01 2.8898380"
+   },
+   {
+    "year": 1979,
+    "value": 0.02528,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1979-01-01 2.5280040"
+   },
+   {
+    "year": 1980,
+    "value": 0.024693,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1980-01-01 2.4693150"
+   },
+   {
+    "year": 1981,
+    "value": 0.034879,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1981-01-01 3.4878850"
+   },
+   {
+    "year": 1982,
+    "value": 0.049836,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1982-01-01 4.9836040"
+   },
+   {
+    "year": 1983,
+    "value": 0.061314,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1983-01-01 6.1313800"
+   },
+   {
+    "year": 1984,
+    "value": 0.061394,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1984-01-01 6.1394210"
+   },
+   {
+    "year": 1985,
+    "value": 0.061933,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1985-01-01 6.1933430"
+   },
+   {
+    "year": 1986,
+    "value": 0.059295,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1986-01-01 5.9295490"
+   },
+   {
+    "year": 1987,
+    "value": 0.058917,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1987-01-01 5.8916810"
+   },
+   {
+    "year": 1988,
+    "value": 0.05879,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1988-01-01 5.8789850"
+   },
+   {
+    "year": 1989,
+    "value": 0.053115,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1989-01-01 5.3115170"
+   },
+   {
+    "year": 1990,
+    "value": 0.048173,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1990-01-01 4.8173370"
+   },
+   {
+    "year": 1991,
+    "value": 0.055692,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1991-01-01 5.5692150"
+   },
+   {
+    "year": 1992,
+    "value": 0.066211,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1992-01-01 6.6211250"
+   },
+   {
+    "year": 1993,
+    "value": 0.078694,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1993-01-01 7.8694130"
+   },
+   {
+    "year": 1994,
+    "value": 0.084011,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1994-01-01 8.4011360"
+   },
+   {
+    "year": 1995,
+    "value": 0.081265,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1995-01-01 8.1264540"
+   },
+   {
+    "year": 1996,
+    "value": 0.08863,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1996-01-01 8.8630400"
+   },
+   {
+    "year": 1997,
+    "value": 0.098171,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1997-01-01 9.8171070"
+   },
+   {
+    "year": 1998,
+    "value": 0.092017,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1998-01-01 9.2017050"
+   },
+   {
+    "year": 1999,
+    "value": 0.084146,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "1999-01-01 8.4145730"
+   },
+   {
+    "year": 2000,
+    "value": 0.077556,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2000-01-01 7.7555780"
+   },
+   {
+    "year": 2001,
+    "value": 0.07836,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2001-01-01 7.8360310"
+   },
+   {
+    "year": 2002,
+    "value": 0.086539,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2002-01-01 8.6538630"
+   },
+   {
+    "year": 2003,
+    "value": 0.096371,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2003-01-01 9.6370830"
+   },
+   {
+    "year": 2004,
+    "value": 0.097937,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2004-01-01 9.7936870"
+   },
+   {
+    "year": 2005,
+    "value": 0.111678,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2005-01-01 11.1678200"
+   },
+   {
+    "year": 2006,
+    "value": 0.102528,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2006-01-01 10.2527700"
+   },
+   {
+    "year": 2007,
+    "value": 0.086616,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2007-01-01 8.6615940"
+   },
+   {
+    "year": 2008,
+    "value": 0.075279,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2008-01-01 7.5278750"
+   },
+   {
+    "year": 2009,
+    "value": 0.077432,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2009-01-01 7.7432350"
+   },
+   {
+    "year": 2010,
+    "value": 0.069678,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2010-01-01 6.9678230"
+   },
+   {
+    "year": 2011,
+    "value": 0.058276,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2011-01-01 5.8276240"
+   },
+   {
+    "year": 2012,
+    "value": 0.053808,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2012-01-01 5.3808300"
+   },
+   {
+    "year": 2013,
+    "value": 0.052322,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2013-01-01 5.2321700"
+   },
+   {
+    "year": 2014,
+    "value": 0.049818,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2014-01-01 4.9818030"
+   },
+   {
+    "year": 2015,
+    "value": 0.046252,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2015-01-01 4.6251900"
+   },
+   {
+    "year": 2016,
+    "value": 0.041229,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2016-01-01 4.1229440"
+   },
+   {
+    "year": 2017,
+    "value": 0.037468,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2017-01-01 3.7468180"
+   },
+   {
+    "year": 2018,
+    "value": 0.033842,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2018-01-01 3.3842220"
+   },
+   {
+    "year": 2019,
+    "value": 0.031368,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2019-01-01 3.1367890"
+   },
+   {
+    "year": 2020,
+    "value": 0.038091,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2020-01-01 3.8090840"
+   },
+   {
+    "year": 2021,
+    "value": 0.035837,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2021-01-01 3.5837140"
+   },
+   {
+    "year": 2022,
+    "value": 0.031306,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2022-01-01 3.1305940"
+   },
+   {
+    "year": 2023,
+    "value": 0.03063,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2023-01-01 3.0630400"
+   },
+   {
+    "year": 2024,
+    "value": 0.034413,
+    "concept": "Unemployment rate, age 15+, % of labour force, OECD labour-force-survey series (not the registered rate); West Germany before 1991",
+    "source_url": "https://fred.stlouisfed.org/data/LRUNTTTTDEA156S",
+    "source_title": "OECD via FRED, LRUNTTTTDEA156S: Unemployment Rate Total 15 Years or over for Germany",
+    "quote": "2024-01-01 3.4412780"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1981,
+    "value": 0.0942,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1981,9.42"
+   },
+   {
+    "year": 1983,
+    "value": 0.094,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1983,9.4"
+   },
+   {
+    "year": 1984,
+    "value": 0.0941,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1984,9.41"
+   },
+   {
+    "year": 1987,
+    "value": 0.104,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1987,10.4"
+   },
+   {
+    "year": 1989,
+    "value": 0.118,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1989,11.8"
+   },
+   {
+    "year": 1991,
+    "value": 0.103,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1991,10.3"
+   },
+   {
+    "year": 1994,
+    "value": 0.0892,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1994,8.92"
+   },
+   {
+    "year": 1995,
+    "value": 0.0878,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1995,8.78"
+   },
+   {
+    "year": 1998,
+    "value": 0.1097,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,1998,10.97"
+   },
+   {
+    "year": 2000,
+    "value": 0.1049,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2000,10.49"
+   },
+   {
+    "year": 2001,
+    "value": 0.1028,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2001,10.28"
+   },
+   {
+    "year": 2002,
+    "value": 0.101,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2002,10.1"
+   },
+   {
+    "year": 2003,
+    "value": 0.0945,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2003,9.45"
+   },
+   {
+    "year": 2004,
+    "value": 0.1058,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2004,10.58"
+   },
+   {
+    "year": 2005,
+    "value": 0.1209,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2005,12.09"
+   },
+   {
+    "year": 2006,
+    "value": 0.1269,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2006,12.69"
+   },
+   {
+    "year": 2007,
+    "value": 0.1361,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2007,13.61"
+   },
+   {
+    "year": 2008,
+    "value": 0.1345,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2008,13.45"
+   },
+   {
+    "year": 2009,
+    "value": 0.1298,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2009,12.98"
+   },
+   {
+    "year": 2010,
+    "value": 0.1287,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2010,12.87"
+   },
+   {
+    "year": 2011,
+    "value": 0.128,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2011,12.8"
+   },
+   {
+    "year": 2012,
+    "value": 0.1258,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2012,12.58"
+   },
+   {
+    "year": 2013,
+    "value": 0.131,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2013,13.1"
+   },
+   {
+    "year": 2014,
+    "value": 0.1326,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2014,13.26"
+   },
+   {
+    "year": 2015,
+    "value": 0.1326,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2015,13.26"
+   },
+   {
+    "year": 2016,
+    "value": 0.1325,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2016,13.25"
+   },
+   {
+    "year": 2017,
+    "value": 0.1319,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2017,13.19"
+   },
+   {
+    "year": 2018,
+    "value": 0.13,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2018,13"
+   },
+   {
+    "year": 2019,
+    "value": 0.1305,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2019,13.05"
+   },
+   {
+    "year": 2020,
+    "value": 0.1305,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2020,13.05"
+   },
+   {
+    "year": 2021,
+    "value": 0.1309,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2021,13.09"
+   },
+   {
+    "year": 2022,
+    "value": 0.1328,
+    "concept": "WID top 1% share of pre-tax national income (after pensions and unemployment insurance, before other taxes and transfers); not LIS",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data: income share of the richest 1% (before tax)",
+    "quote": "Germany,DEU,2022,13.28"
+   }
+  ]
+ },
+ "notes": "Both Gini series come from one source family (LIS). Data are for West Germany before reunification (tax and unemployment: before 1991), so there is a territorial break around 1990-1991. LIS may rest on a different household survey before 1984 than from 1984 on (not checked). OECD Income Distribution Database Ginis (from 1985) and Becker (1995) survey Ginis (1962, 1969) exist but are different sources and are not mixed in; so there is no Gini for the 1960s here. cash_transfers_gdp ends in 2021 (no later cash figures in the file fetched); it starts in 1980. tax_gdp starts in 1965. top1_income_share is 1981-2022 and uses a different income concept and unit (adults) from the LIS Ginis.\nRemoved top1_income_share 1982 (0.0922): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1985 (0.0955): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1986 (0.0997): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1988 (0.1129): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1990 (0.1145): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1992 (0.096): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1993 (0.0921): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1996 (0.0954): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1997 (0.1027): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRemoved top1_income_share 1999 (0.1064): the WID metadata for Germany does not list it as a survey year and says shares are interpolated between data years.\nRelabelled gini_disposable 1973: added to the concept that it comes from the EVS survey, not SOEP (value kept).\nRelabelled gini_disposable 1978: added to the concept that it comes from the EVS survey, not SOEP (value kept).\nRelabelled gini_disposable 1983: added to the concept that it comes from the EVS survey, not SOEP (value kept).\nRelabelled gini_market 1973: added to the concept that it comes from the EVS survey, not SOEP (value kept).\nRelabelled gini_market 1978: added to the concept that it comes from the EVS survey, not SOEP (value kept).\nRelabelled gini_market 1983: added to the concept that it comes from the EVS survey, not SOEP (value kept).\nChecked: the source break flagged above as not checked is real. LIS codebooks show about 43,000-47,000 households in 1973/1978/1983 and about 5,000 in 1984/1989; 1973-1983 are identified as EVS and 1984 on as SOEP. Do not read the 1983-1984 step as a change in inequality.\nTop 1% caveat (no values changed): the figures match the cited CSV, but the current WID bulk file is a newer vintage with clearly different values (2007: 12.34% against 13.61%; 2022: 11.50% against 13.28%). Tax tabulations run only to 2013, so the top correction after 2013 rests on older tax data."
+}

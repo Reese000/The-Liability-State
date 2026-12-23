@@ -1,0 +1,1618 @@
+{
+ "country": "South Korea",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 2011,
+    "value": 0.387,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2011: 0.386999995"
+   },
+   {
+    "year": 2012,
+    "value": 0.383,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2012: 0.382999986"
+   },
+   {
+    "year": 2013,
+    "value": 0.37,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2013: 0.370000005"
+   },
+   {
+    "year": 2014,
+    "value": 0.361,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2014: 0.361000001"
+   },
+   {
+    "year": 2015,
+    "value": 0.35,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2015: 0.349999994"
+   },
+   {
+    "year": 2016,
+    "value": 0.353,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2016: 0.352999985"
+   },
+   {
+    "year": 2017,
+    "value": 0.352,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2017: 0.351999998"
+   },
+   {
+    "year": 2018,
+    "value": 0.342,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2018: 0.342000008"
+   },
+   {
+    "year": 2019,
+    "value": 0.336,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2019: 0.335999995"
+   },
+   {
+    "year": 2020,
+    "value": 0.328,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2020: 0.328000009"
+   },
+   {
+    "year": 2021,
+    "value": 0.329,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2021: 0.328999996"
+   },
+   {
+    "year": 2022,
+    "value": 0.324,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2022: 0.324000001"
+   },
+   {
+    "year": 2023,
+    "value": 0.323,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2023: 0.323000014"
+   },
+   {
+    "year": 2024,
+    "value": 0.325,
+    "concept": "OECD income definition since 2012 (METH2012), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2012, total population, 2024: 0.324999988"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 2011,
+    "value": 0.418,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2011: 0.418000013"
+   },
+   {
+    "year": 2012,
+    "value": 0.411,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2012: 0.411000013"
+   },
+   {
+    "year": 2013,
+    "value": 0.401,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2013: 0.400999993"
+   },
+   {
+    "year": 2014,
+    "value": 0.397,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2014: 0.397000015"
+   },
+   {
+    "year": 2015,
+    "value": 0.396,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2015: 0.395999998"
+   },
+   {
+    "year": 2016,
+    "value": 0.402,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2016: 0.40200001"
+   },
+   {
+    "year": 2017,
+    "value": 0.406,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2017: 0.405999988"
+   },
+   {
+    "year": 2018,
+    "value": 0.402,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2018: 0.40200001"
+   },
+   {
+    "year": 2019,
+    "value": 0.404,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2019: 0.404000014"
+   },
+   {
+    "year": 2020,
+    "value": 0.405,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2020: 0.405000001"
+   },
+   {
+    "year": 2021,
+    "value": 0.405,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2021: 0.405000001"
+   },
+   {
+    "year": 2022,
+    "value": 0.396,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2022: 0.395999998"
+   },
+   {
+    "year": 2023,
+    "value": 0.392,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2023: 0.39199999"
+   },
+   {
+    "year": 2024,
+    "value": 0.399,
+    "concept": "OECD income definition since 2012 (METH2012), total population, market income (before taxes and transfers)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2012, total population, 2024: 0.398999989"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1972,
+    "value": 0.12244,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1972: 12.244042518700354 (% GDP)"
+   },
+   {
+    "year": 1973,
+    "value": 0.11787,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1973: 11.786593853731663 (% GDP)"
+   },
+   {
+    "year": 1974,
+    "value": 0.12845,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1974: 12.845441418114826 (% GDP)"
+   },
+   {
+    "year": 1975,
+    "value": 0.14612,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1975: 14.611915211504343 (% GDP)"
+   },
+   {
+    "year": 1976,
+    "value": 0.159,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1976: 15.899616316090231 (% GDP)"
+   },
+   {
+    "year": 1977,
+    "value": 0.15833,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1977: 15.832539984767704 (% GDP)"
+   },
+   {
+    "year": 1978,
+    "value": 0.16214,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1978: 16.213586157263993 (% GDP)"
+   },
+   {
+    "year": 1979,
+    "value": 0.16499,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1979: 16.49884986313675 (% GDP)"
+   },
+   {
+    "year": 1980,
+    "value": 0.16542,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1980: 16.541829732283777 (% GDP)"
+   },
+   {
+    "year": 1981,
+    "value": 0.16361,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1981: 16.36091224269546 (% GDP)"
+   },
+   {
+    "year": 1982,
+    "value": 0.16512,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1982: 16.511778357396647 (% GDP)"
+   },
+   {
+    "year": 1983,
+    "value": 0.1669,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1983: 16.689838687637994 (% GDP)"
+   },
+   {
+    "year": 1984,
+    "value": 0.15655,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1984: 15.65510884896972 (% GDP)"
+   },
+   {
+    "year": 1985,
+    "value": 0.15248,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1985: 15.248136291635742 (% GDP)"
+   },
+   {
+    "year": 1986,
+    "value": 0.14834,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1986: 14.833537441663633 (% GDP)"
+   },
+   {
+    "year": 1987,
+    "value": 0.15039,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1987: 15.039376177851596 (% GDP)"
+   },
+   {
+    "year": 1988,
+    "value": 0.14924,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1988: 14.924235014833636 (% GDP)"
+   },
+   {
+    "year": 1989,
+    "value": 0.15644,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1989: 15.643875755381693 (% GDP)"
+   },
+   {
+    "year": 1990,
+    "value": 0.18026,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1990: 18.025833935618824 (% GDP)"
+   },
+   {
+    "year": 1991,
+    "value": 0.17717,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1991: 17.717351516152867 (% GDP)"
+   },
+   {
+    "year": 1992,
+    "value": 0.17598,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1992: 17.598120915774267 (% GDP)"
+   },
+   {
+    "year": 1993,
+    "value": 0.17874,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1993: 17.87367517913525 (% GDP)"
+   },
+   {
+    "year": 1994,
+    "value": 0.17967,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1994: 17.966704121542893 (% GDP)"
+   },
+   {
+    "year": 1995,
+    "value": 0.18135,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1995: 18.134826048774944 (% GDP)"
+   },
+   {
+    "year": 1996,
+    "value": 0.18714,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1996: 18.714252403261014 (% GDP)"
+   },
+   {
+    "year": 1997,
+    "value": 0.18361,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1997: 18.361328237901024 (% GDP)"
+   },
+   {
+    "year": 1998,
+    "value": 0.18288,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1998: 18.288172368997905 (% GDP)"
+   },
+   {
+    "year": 1999,
+    "value": 0.18556,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 1999: 18.55581416326017 (% GDP)"
+   },
+   {
+    "year": 2000,
+    "value": 0.2017,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2000: 20.169960721149167 (% GDP)"
+   },
+   {
+    "year": 2001,
+    "value": 0.20458,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2001: 20.457796403580016 (% GDP)"
+   },
+   {
+    "year": 2002,
+    "value": 0.20565,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2002: 20.56527009608898 (% GDP)"
+   },
+   {
+    "year": 2003,
+    "value": 0.21212,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2003: 21.212274104244322 (% GDP)"
+   },
+   {
+    "year": 2004,
+    "value": 0.20404,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2004: 20.403754306064588 (% GDP)"
+   },
+   {
+    "year": 2005,
+    "value": 0.20835,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2005: 20.835018546979907 (% GDP)"
+   },
+   {
+    "year": 2006,
+    "value": 0.21765,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2006: 21.765325584758077 (% GDP)"
+   },
+   {
+    "year": 2007,
+    "value": 0.22791,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2007: 22.79079659770869 (% GDP)"
+   },
+   {
+    "year": 2008,
+    "value": 0.22627,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2008: 22.627359269689286 (% GDP)"
+   },
+   {
+    "year": 2009,
+    "value": 0.21799,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2009: 21.79923532558409 (% GDP)"
+   },
+   {
+    "year": 2010,
+    "value": 0.21455,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2010: 21.455348983609674 (% GDP)"
+   },
+   {
+    "year": 2011,
+    "value": 0.22223,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2011: 22.222864999244774 (% GDP)"
+   },
+   {
+    "year": 2012,
+    "value": 0.22685,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2012: 22.68504522009118 (% GDP)"
+   },
+   {
+    "year": 2013,
+    "value": 0.2211,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2013: 22.109844932155827 (% GDP)"
+   },
+   {
+    "year": 2014,
+    "value": 0.22303,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2014: 22.302800733946388 (% GDP)"
+   },
+   {
+    "year": 2015,
+    "value": 0.22608,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2015: 22.608250573307537 (% GDP)"
+   },
+   {
+    "year": 2016,
+    "value": 0.23499,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2016: 23.499495315561706 (% GDP)"
+   },
+   {
+    "year": 2017,
+    "value": 0.24065,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2017: 24.06482483840243 (% GDP)"
+   },
+   {
+    "year": 2018,
+    "value": 0.25239,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2018: 25.23938395829145 (% GDP)"
+   },
+   {
+    "year": 2019,
+    "value": 0.25678,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2019: 25.678058593028513 (% GDP)"
+   },
+   {
+    "year": 2020,
+    "value": 0.26158,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2020: 26.157821854278417 (% GDP)"
+   },
+   {
+    "year": 2021,
+    "value": 0.27863,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2021: 27.862658342728018 (% GDP)"
+   },
+   {
+    "year": 2022,
+    "value": 0.29747,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2022: 29.747073896577625 (% GDP)"
+   },
+   {
+    "year": 2023,
+    "value": 0.26787,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2023: 26.787494300837878 (% GDP)"
+   },
+   {
+    "year": 2024,
+    "value": 0.25257,
+    "concept": "total tax revenue incl. social contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/KOR..S13._T..PT_B1GQ.A?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Korea",
+    "quote": "TOTALTAX 2024: 25.256981480468955 (% GDP)"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1990,
+    "value": 0.01008,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1990: 1.008 (% GDP)"
+   },
+   {
+    "year": 1991,
+    "value": 0.01094,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1991: 1.094 (% GDP)"
+   },
+   {
+    "year": 1992,
+    "value": 0.01241,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1992: 1.241 (% GDP)"
+   },
+   {
+    "year": 1993,
+    "value": 0.01298,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1993: 1.298 (% GDP)"
+   },
+   {
+    "year": 1994,
+    "value": 0.01322,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1994: 1.322 (% GDP)"
+   },
+   {
+    "year": 1995,
+    "value": 0.01405,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1995: 1.405 (% GDP)"
+   },
+   {
+    "year": 1996,
+    "value": 0.01404,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1996: 1.404 (% GDP)"
+   },
+   {
+    "year": 1997,
+    "value": 0.015,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1997: 1.5 (% GDP)"
+   },
+   {
+    "year": 1998,
+    "value": 0.02282,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1998: 2.282 (% GDP)"
+   },
+   {
+    "year": 1999,
+    "value": 0.0283,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 1999: 2.83 (% GDP)"
+   },
+   {
+    "year": 2000,
+    "value": 0.01774,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2000: 1.774 (% GDP)"
+   },
+   {
+    "year": 2001,
+    "value": 0.0174,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2001: 1.74 (% GDP)"
+   },
+   {
+    "year": 2002,
+    "value": 0.01711,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2002: 1.711 (% GDP)"
+   },
+   {
+    "year": 2003,
+    "value": 0.01899,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2003: 1.899 (% GDP)"
+   },
+   {
+    "year": 2004,
+    "value": 0.01988,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2004: 1.988 (% GDP)"
+   },
+   {
+    "year": 2005,
+    "value": 0.02181,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2005: 2.181 (% GDP)"
+   },
+   {
+    "year": 2006,
+    "value": 0.02315,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2006: 2.315 (% GDP)"
+   },
+   {
+    "year": 2007,
+    "value": 0.02427,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2007: 2.427 (% GDP)"
+   },
+   {
+    "year": 2008,
+    "value": 0.02676,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2008: 2.676 (% GDP)"
+   },
+   {
+    "year": 2009,
+    "value": 0.02915,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2009: 2.915 (% GDP)"
+   },
+   {
+    "year": 2010,
+    "value": 0.02833,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2010: 2.833 (% GDP)"
+   },
+   {
+    "year": 2011,
+    "value": 0.02858,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2011: 2.858 (% GDP)"
+   },
+   {
+    "year": 2012,
+    "value": 0.03053,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2012: 3.053 (% GDP)"
+   },
+   {
+    "year": 2013,
+    "value": 0.03252,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2013: 3.252 (% GDP)"
+   },
+   {
+    "year": 2014,
+    "value": 0.03517,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2014: 3.517 (% GDP)"
+   },
+   {
+    "year": 2015,
+    "value": 0.0377,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2015: 3.77 (% GDP)"
+   },
+   {
+    "year": 2016,
+    "value": 0.03741,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2016: 3.741 (% GDP)"
+   },
+   {
+    "year": 2017,
+    "value": 0.0381,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2017: 3.81 (% GDP)"
+   },
+   {
+    "year": 2018,
+    "value": 0.04078,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2018: 4.078 (% GDP)"
+   },
+   {
+    "year": 2019,
+    "value": 0.04745,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2019: 4.745 (% GDP)"
+   },
+   {
+    "year": 2020,
+    "value": 0.06558,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2020: 6.558 (% GDP)"
+   },
+   {
+    "year": 2021,
+    "value": 0.06752,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2021: 6.752 (% GDP)"
+   },
+   {
+    "year": 2022,
+    "value": 0.07506,
+    "concept": "public social expenditure paid in cash, % of GDP (benefits in kind excluded)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/KOR.A..PT_B1GQ....?startPeriod=1980&format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Korea",
+    "quote": "Public, In cash spending, all programmes, 2022: 7.506 (% GDP)"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1969,
+    "value": 0.048,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1969: 4.8"
+   },
+   {
+    "year": 1975,
+    "value": 0.0418,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1975: 4.18"
+   },
+   {
+    "year": 1976,
+    "value": 0.03808,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1976: 3.808"
+   },
+   {
+    "year": 1977,
+    "value": 0.03806,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1977: 3.806"
+   },
+   {
+    "year": 1978,
+    "value": 0.03167,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1978: 3.167"
+   },
+   {
+    "year": 1979,
+    "value": 0.03812,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1979: 3.812"
+   },
+   {
+    "year": 1980,
+    "value": 0.0518,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1980: 5.18"
+   },
+   {
+    "year": 1981,
+    "value": 0.04495,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1981: 4.495"
+   },
+   {
+    "year": 1982,
+    "value": 0.04348,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1982: 4.348"
+   },
+   {
+    "year": 1983,
+    "value": 0.04055,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1983: 4.055"
+   },
+   {
+    "year": 1984,
+    "value": 0.03796,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1984: 3.796"
+   },
+   {
+    "year": 1985,
+    "value": 0.03982,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1985: 3.982"
+   },
+   {
+    "year": 1986,
+    "value": 0.0381,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1986: 3.81"
+   },
+   {
+    "year": 1987,
+    "value": 0.03075,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1987: 3.075"
+   },
+   {
+    "year": 1988,
+    "value": 0.02514,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1988: 2.514"
+   },
+   {
+    "year": 1989,
+    "value": 0.02566,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1989: 2.566"
+   },
+   {
+    "year": 1990,
+    "value": 0.02449,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1990: 2.449"
+   },
+   {
+    "year": 1991,
+    "value": 0.02291,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1991: 2.291"
+   },
+   {
+    "year": 1992,
+    "value": 0.02393,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1992: 2.393"
+   },
+   {
+    "year": 1993,
+    "value": 0.02777,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1993: 2.777"
+   },
+   {
+    "year": 1994,
+    "value": 0.02405,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1994: 2.405"
+   },
+   {
+    "year": 1995,
+    "value": 0.02016,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1995: 2.016"
+   },
+   {
+    "year": 1996,
+    "value": 0.02004,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1996: 2.004"
+   },
+   {
+    "year": 1997,
+    "value": 0.02576,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1997: 2.576"
+   },
+   {
+    "year": 1998,
+    "value": 0.06811,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1998: 6.811"
+   },
+   {
+    "year": 1999,
+    "value": 0.06472,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "1999: 6.472"
+   },
+   {
+    "year": 2000,
+    "value": 0.04063,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2000: 4.063"
+   },
+   {
+    "year": 2001,
+    "value": 0.03699,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2001: 3.699"
+   },
+   {
+    "year": 2002,
+    "value": 0.03046,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2002: 3.046"
+   },
+   {
+    "year": 2003,
+    "value": 0.03348,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2003: 3.348"
+   },
+   {
+    "year": 2004,
+    "value": 0.0342,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2004: 3.42"
+   },
+   {
+    "year": 2005,
+    "value": 0.03482,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2005: 3.482"
+   },
+   {
+    "year": 2006,
+    "value": 0.03254,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2006: 3.254"
+   },
+   {
+    "year": 2007,
+    "value": 0.03013,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2007: 3.013"
+   },
+   {
+    "year": 2008,
+    "value": 0.02959,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2008: 2.959"
+   },
+   {
+    "year": 2009,
+    "value": 0.03363,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2009: 3.363"
+   },
+   {
+    "year": 2010,
+    "value": 0.03324,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2010: 3.324"
+   },
+   {
+    "year": 2011,
+    "value": 0.02992,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2011: 2.992"
+   },
+   {
+    "year": 2012,
+    "value": 0.02812,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2012: 2.812"
+   },
+   {
+    "year": 2013,
+    "value": 0.03067,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2013: 3.067"
+   },
+   {
+    "year": 2014,
+    "value": 0.03082,
+    "concept": "unemployment, % of labour force, national estimate",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2014: 3.082"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1982,
+    "value": 0.0764,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 1982: 7.64"
+   },
+   {
+    "year": 1991,
+    "value": 0.0836,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 1991: 8.36"
+   },
+   {
+    "year": 1996,
+    "value": 0.0562,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 1996: 5.62"
+   },
+   {
+    "year": 2000,
+    "value": 0.0671,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2000: 6.71"
+   },
+   {
+    "year": 2007,
+    "value": 0.1367,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2007: 13.67"
+   },
+   {
+    "year": 2008,
+    "value": 0.1439,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2008: 14.39"
+   },
+   {
+    "year": 2009,
+    "value": 0.1485,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2009: 14.85"
+   },
+   {
+    "year": 2010,
+    "value": 0.1681,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2010: 16.81"
+   },
+   {
+    "year": 2011,
+    "value": 0.1701,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2011: 17.01"
+   },
+   {
+    "year": 2012,
+    "value": 0.1695,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2012: 16.95"
+   },
+   {
+    "year": 2013,
+    "value": 0.1377,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2013: 13.77"
+   },
+   {
+    "year": 2014,
+    "value": 0.1478,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2014: 14.78"
+   },
+   {
+    "year": 2015,
+    "value": 0.1585,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2015: 15.85"
+   },
+   {
+    "year": 2016,
+    "value": 0.1588,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2016: 15.88"
+   },
+   {
+    "year": 2017,
+    "value": 0.1639,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2017: 16.39"
+   },
+   {
+    "year": 2018,
+    "value": 0.157,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2018: 15.7"
+   },
+   {
+    "year": 2019,
+    "value": 0.134,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2019: 13.4"
+   },
+   {
+    "year": 2020,
+    "value": 0.1343,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2020: 13.43"
+   },
+   {
+    "year": 2021,
+    "value": 0.1398,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2021: 13.98"
+   },
+   {
+    "year": 2022,
+    "value": 0.1411,
+    "concept": "top 1% share of pre-tax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, from the World Inequality Database",
+    "quote": "South Korea 2022: 14.11"
+   }
+  ]
+ },
+ "alternates": {
+  "gini_disposable_old_definition": [
+   {
+    "year": 2006,
+    "value": 0.306,
+    "concept": "OECD income definition until 2011 (METH2011), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2011, total population, 2006: 0.306"
+   },
+   {
+    "year": 2007,
+    "value": 0.312,
+    "concept": "OECD income definition until 2011 (METH2011), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2011, total population, 2007: 0.312"
+   },
+   {
+    "year": 2008,
+    "value": 0.314,
+    "concept": "OECD income definition until 2011 (METH2011), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2011, total population, 2008: 0.314"
+   },
+   {
+    "year": 2009,
+    "value": 0.314,
+    "concept": "OECD income definition until 2011 (METH2011), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2011, total population, 2009: 0.314"
+   },
+   {
+    "year": 2010,
+    "value": 0.31,
+    "concept": "OECD income definition until 2011 (METH2011), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2011, total population, 2010: 0.31"
+   },
+   {
+    "year": 2011,
+    "value": 0.311,
+    "concept": "OECD income definition until 2011 (METH2011), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2011, total population, 2011: 0.311"
+   },
+   {
+    "year": 2012,
+    "value": 0.307,
+    "concept": "OECD income definition until 2011 (METH2011), total population, disposable income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_DISP_GINI, METH2011, total population, 2012: 0.307"
+   }
+  ],
+  "gini_market_old_definition": [
+   {
+    "year": 2006,
+    "value": 0.33,
+    "concept": "OECD income definition until 2011 (METH2011), total population, market income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2011, total population, 2006: 0.33"
+   },
+   {
+    "year": 2007,
+    "value": 0.34,
+    "concept": "OECD income definition until 2011 (METH2011), total population, market income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2011, total population, 2007: 0.34"
+   },
+   {
+    "year": 2008,
+    "value": 0.344,
+    "concept": "OECD income definition until 2011 (METH2011), total population, market income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2011, total population, 2008: 0.344"
+   },
+   {
+    "year": 2009,
+    "value": 0.345,
+    "concept": "OECD income definition until 2011 (METH2011), total population, market income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2011, total population, 2009: 0.345"
+   },
+   {
+    "year": 2010,
+    "value": 0.341,
+    "concept": "OECD income definition until 2011 (METH2011), total population, market income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2011, total population, 2010: 0.341"
+   },
+   {
+    "year": 2011,
+    "value": 0.342,
+    "concept": "OECD income definition until 2011 (METH2011), total population, market income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2011, total population, 2011: 0.342"
+   },
+   {
+    "year": 2012,
+    "value": 0.338,
+    "concept": "OECD income definition until 2011 (METH2011), total population, market income",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/KOR.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database, Korea",
+    "quote": "INC_MRKT_GINI, METH2011, total population, 2012: 0.338"
+   }
+  ],
+  "unemployment_after_2015_break": [
+   {
+    "year": 2015,
+    "value": 0.03546,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2015: 3.546"
+   },
+   {
+    "year": 2016,
+    "value": 0.0365,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2016: 3.65"
+   },
+   {
+    "year": 2017,
+    "value": 0.03653,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2017: 3.653"
+   },
+   {
+    "year": 2018,
+    "value": 0.03824,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2018: 3.824"
+   },
+   {
+    "year": 2019,
+    "value": 0.03746,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2019: 3.746"
+   },
+   {
+    "year": 2020,
+    "value": 0.03931,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2020: 3.931"
+   },
+   {
+    "year": 2021,
+    "value": 0.03639,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2021: 3.639"
+   },
+   {
+    "year": 2022,
+    "value": 0.02857,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2022: 2.857"
+   },
+   {
+    "year": 2023,
+    "value": 0.02675,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2023: 2.675"
+   },
+   {
+    "year": 2024,
+    "value": 0.02784,
+    "concept": "unemployment, % of labour force, national estimate (after the 2015 series break flagged by ILOSTAT)",
+    "source_url": "https://api.worldbank.org/v2/country/KOR/indicator/SL.UEM.TOTL.NE.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.NE.ZS (from ILO data)",
+    "quote": "2024: 2.784"
+   }
+  ]
+ },
+ "notes": "Gini: only the 2012 OECD income definition is in the main series (2011-2024). The older definition (2006-2012) is under 'alternates' and must not be spliced: in 2011 disposable Gini is 0.311 (old) against 0.387 (new), market Gini 0.342 against 0.418. Longer academic estimates for 1965-2005 use other concepts and are left out. Tax: OECD data start in 1972. Cash transfers: public cash social benefits only, from 1990; includes pandemic payments in 2020-2022 if booked as social cash benefits (not checked). Unemployment: no values for 1960-1968 and 1970-1974. Korea changed its job-search window from one week to four weeks around 1999-2000; which basis the early values use was not checked, so treat that as a possible break. Top 1%: pre-tax only; the jump from the early points (1982-2000, 5.6-8.4%) to 2007 onward (13-17%) may partly reflect a change of underlying data (not checked).\nChange: unemployment 2015-2024 moved from the main series to alternates.unemployment_after_2015_break. ILOSTAT marks 2015 as 'Break in series: methodology revised'. The OECD four-week series (FRED LRUNTTTTKRA156S) is 0.2-0.4 points above this series in 2000-2012 and 2014 (2014: 3.49 against 3.08), 0.03 above in 2013, and within 0.05 from 2015 on. So much of 2000-2014 may be on the one-week basis; this is not confirmed. Do not splice the two parts.\nChange: the earlier remark on a possible job-search break around 1999-2000 is replaced by the line above; the main series shows the flagged break in 2015.\nChecked, no change: unemployment 1969 and 1975 cover ages 14 and over (ILOSTAT note), later years 15 and over.\nChecked, no change: top 1% 1982, 1991, 1996 and 2000 are data years in the source paper (Hong et al. 2024), not interpolations. They rest on tabulated or older survey data; 1982 fills missing household types from 1991 and 1996 distributions, and 1982, 1991 and 2000 use a different method from later years. Treat the step from 2000 to 2007 with care."
+}

@@ -1,0 +1,1338 @@
+{
+ "country": "Brazil",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 1981,
+    "value": 0.579,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1981: 57.9"
+   },
+   {
+    "year": 1982,
+    "value": 0.584,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1982: 58.4"
+   },
+   {
+    "year": 1983,
+    "value": 0.589,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1983: 58.9"
+   },
+   {
+    "year": 1984,
+    "value": 0.583,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1984: 58.3"
+   },
+   {
+    "year": 1985,
+    "value": 0.555,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1985: 55.5"
+   },
+   {
+    "year": 1986,
+    "value": 0.584,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1986: 58.4"
+   },
+   {
+    "year": 1987,
+    "value": 0.596,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1987: 59.6"
+   },
+   {
+    "year": 1988,
+    "value": 0.614,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1988: 61.4"
+   },
+   {
+    "year": 1989,
+    "value": 0.632,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1989: 63.2"
+   },
+   {
+    "year": 1990,
+    "value": 0.605,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1990: 60.5"
+   },
+   {
+    "year": 1992,
+    "value": 0.531,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1992: 53.1"
+   },
+   {
+    "year": 1993,
+    "value": 0.601,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1993: 60.1"
+   },
+   {
+    "year": 1995,
+    "value": 0.595,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1995: 59.5"
+   },
+   {
+    "year": 1996,
+    "value": 0.598,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1996: 59.8"
+   },
+   {
+    "year": 1997,
+    "value": 0.598,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1997: 59.8"
+   },
+   {
+    "year": 1998,
+    "value": 0.596,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1998: 59.6"
+   },
+   {
+    "year": 1999,
+    "value": 0.59,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "1999: 59"
+   },
+   {
+    "year": 2001,
+    "value": 0.584,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2001: 58.4"
+   },
+   {
+    "year": 2002,
+    "value": 0.581,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2002: 58.1"
+   },
+   {
+    "year": 2003,
+    "value": 0.576,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2003: 57.6"
+   },
+   {
+    "year": 2004,
+    "value": 0.565,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2004: 56.5"
+   },
+   {
+    "year": 2005,
+    "value": 0.563,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2005: 56.3"
+   },
+   {
+    "year": 2006,
+    "value": 0.556,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2006: 55.6"
+   },
+   {
+    "year": 2007,
+    "value": 0.549,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2007: 54.9"
+   },
+   {
+    "year": 2008,
+    "value": 0.54,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2008: 54"
+   },
+   {
+    "year": 2009,
+    "value": 0.537,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2009: 53.7"
+   },
+   {
+    "year": 2011,
+    "value": 0.529,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2011: 52.9"
+   },
+   {
+    "year": 2012,
+    "value": 0.534,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2012: 53.4"
+   },
+   {
+    "year": 2013,
+    "value": 0.527,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2013: 52.7"
+   },
+   {
+    "year": 2014,
+    "value": 0.521,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2014: 52.1"
+   },
+   {
+    "year": 2015,
+    "value": 0.519,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2015: 51.9"
+   },
+   {
+    "year": 2016,
+    "value": 0.534,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2016: 53.4"
+   },
+   {
+    "year": 2017,
+    "value": 0.533,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2017: 53.3"
+   },
+   {
+    "year": 2018,
+    "value": 0.539,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2018: 53.9"
+   },
+   {
+    "year": 2019,
+    "value": 0.535,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2019: 53.5"
+   },
+   {
+    "year": 2020,
+    "value": 0.488,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2020: 48.8"
+   },
+   {
+    "year": 2021,
+    "value": 0.529,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2021: 52.9"
+   },
+   {
+    "year": 2022,
+    "value": 0.519,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2022: 51.9"
+   },
+   {
+    "year": 2023,
+    "value": 0.515,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2023: 51.5"
+   },
+   {
+    "year": 2024,
+    "value": 0.503,
+    "concept": "Gini of household income per person from household surveys (PNAD / PNAD Continua), cash transfers included; direct taxes are not clearly deducted, so not a strict after-tax measure",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank, Poverty and Inequality Platform, SI.POV.GINI, Brazil",
+    "quote": "2024: 50.3"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 2002,
+    "value": 0.6956,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2002,0.6956"
+   },
+   {
+    "year": 2003,
+    "value": 0.6912,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2003,0.6912"
+   },
+   {
+    "year": 2004,
+    "value": 0.6863,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2004,0.6863"
+   },
+   {
+    "year": 2005,
+    "value": 0.7011,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2005,0.7011"
+   },
+   {
+    "year": 2006,
+    "value": 0.6996,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2006,0.6996"
+   },
+   {
+    "year": 2007,
+    "value": 0.6868,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2007,0.6868"
+   },
+   {
+    "year": 2008,
+    "value": 0.681,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2008,0.681"
+   },
+   {
+    "year": 2009,
+    "value": 0.6767,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2009,0.6767"
+   },
+   {
+    "year": 2012,
+    "value": 0.6791,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2012,0.6791"
+   },
+   {
+    "year": 2013,
+    "value": 0.6714,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2013,0.6714"
+   },
+   {
+    "year": 2014,
+    "value": 0.6742,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2014,0.6742"
+   },
+   {
+    "year": 2015,
+    "value": 0.6821,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2015,0.6821"
+   },
+   {
+    "year": 2016,
+    "value": 0.6866,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2016,0.6866"
+   },
+   {
+    "year": 2017,
+    "value": 0.6853,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2017,0.6853"
+   },
+   {
+    "year": 2018,
+    "value": 0.6824,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2018,0.6824"
+   },
+   {
+    "year": 2019,
+    "value": 0.675,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2019,0.675"
+   },
+   {
+    "year": 2020,
+    "value": 0.7033,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2020,0.7033"
+   },
+   {
+    "year": 2021,
+    "value": 0.7093,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2021,0.7093"
+   },
+   {
+    "year": 2022,
+    "value": 0.6973,
+    "concept": "WID Gini of pre-tax national income among adults (pensions and unemployment insurance included, before other transfers and taxes); national income, not household survey income",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, Gini coefficient (before tax)",
+    "quote": "Brazil,BRA,2022,0.6973"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1990,
+    "value": 0.27837,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1990: 27.8373579061312"
+   },
+   {
+    "year": 1991,
+    "value": 0.22852,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1991: 22.8524008039026"
+   },
+   {
+    "year": 1992,
+    "value": 0.23791,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1992: 23.7910871350681"
+   },
+   {
+    "year": 1993,
+    "value": 0.25216,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1993: 25.2158017434561"
+   },
+   {
+    "year": 1994,
+    "value": 0.29102,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1994: 29.1024164505323"
+   },
+   {
+    "year": 1995,
+    "value": 0.26775,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1995: 26.7745413148361"
+   },
+   {
+    "year": 1996,
+    "value": 0.25924,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1996: 25.9243606038775"
+   },
+   {
+    "year": 1997,
+    "value": 0.2608,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1997: 26.0795943300294"
+   },
+   {
+    "year": 1998,
+    "value": 0.26636,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1998: 26.6359783032392"
+   },
+   {
+    "year": 1999,
+    "value": 0.27925,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 1999: 27.9245270015979"
+   },
+   {
+    "year": 2000,
+    "value": 0.29394,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2000: 29.393572732379"
+   },
+   {
+    "year": 2001,
+    "value": 0.3045,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2001: 30.4497385566998"
+   },
+   {
+    "year": 2002,
+    "value": 0.31356,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2002: 31.3557075854174"
+   },
+   {
+    "year": 2003,
+    "value": 0.30594,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2003: 30.5938365803277"
+   },
+   {
+    "year": 2004,
+    "value": 0.31515,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2004: 31.5153794618392"
+   },
+   {
+    "year": 2005,
+    "value": 0.32675,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2005: 32.6754655778836"
+   },
+   {
+    "year": 2006,
+    "value": 0.32421,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2006: 32.4213342074166"
+   },
+   {
+    "year": 2007,
+    "value": 0.32792,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2007: 32.792480228371"
+   },
+   {
+    "year": 2008,
+    "value": 0.32655,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2008: 32.6550480677232"
+   },
+   {
+    "year": 2009,
+    "value": 0.31177,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2009: 31.176793621103"
+   },
+   {
+    "year": 2010,
+    "value": 0.31695,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2010: 31.6950558567146"
+   },
+   {
+    "year": 2011,
+    "value": 0.3252,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2011: 32.5201084988142"
+   },
+   {
+    "year": 2012,
+    "value": 0.31796,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2012: 31.7961076633772"
+   },
+   {
+    "year": 2013,
+    "value": 0.31743,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2013: 31.7426717597103"
+   },
+   {
+    "year": 2014,
+    "value": 0.31043,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2014: 31.0431459183417"
+   },
+   {
+    "year": 2015,
+    "value": 0.31263,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2015: 31.2634517138245"
+   },
+   {
+    "year": 2016,
+    "value": 0.31526,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2016: 31.5264859146805"
+   },
+   {
+    "year": 2017,
+    "value": 0.31652,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2017: 31.6516062092249"
+   },
+   {
+    "year": 2018,
+    "value": 0.31911,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2018: 31.9109072464716"
+   },
+   {
+    "year": 2019,
+    "value": 0.3186,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2019: 31.8600149484871"
+   },
+   {
+    "year": 2020,
+    "value": 0.30452,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2020: 30.4523087345895"
+   },
+   {
+    "year": 2021,
+    "value": 0.32098,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2021: 32.0977981580369"
+   },
+   {
+    "year": 2022,
+    "value": 0.3254,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2022: 32.5395848393485"
+   },
+   {
+    "year": 2023,
+    "value": 0.31658,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2023: 31.6575163490848"
+   },
+   {
+    "year": 2024,
+    "value": 0.33678,
+    "concept": "Total tax revenue including social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_LAC@DF_RSLAC,/BRA..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD, Revenue Statistics in Latin America and the Caribbean, Brazil",
+    "quote": "Tax revenue, % of GDP, 2024: 33.6775089549692"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 2000,
+    "value": 0.1227,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2000: 147124 (unit multiplier 10^6, national currency); GDP: 1199092070900"
+   },
+   {
+    "year": 2001,
+    "value": 0.12693,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2001: 167004 (unit multiplier 10^6, national currency); GDP: 1315755467800"
+   },
+   {
+    "year": 2002,
+    "value": 0.13393,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2002: 199399 (unit multiplier 10^6, national currency); GDP: 1488787255200"
+   },
+   {
+    "year": 2003,
+    "value": 0.13823,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2003: 237475 (unit multiplier 10^6, national currency); GDP: 1717950396400"
+   },
+   {
+    "year": 2004,
+    "value": 0.13414,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2004: 262605 (unit multiplier 10^6, national currency); GDP: 1957751213000"
+   },
+   {
+    "year": 2005,
+    "value": 0.13658,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2005: 296449 (unit multiplier 10^6, national currency); GDP: 2170584503500"
+   },
+   {
+    "year": 2006,
+    "value": 0.13913,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2006: 335224 (unit multiplier 10^6, national currency); GDP: 2409449921500"
+   },
+   {
+    "year": 2007,
+    "value": 0.13754,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2007: 374143 (unit multiplier 10^6, national currency); GDP: 2720262937600"
+   },
+   {
+    "year": 2008,
+    "value": 0.13407,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2008: 416935 (unit multiplier 10^6, national currency); GDP: 3109803088900"
+   },
+   {
+    "year": 2009,
+    "value": 0.1407,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2009: 468956 (unit multiplier 10^6, national currency); GDP: 3333039355200"
+   },
+   {
+    "year": 2010,
+    "value": 0.13706,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2010: 532579 (unit multiplier 10^6, national currency); GDP: 3885846999800"
+   },
+   {
+    "year": 2011,
+    "value": 0.13594,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2011: 594915 (unit multiplier 10^6, national currency); GDP: 4376381999900"
+   },
+   {
+    "year": 2012,
+    "value": 0.13971,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2012: 672682 (unit multiplier 10^6, national currency); GDP: 4814759999600"
+   },
+   {
+    "year": 2013,
+    "value": 0.14249,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2013: 759723 (unit multiplier 10^6, national currency); GDP: 5331618999600"
+   },
+   {
+    "year": 2014,
+    "value": 0.14855,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2014: 858471 (unit multiplier 10^6, national currency); GDP: 5778953000000"
+   },
+   {
+    "year": 2015,
+    "value": 0.15643,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2015: 937942 (unit multiplier 10^6, national currency); GDP: 5995786999700"
+   },
+   {
+    "year": 2016,
+    "value": 0.16955,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2016: 1062983 (unit multiplier 10^6, national currency); GDP: 6269328000700"
+   },
+   {
+    "year": 2017,
+    "value": 0.1831,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2017: 1205816 (unit multiplier 10^6, national currency); GDP: 6585479000100"
+   },
+   {
+    "year": 2018,
+    "value": 0.17469,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2018: 1223530 (unit multiplier 10^6, national currency); GDP: 7004140999900"
+   },
+   {
+    "year": 2019,
+    "value": 0.1815,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2019: 1341134 (unit multiplier 10^6, national currency); GDP: 7389130999500"
+   },
+   {
+    "year": 2020,
+    "value": 0.23035,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2020: 1752871 (unit multiplier 10^6, national currency); GDP: 7609597000600"
+   },
+   {
+    "year": 2021,
+    "value": 0.16375,
+    "concept": "Social benefits other than in kind (D62) paid by general government, national accounts, including public pensions; share of GDP computed here",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE14,/A.BRA............?format=csvfilewithlabels",
+    "source_title": "OECD annual national accounts, Table 14, Brazil; GDP from World Bank NY.GDP.MKTP.CN (https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CN?format=json&per_page=100)",
+    "quote": "D62 paid, S13, 2021: 1475698 (unit multiplier 10^6, national currency); GDP: 9012141999300"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1992,
+    "value": 0.07086,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "1992: 7.086"
+   },
+   {
+    "year": 1993,
+    "value": 0.0603,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "1993: 6.03"
+   },
+   {
+    "year": 1995,
+    "value": 0.07092,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "1995: 7.092"
+   },
+   {
+    "year": 1996,
+    "value": 0.08035,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "1996: 8.035"
+   },
+   {
+    "year": 1997,
+    "value": 0.09003,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "1997: 9.003"
+   },
+   {
+    "year": 1998,
+    "value": 0.1015,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "1998: 10.15"
+   },
+   {
+    "year": 1999,
+    "value": 0.11125,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "1999: 11.125"
+   },
+   {
+    "year": 2001,
+    "value": 0.10649,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2001: 10.649"
+   },
+   {
+    "year": 2002,
+    "value": 0.10641,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2002: 10.641"
+   },
+   {
+    "year": 2003,
+    "value": 0.11168,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2003: 11.168"
+   },
+   {
+    "year": 2004,
+    "value": 0.10072,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2004: 10.072"
+   },
+   {
+    "year": 2005,
+    "value": 0.10551,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2005: 10.551"
+   },
+   {
+    "year": 2006,
+    "value": 0.09692,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2006: 9.692"
+   },
+   {
+    "year": 2007,
+    "value": 0.0928,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2007: 9.28"
+   },
+   {
+    "year": 2008,
+    "value": 0.08268,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2008: 8.268"
+   },
+   {
+    "year": 2009,
+    "value": 0.09419,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2009: 9.419"
+   },
+   {
+    "year": 2011,
+    "value": 0.07578,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2011: 7.578"
+   },
+   {
+    "year": 2012,
+    "value": 0.07251,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2012: 7.251"
+   },
+   {
+    "year": 2013,
+    "value": 0.07071,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2013: 7.071"
+   },
+   {
+    "year": 2014,
+    "value": 0.06755,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2014: 6.755"
+   },
+   {
+    "year": 2015,
+    "value": 0.08538,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2015: 8.538"
+   },
+   {
+    "year": 2016,
+    "value": 0.1158,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2016: 11.58"
+   },
+   {
+    "year": 2017,
+    "value": 0.12792,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2017: 12.792"
+   },
+   {
+    "year": 2018,
+    "value": 0.12329,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2018: 12.329"
+   },
+   {
+    "year": 2019,
+    "value": 0.11936,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2019: 11.936"
+   },
+   {
+    "year": 2020,
+    "value": 0.13697,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2020: 13.697"
+   },
+   {
+    "year": 2021,
+    "value": 0.13158,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2021: 13.158"
+   },
+   {
+    "year": 2022,
+    "value": 0.09231,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2022: 9.231"
+   },
+   {
+    "year": 2023,
+    "value": 0.07947,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2023: 7.947"
+   },
+   {
+    "year": 2024,
+    "value": 0.06801,
+    "concept": "Unemployment rate, share of labour force, ILO modelled estimate",
+    "source_url": "https://api.worldbank.org/v2/country/BRA/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank, SL.UEM.TOTL.ZS (ILO modelled estimate), Brazil",
+    "quote": "2024: 6.801"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 2002,
+    "value": 0.2664,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2002,26.64"
+   },
+   {
+    "year": 2003,
+    "value": 0.2734,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2003,27.34"
+   },
+   {
+    "year": 2004,
+    "value": 0.2811,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2004,28.11"
+   },
+   {
+    "year": 2005,
+    "value": 0.2831,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2005,28.31"
+   },
+   {
+    "year": 2006,
+    "value": 0.289,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2006,28.9"
+   },
+   {
+    "year": 2007,
+    "value": 0.2999,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2007,29.99"
+   },
+   {
+    "year": 2008,
+    "value": 0.2927,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2008,29.27"
+   },
+   {
+    "year": 2009,
+    "value": 0.2728,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2009,27.28"
+   },
+   {
+    "year": 2012,
+    "value": 0.3273,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2012,32.73"
+   },
+   {
+    "year": 2013,
+    "value": 0.2958,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2013,29.58"
+   },
+   {
+    "year": 2014,
+    "value": 0.3047,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2014,30.47"
+   },
+   {
+    "year": 2015,
+    "value": 0.2758,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2015,27.58"
+   },
+   {
+    "year": 2016,
+    "value": 0.2526,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2016,25.26"
+   },
+   {
+    "year": 2017,
+    "value": 0.2592,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2017,25.92"
+   },
+   {
+    "year": 2018,
+    "value": 0.247,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2018,24.7"
+   },
+   {
+    "year": 2019,
+    "value": 0.2533,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2019,25.33"
+   },
+   {
+    "year": 2020,
+    "value": 0.2705,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2020,27.05"
+   },
+   {
+    "year": 2021,
+    "value": 0.2804,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2021,28.04"
+   },
+   {
+    "year": 2022,
+    "value": 0.2575,
+    "concept": "Top 1% share of pre-tax national income among adults (WID); years marked projected are left out",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data, income share of the top 1% (before tax)",
+    "quote": "Brazil,BRA,2022,25.75"
+   }
+  ]
+ },
+ "notes": "One source per series. Missing years are left out; nothing is interpolated here. gini_disposable: 1981 on only. Older census figures exist (about 0.50-0.56 for 1960 and 0.57-0.61 for 1970, depending on the income definition) but are a different concept and are not mixed in. The survey changed from PNAD to PNAD Continua in the 2010s, and the early 1990s swing (0.531 in 1992, 0.601 in 1993) is as published. 2020 is lowered by emergency cash aid. gini_market and top1_income_share: WID national-income concept, 2002 on; not comparable in level with the survey Gini, so their gap is not the effect of taxes and transfers. WID figures partly rest on modelling. Earlier WID values are projections and are left out. tax_gdp: 1990 on; the large 1990 value and 1991 drop are as published. cash_transfers_gdp: 2000-2021. IMF GFS social benefits (G27, general government, 2010 on) reads lower, for example 13.9% in 2015 and 20.5% in 2020; it is not mixed in. unemployment: modelled estimate, 1991 on; national survey rates before and after 2012 differ in method.\nCheck: removed unemployment 1991. ILOSTAT marks no observed value for this year (modelled estimates series, status blank; no national survey figure), so it is a model imputation.\nCheck: removed unemployment 1994. ILOSTAT marks no observed value for this year (modelled estimates series, status blank; no national survey figure), so it is a model imputation.\nCheck: removed unemployment 2000. ILOSTAT marks no observed value for this year (modelled estimates series, status blank; no national survey figure), so it is a model imputation.\nCheck: removed unemployment 2010. ILOSTAT marks no observed value for this year (modelled estimates series, status blank; no national survey figure), so it is a model imputation.\nCheck: no value changed. ILOSTAT flags series breaks in unemployment at 1995 and 2012; the World Bank poverty platform marks the Gini as not comparable between 1981-2011 and 2012-2024."
+}

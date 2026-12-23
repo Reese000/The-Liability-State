@@ -1,0 +1,2218 @@
+{
+ "country": "France",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 1996,
+    "value": 0.279,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 1996¹: Gini 0.279"
+   },
+   {
+    "year": 1997,
+    "value": 0.279,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 1997: Gini 0.279"
+   },
+   {
+    "year": 1998,
+    "value": 0.276,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 1998: Gini 0.276"
+   },
+   {
+    "year": 1999,
+    "value": 0.284,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 1999: Gini 0.284"
+   },
+   {
+    "year": 2000,
+    "value": 0.286,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2000: Gini 0.286"
+   },
+   {
+    "year": 2001,
+    "value": 0.286,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2001: Gini 0.286"
+   },
+   {
+    "year": 2002,
+    "value": 0.281,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2002: Gini 0.281"
+   },
+   {
+    "year": 2003,
+    "value": 0.28,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2003: Gini 0.280"
+   },
+   {
+    "year": 2004,
+    "value": 0.281,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2004: Gini 0.281"
+   },
+   {
+    "year": 2005,
+    "value": 0.286,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2005: Gini 0.286"
+   },
+   {
+    "year": 2006,
+    "value": 0.291,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2006: Gini 0.291"
+   },
+   {
+    "year": 2007,
+    "value": 0.289,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2007: Gini 0.289"
+   },
+   {
+    "year": 2008,
+    "value": 0.289,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2008: Gini 0.289"
+   },
+   {
+    "year": 2009,
+    "value": 0.29,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2009: Gini 0.290"
+   },
+   {
+    "year": 2010,
+    "value": 0.303,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2010²: Gini 0.303"
+   },
+   {
+    "year": 2011,
+    "value": 0.306,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2011: Gini 0.306"
+   },
+   {
+    "year": 2012,
+    "value": 0.302,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2012²: Gini 0.302"
+   },
+   {
+    "year": 2013,
+    "value": 0.288,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2013: Gini 0.288"
+   },
+   {
+    "year": 2014,
+    "value": 0.289,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2014: Gini 0.289"
+   },
+   {
+    "year": 2015,
+    "value": 0.292,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2015: Gini 0.292"
+   },
+   {
+    "year": 2016,
+    "value": 0.288,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2016: Gini 0.288"
+   },
+   {
+    "year": 2017,
+    "value": 0.289,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2017: Gini 0.289"
+   },
+   {
+    "year": 2018,
+    "value": 0.298,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2018: Gini 0.298"
+   },
+   {
+    "year": 2019,
+    "value": 0.289,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2019: Gini 0.289"
+   },
+   {
+    "year": 2020,
+    "value": 0.277,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2020³ ⁴: Gini 0.277"
+   },
+   {
+    "year": 2021,
+    "value": 0.294,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2021: Gini 0.294"
+   },
+   {
+    "year": 2022,
+    "value": 0.294,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2022: Gini 0.294"
+   },
+   {
+    "year": 2023,
+    "value": 0.297,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2023: Gini 0.297"
+   },
+   {
+    "year": 2024,
+    "value": 0.302,
+    "concept": "Gini of disposable living standard (household income after direct taxes and cash benefits, per consumption unit), individuals, metropolitan France",
+    "source_url": "https://www.insee.fr/fr/statistiques/fichier/2491918/reve-niv-vie-indic-inegalite.xlsx",
+    "source_title": "INSEE, Niveau de vie et indicateurs d'inegalites",
+    "quote": "column 2024: Gini 0.302"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 1996,
+    "value": 0.473,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2011 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "1996: INC_MRKT_GINI 0.473"
+   },
+   {
+    "year": 2000,
+    "value": 0.49,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2011 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2000: INC_MRKT_GINI 0.49"
+   },
+   {
+    "year": 2005,
+    "value": 0.485,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2011 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2005: INC_MRKT_GINI 0.485"
+   },
+   {
+    "year": 2008,
+    "value": 0.483,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2011 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2008: INC_MRKT_GINI 0.483"
+   },
+   {
+    "year": 2009,
+    "value": 0.493,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2011 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2009: INC_MRKT_GINI 0.493"
+   },
+   {
+    "year": 2010,
+    "value": 0.505,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2011 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2010: INC_MRKT_GINI 0.505"
+   },
+   {
+    "year": 2011,
+    "value": 0.513,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2011: INC_MRKT_GINI 0.513"
+   },
+   {
+    "year": 2012,
+    "value": 0.515,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2012: INC_MRKT_GINI 0.515"
+   },
+   {
+    "year": 2013,
+    "value": 0.501,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2013: INC_MRKT_GINI 0.501"
+   },
+   {
+    "year": 2014,
+    "value": 0.51,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2014: INC_MRKT_GINI 0.51"
+   },
+   {
+    "year": 2015,
+    "value": 0.516,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2015: INC_MRKT_GINI 0.516"
+   },
+   {
+    "year": 2016,
+    "value": 0.516,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2016: INC_MRKT_GINI 0.516"
+   },
+   {
+    "year": 2017,
+    "value": 0.519,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2017: INC_MRKT_GINI 0.519"
+   },
+   {
+    "year": 2018,
+    "value": 0.529,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2018: INC_MRKT_GINI 0.529"
+   },
+   {
+    "year": 2019,
+    "value": 0.519,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_PREV",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2019: INC_MRKT_GINI 0.519"
+   },
+   {
+    "year": 2020,
+    "value": 0.515,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2020: INC_MRKT_GINI 0.515"
+   },
+   {
+    "year": 2021,
+    "value": 0.526,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2021: INC_MRKT_GINI 0.526"
+   },
+   {
+    "year": 2022,
+    "value": 0.524,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2022: INC_MRKT_GINI 0.524"
+   },
+   {
+    "year": 2023,
+    "value": 0.517,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2023: INC_MRKT_GINI 0.51700002"
+   },
+   {
+    "year": 2024,
+    "value": 0.525,
+    "concept": "Gini of market income (before taxes and transfers), total population; OECD IDD METH2012 D_CUR",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/FRA.A.INC_MRKT_GINI+INC_DISP_GINI.......?format=csvfile",
+    "source_title": "OECD Income Distribution Database",
+    "quote": "2024: INC_MRKT_GINI 0.524999976"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1965,
+    "value": 0.3393,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1965: 33.932 (% of GDP)"
+   },
+   {
+    "year": 1966,
+    "value": 0.3372,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1966: 33.720 (% of GDP)"
+   },
+   {
+    "year": 1967,
+    "value": 0.3408,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1967: 34.082 (% of GDP)"
+   },
+   {
+    "year": 1968,
+    "value": 0.3421,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1968: 34.212 (% of GDP)"
+   },
+   {
+    "year": 1969,
+    "value": 0.3485,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1969: 34.848 (% of GDP)"
+   },
+   {
+    "year": 1970,
+    "value": 0.3401,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1970: 34.011 (% of GDP)"
+   },
+   {
+    "year": 1971,
+    "value": 0.3343,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1971: 33.435 (% of GDP)"
+   },
+   {
+    "year": 1972,
+    "value": 0.339,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1972: 33.899 (% of GDP)"
+   },
+   {
+    "year": 1973,
+    "value": 0.339,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1973: 33.899 (% of GDP)"
+   },
+   {
+    "year": 1974,
+    "value": 0.3401,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1974: 34.013 (% of GDP)"
+   },
+   {
+    "year": 1975,
+    "value": 0.3535,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1975: 35.353 (% of GDP)"
+   },
+   {
+    "year": 1976,
+    "value": 0.3723,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1976: 37.234 (% of GDP)"
+   },
+   {
+    "year": 1977,
+    "value": 0.3719,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1977: 37.193 (% of GDP)"
+   },
+   {
+    "year": 1978,
+    "value": 0.3716,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1978: 37.164 (% of GDP)"
+   },
+   {
+    "year": 1979,
+    "value": 0.3857,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1979: 38.570 (% of GDP)"
+   },
+   {
+    "year": 1980,
+    "value": 0.3991,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1980: 39.913 (% of GDP)"
+   },
+   {
+    "year": 1981,
+    "value": 0.4005,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1981: 40.048 (% of GDP)"
+   },
+   {
+    "year": 1982,
+    "value": 0.4087,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1982: 40.870 (% of GDP)"
+   },
+   {
+    "year": 1983,
+    "value": 0.4137,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1983: 41.375 (% of GDP)"
+   },
+   {
+    "year": 1984,
+    "value": 0.4237,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1984: 42.372 (% of GDP)"
+   },
+   {
+    "year": 1985,
+    "value": 0.425,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1985: 42.497 (% of GDP)"
+   },
+   {
+    "year": 1986,
+    "value": 0.4207,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1986: 42.066 (% of GDP)"
+   },
+   {
+    "year": 1987,
+    "value": 0.4261,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1987: 42.612 (% of GDP)"
+   },
+   {
+    "year": 1988,
+    "value": 0.4176,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1988: 41.759 (% of GDP)"
+   },
+   {
+    "year": 1989,
+    "value": 0.415,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1989: 41.500 (% of GDP)"
+   },
+   {
+    "year": 1990,
+    "value": 0.4155,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1990: 41.550 (% of GDP)"
+   },
+   {
+    "year": 1991,
+    "value": 0.4189,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1991: 41.892 (% of GDP)"
+   },
+   {
+    "year": 1992,
+    "value": 0.4193,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1992: 41.928 (% of GDP)"
+   },
+   {
+    "year": 1993,
+    "value": 0.4302,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1993: 43.018 (% of GDP)"
+   },
+   {
+    "year": 1994,
+    "value": 0.4307,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1994: 43.072 (% of GDP)"
+   },
+   {
+    "year": 1995,
+    "value": 0.427,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1995: 42.697 (% of GDP)"
+   },
+   {
+    "year": 1996,
+    "value": 0.4383,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1996: 43.831 (% of GDP)"
+   },
+   {
+    "year": 1997,
+    "value": 0.4396,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1997: 43.963 (% of GDP)"
+   },
+   {
+    "year": 1998,
+    "value": 0.438,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1998: 43.797 (% of GDP)"
+   },
+   {
+    "year": 1999,
+    "value": 0.4452,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "1999: 44.517 (% of GDP)"
+   },
+   {
+    "year": 2000,
+    "value": 0.4367,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2000: 43.666 (% of GDP)"
+   },
+   {
+    "year": 2001,
+    "value": 0.4355,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2001: 43.549 (% of GDP)"
+   },
+   {
+    "year": 2002,
+    "value": 0.4285,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2002: 42.854 (% of GDP)"
+   },
+   {
+    "year": 2003,
+    "value": 0.4266,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2003: 42.659 (% of GDP)"
+   },
+   {
+    "year": 2004,
+    "value": 0.4282,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2004: 42.815 (% of GDP)"
+   },
+   {
+    "year": 2005,
+    "value": 0.4314,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2005: 43.142 (% of GDP)"
+   },
+   {
+    "year": 2006,
+    "value": 0.4352,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2006: 43.522 (% of GDP)"
+   },
+   {
+    "year": 2007,
+    "value": 0.4292,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2007: 42.921 (% of GDP)"
+   },
+   {
+    "year": 2008,
+    "value": 0.4274,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2008: 42.737 (% of GDP)"
+   },
+   {
+    "year": 2009,
+    "value": 0.4211,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2009: 42.109 (% of GDP)"
+   },
+   {
+    "year": 2010,
+    "value": 0.4224,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2010: 42.238 (% of GDP)"
+   },
+   {
+    "year": 2011,
+    "value": 0.4332,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2011: 43.319 (% of GDP)"
+   },
+   {
+    "year": 2012,
+    "value": 0.4446,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2012: 44.461 (% of GDP)"
+   },
+   {
+    "year": 2013,
+    "value": 0.4533,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2013: 45.329 (% of GDP)"
+   },
+   {
+    "year": 2014,
+    "value": 0.4541,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2014: 45.406 (% of GDP)"
+   },
+   {
+    "year": 2015,
+    "value": 0.4536,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2015: 45.363 (% of GDP)"
+   },
+   {
+    "year": 2016,
+    "value": 0.454,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2016: 45.397 (% of GDP)"
+   },
+   {
+    "year": 2017,
+    "value": 0.4624,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2017: 46.239 (% of GDP)"
+   },
+   {
+    "year": 2018,
+    "value": 0.4602,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2018: 46.022 (% of GDP)"
+   },
+   {
+    "year": 2019,
+    "value": 0.4502,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2019: 45.024 (% of GDP)"
+   },
+   {
+    "year": 2020,
+    "value": 0.4524,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2020: 45.239 (% of GDP)"
+   },
+   {
+    "year": 2021,
+    "value": 0.4506,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2021: 45.059 (% of GDP)"
+   },
+   {
+    "year": 2022,
+    "value": 0.4586,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2022: 45.856 (% of GDP)"
+   },
+   {
+    "year": 2023,
+    "value": 0.438,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2023: 43.799 (% of GDP)"
+   },
+   {
+    "year": 2024,
+    "value": 0.4335,
+    "concept": "total tax revenue incl. compulsory social contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/FRA..S13._T..PT_B1GQ.A?format=csvfile",
+    "source_title": "OECD Revenue Statistics",
+    "quote": "2024: 43.346 (% of GDP)"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1985,
+    "value": 0.1732,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1985: 17.322 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1986,
+    "value": 0.17,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1986: 16.995 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1987,
+    "value": 0.1681,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1987: 16.808 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1988,
+    "value": 0.1663,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1988: 16.625 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1989,
+    "value": 0.1579,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1989: 15.786 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1990,
+    "value": 0.1545,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1990: 15.445 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1991,
+    "value": 0.1578,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1991: 15.785 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1992,
+    "value": 0.1617,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1992: 16.168 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1993,
+    "value": 0.1679,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1993: 16.788 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1994,
+    "value": 0.1679,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1994: 16.794 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1995,
+    "value": 0.1685,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1995: 16.849 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1996,
+    "value": 0.1713,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1996: 17.132 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1997,
+    "value": 0.1708,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1997: 17.078 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1998,
+    "value": 0.1682,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1998: 16.821 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 1999,
+    "value": 0.1678,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "1999: 16.785 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2000,
+    "value": 0.1624,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2000: 16.242 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2001,
+    "value": 0.1625,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2001: 16.254 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2002,
+    "value": 0.1673,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2002: 16.73 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2003,
+    "value": 0.1709,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2003: 17.088 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2004,
+    "value": 0.1705,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2004: 17.05 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2005,
+    "value": 0.1706,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2005: 17.064 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2006,
+    "value": 0.1701,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2006: 17.006 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2007,
+    "value": 0.1693,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2007: 16.93 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2008,
+    "value": 0.171,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2008: 17.097 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2009,
+    "value": 0.1861,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2009: 18.613 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2010,
+    "value": 0.186,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2010: 18.6 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2011,
+    "value": 0.1854,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2011: 18.535 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2012,
+    "value": 0.1895,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2012: 18.949 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2013,
+    "value": 0.1922,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2013: 19.217 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2014,
+    "value": 0.1932,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2014: 19.315 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2015,
+    "value": 0.1919,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2015: 19.192 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2016,
+    "value": 0.1921,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2016: 19.215 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2017,
+    "value": 0.1903,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2017: 19.031 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2018,
+    "value": 0.1894,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2018: 18.941 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2019,
+    "value": 0.1887,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2019: 18.871 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2020,
+    "value": 0.2171,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2020: 21.709 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2021,
+    "value": 0.1965,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2021: 19.653 (% of GDP, spending type cash)"
+   },
+   {
+    "year": 2022,
+    "value": 0.1873,
+    "concept": "public social cash benefits (incl. old-age and survivor pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/FRA.A..PT_B1GQ.ES10.....?format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX)",
+    "quote": "2022: 18.725 (% of GDP, spending type cash)"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1960,
+    "value": 0.0129,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1960: 1.2899460 (%)"
+   },
+   {
+    "year": 1961,
+    "value": 0.0113,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1961: 1.1317750 (%)"
+   },
+   {
+    "year": 1962,
+    "value": 0.0128,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1962: 1.2802950 (%)"
+   },
+   {
+    "year": 1963,
+    "value": 0.0141,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1963: 1.4117280 (%)"
+   },
+   {
+    "year": 1964,
+    "value": 0.0113,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1964: 1.1317290 (%)"
+   },
+   {
+    "year": 1965,
+    "value": 0.014,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1965: 1.4027650 (%)"
+   },
+   {
+    "year": 1966,
+    "value": 0.0144,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1966: 1.4367960 (%)"
+   },
+   {
+    "year": 1967,
+    "value": 0.0191,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1967: 1.9061800 (%)"
+   },
+   {
+    "year": 1968,
+    "value": 0.0234,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1968: 2.3362670 (%)"
+   },
+   {
+    "year": 1969,
+    "value": 0.0198,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1969: 1.9836230 (%)"
+   },
+   {
+    "year": 1970,
+    "value": 0.0223,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1970: 2.2260660 (%)"
+   },
+   {
+    "year": 1971,
+    "value": 0.024,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1971: 2.4023880 (%)"
+   },
+   {
+    "year": 1972,
+    "value": 0.0245,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1972: 2.4464690 (%)"
+   },
+   {
+    "year": 1973,
+    "value": 0.0236,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1973: 2.3583080 (%)"
+   },
+   {
+    "year": 1974,
+    "value": 0.0256,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1974: 2.5566700 (%)"
+   },
+   {
+    "year": 1975,
+    "value": 0.037,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1975: 3.7027640 (%)"
+   },
+   {
+    "year": 1976,
+    "value": 0.0401,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1976: 4.0113270 (%)"
+   },
+   {
+    "year": 1977,
+    "value": 0.0456,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1977: 4.5623340 (%)"
+   },
+   {
+    "year": 1978,
+    "value": 0.0454,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1978: 4.5402930 (%)"
+   },
+   {
+    "year": 1979,
+    "value": 0.0516,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1979: 5.1574210 (%)"
+   },
+   {
+    "year": 1980,
+    "value": 0.0551,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1980: 5.5100650 (%)"
+   },
+   {
+    "year": 1981,
+    "value": 0.065,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1981: 6.5018760 (%)"
+   },
+   {
+    "year": 1982,
+    "value": 0.0714,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1982: 7.1410440 (%)"
+   },
+   {
+    "year": 1983,
+    "value": 0.0732,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1983: 7.3173660 (%)"
+   },
+   {
+    "year": 1984,
+    "value": 0.0853,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1984: 8.5295800 (%)"
+   },
+   {
+    "year": 1985,
+    "value": 0.0904,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1985: 9.0365060 (%)"
+   },
+   {
+    "year": 1986,
+    "value": 0.0917,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1986: 9.1687480 (%)"
+   },
+   {
+    "year": 1987,
+    "value": 0.0928,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1987: 9.2789490 (%)"
+   },
+   {
+    "year": 1988,
+    "value": 0.0882,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1988: 8.8161040 (%)"
+   },
+   {
+    "year": 1989,
+    "value": 0.0829,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1989: 8.2871370 (%)"
+   },
+   {
+    "year": 1990,
+    "value": 0.0787,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1990: 7.8683720 (%)"
+   },
+   {
+    "year": 1991,
+    "value": 0.0831,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1991: 8.3091770 (%)"
+   },
+   {
+    "year": 1992,
+    "value": 0.0905,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1992: 9.0512000 (%)"
+   },
+   {
+    "year": 1993,
+    "value": 0.1022,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1993: 10.2193300 (%)"
+   },
+   {
+    "year": 1994,
+    "value": 0.1065,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1994: 10.6527900 (%)"
+   },
+   {
+    "year": 1995,
+    "value": 0.1004,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1995: 10.0430100 (%)"
+   },
+   {
+    "year": 1996,
+    "value": 0.1056,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1996: 10.5589800 (%)"
+   },
+   {
+    "year": 1997,
+    "value": 0.1072,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1997: 10.7151400 (%)"
+   },
+   {
+    "year": 1998,
+    "value": 0.1029,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1998: 10.2864100 (%)"
+   },
+   {
+    "year": 1999,
+    "value": 0.0998,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "1999: 9.9846990 (%)"
+   },
+   {
+    "year": 2000,
+    "value": 0.0853,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2000: 8.5274110 (%)"
+   },
+   {
+    "year": 2001,
+    "value": 0.0774,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2001: 7.7416950 (%)"
+   },
+   {
+    "year": 2002,
+    "value": 0.0788,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2002: 7.8792320 (%)"
+   },
+   {
+    "year": 2003,
+    "value": 0.0813,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2003: 8.1250000 (%)"
+   },
+   {
+    "year": 2004,
+    "value": 0.0847,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2004: 8.4750000 (%)"
+   },
+   {
+    "year": 2005,
+    "value": 0.085,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2005: 8.5000000 (%)"
+   },
+   {
+    "year": 2006,
+    "value": 0.0845,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2006: 8.4500000 (%)"
+   },
+   {
+    "year": 2007,
+    "value": 0.0765,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2007: 7.6500000 (%)"
+   },
+   {
+    "year": 2008,
+    "value": 0.0708,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2008: 7.0750000 (%)"
+   },
+   {
+    "year": 2009,
+    "value": 0.0872,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2009: 8.7250000 (%)"
+   },
+   {
+    "year": 2010,
+    "value": 0.0885,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2010: 8.8500000 (%)"
+   },
+   {
+    "year": 2011,
+    "value": 0.088,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2011: 8.8000000 (%)"
+   },
+   {
+    "year": 2012,
+    "value": 0.094,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2012: 9.4000000 (%)"
+   },
+   {
+    "year": 2013,
+    "value": 0.0993,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2013: 9.9250000 (%)"
+   },
+   {
+    "year": 2014,
+    "value": 0.1032,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2014: 10.3250000 (%)"
+   },
+   {
+    "year": 2015,
+    "value": 0.1037,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2015: 10.3750000 (%)"
+   },
+   {
+    "year": 2016,
+    "value": 0.1005,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2016: 10.0500000 (%)"
+   },
+   {
+    "year": 2017,
+    "value": 0.0943,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2017: 9.4250000 (%)"
+   },
+   {
+    "year": 2018,
+    "value": 0.0902,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2018: 9.0250000 (%)"
+   },
+   {
+    "year": 2019,
+    "value": 0.0845,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2019: 8.4500000 (%)"
+   },
+   {
+    "year": 2020,
+    "value": 0.0803,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2020: 8.0250000 (%)"
+   },
+   {
+    "year": 2021,
+    "value": 0.0785,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2021: 7.8500000 (%)"
+   },
+   {
+    "year": 2022,
+    "value": 0.073,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2022: 7.3000000 (%)"
+   },
+   {
+    "year": 2023,
+    "value": 0.0732,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2023: 7.3250000 (%)"
+   },
+   {
+    "year": 2024,
+    "value": 0.0745,
+    "concept": "unemployment rate, ages 15-74, share of labour force, annual",
+    "source_url": "https://fred.stlouisfed.org/data/LRUN74TTFRA156N",
+    "source_title": "FRED / OECD Infra-Annual Labor Statistics",
+    "quote": "2024: 7.4500000 (%)"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1960,
+    "value": 0.1153,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1960: 11.53 (%)"
+   },
+   {
+    "year": 1961,
+    "value": 0.1165,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1961: 11.65 (%)"
+   },
+   {
+    "year": 1962,
+    "value": 0.1105,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1962: 11.05 (%)"
+   },
+   {
+    "year": 1963,
+    "value": 0.1082,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1963: 10.82 (%)"
+   },
+   {
+    "year": 1964,
+    "value": 0.1094,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1964: 10.94 (%)"
+   },
+   {
+    "year": 1965,
+    "value": 0.1103,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1965: 11.03 (%)"
+   },
+   {
+    "year": 1966,
+    "value": 0.1082,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1966: 10.82 (%)"
+   },
+   {
+    "year": 1967,
+    "value": 0.1081,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1967: 10.81 (%)"
+   },
+   {
+    "year": 1968,
+    "value": 0.1026,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1968: 10.26 (%)"
+   },
+   {
+    "year": 1969,
+    "value": 0.1,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1969: 10 (%)"
+   },
+   {
+    "year": 1970,
+    "value": 0.0976,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1970: 9.76 (%)"
+   },
+   {
+    "year": 1971,
+    "value": 0.0978,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1971: 9.78 (%)"
+   },
+   {
+    "year": 1972,
+    "value": 0.096,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1972: 9.6 (%)"
+   },
+   {
+    "year": 1973,
+    "value": 0.102,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1973: 10.2 (%)"
+   },
+   {
+    "year": 1974,
+    "value": 0.0984,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1974: 9.84 (%)"
+   },
+   {
+    "year": 1975,
+    "value": 0.092,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1975: 9.2 (%)"
+   },
+   {
+    "year": 1976,
+    "value": 0.0922,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1976: 9.22 (%)"
+   },
+   {
+    "year": 1977,
+    "value": 0.0865,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1977: 8.65 (%)"
+   },
+   {
+    "year": 1978,
+    "value": 0.084,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1978: 8.4 (%)"
+   },
+   {
+    "year": 1979,
+    "value": 0.0875,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1979: 8.75 (%)"
+   },
+   {
+    "year": 1980,
+    "value": 0.0754,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1980: 7.54 (%)"
+   },
+   {
+    "year": 1981,
+    "value": 0.0734,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1981: 7.34 (%)"
+   },
+   {
+    "year": 1982,
+    "value": 0.0703,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1982: 7.03 (%)"
+   },
+   {
+    "year": 1983,
+    "value": 0.0698,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1983: 6.98 (%)"
+   },
+   {
+    "year": 1984,
+    "value": 0.0701,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1984: 7.01 (%)"
+   },
+   {
+    "year": 1985,
+    "value": 0.0727,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1985: 7.27 (%)"
+   },
+   {
+    "year": 1986,
+    "value": 0.0784,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1986: 7.84 (%)"
+   },
+   {
+    "year": 1987,
+    "value": 0.0822,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1987: 8.22 (%)"
+   },
+   {
+    "year": 1988,
+    "value": 0.0844,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1988: 8.44 (%)"
+   },
+   {
+    "year": 1989,
+    "value": 0.0891,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1989: 8.91 (%)"
+   },
+   {
+    "year": 1990,
+    "value": 0.0897,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1990: 8.97 (%)"
+   },
+   {
+    "year": 1991,
+    "value": 0.0903,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1991: 9.03 (%)"
+   },
+   {
+    "year": 1992,
+    "value": 0.0872,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1992: 8.72 (%)"
+   },
+   {
+    "year": 1993,
+    "value": 0.0866,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1993: 8.66 (%)"
+   },
+   {
+    "year": 1994,
+    "value": 0.0913,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1994: 9.13 (%)"
+   },
+   {
+    "year": 1995,
+    "value": 0.0929,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1995: 9.29 (%)"
+   },
+   {
+    "year": 1996,
+    "value": 0.1022,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1996: 10.22 (%)"
+   },
+   {
+    "year": 1997,
+    "value": 0.1067,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1997: 10.67 (%)"
+   },
+   {
+    "year": 1998,
+    "value": 0.1118,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1998: 11.18 (%)"
+   },
+   {
+    "year": 1999,
+    "value": 0.1105,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "1999: 11.05 (%)"
+   },
+   {
+    "year": 2000,
+    "value": 0.1133,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2000: 11.33 (%)"
+   },
+   {
+    "year": 2001,
+    "value": 0.115,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2001: 11.5 (%)"
+   },
+   {
+    "year": 2002,
+    "value": 0.1108,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2002: 11.08 (%)"
+   },
+   {
+    "year": 2003,
+    "value": 0.112,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2003: 11.2 (%)"
+   },
+   {
+    "year": 2004,
+    "value": 0.1171,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2004: 11.71 (%)"
+   },
+   {
+    "year": 2005,
+    "value": 0.1152,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2005: 11.52 (%)"
+   },
+   {
+    "year": 2006,
+    "value": 0.1117,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2006: 11.17 (%)"
+   },
+   {
+    "year": 2007,
+    "value": 0.1185,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2007: 11.85 (%)"
+   },
+   {
+    "year": 2008,
+    "value": 0.1209,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2008: 12.09 (%)"
+   },
+   {
+    "year": 2009,
+    "value": 0.1036,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2009: 10.36 (%)"
+   },
+   {
+    "year": 2010,
+    "value": 0.1102,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2010: 11.02 (%)"
+   },
+   {
+    "year": 2011,
+    "value": 0.1124,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2011: 11.24 (%)"
+   },
+   {
+    "year": 2012,
+    "value": 0.1024,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2012: 10.24 (%)"
+   },
+   {
+    "year": 2013,
+    "value": 0.0955,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2013: 9.55 (%)"
+   },
+   {
+    "year": 2014,
+    "value": 0.0979,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2014: 9.79 (%)"
+   },
+   {
+    "year": 2015,
+    "value": 0.1034,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2015: 10.34 (%)"
+   },
+   {
+    "year": 2016,
+    "value": 0.1039,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2016: 10.39 (%)"
+   },
+   {
+    "year": 2017,
+    "value": 0.1079,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2017: 10.79 (%)"
+   },
+   {
+    "year": 2018,
+    "value": 0.1175,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2018: 11.75 (%)"
+   },
+   {
+    "year": 2019,
+    "value": 0.1139,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2019: 11.39 (%)"
+   },
+   {
+    "year": 2020,
+    "value": 0.1115,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2020: 11.15 (%)"
+   },
+   {
+    "year": 2021,
+    "value": 0.1272,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2021: 12.72 (%)"
+   },
+   {
+    "year": 2022,
+    "value": 0.121,
+    "concept": "top 1% share of pre-tax national income (after pensions and unemployment insurance, before income taxes)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "2022: 12.1 (%)"
+   }
+  ]
+ },
+ "notes": "gini_disposable: INSEE. Where the file has two columns for one year (series breaks at 1996, 2010, 2012, 2020) the later column is used. Values for 1970-1990 exclude financial income and are not directly comparable with 1996 onward (1970 also has narrower coverage than 1975-1990). gini_market: OECD IDD, a different source family from gini_disposable, so market minus disposable is not an exact redistribution measure; OECD changes method or definition at 2011 and 2020; 1997-1999, 2001-2004, 2006-2007 not given. cash_transfers_gdp: 1980-1984 left out because the OECD cash total has no unemployment programme entry in those years (about 2% of GDP from 1985). Nothing before 1980 found. tax_gdp starts 1965. unemployment: long OECD series; early years may rest on older survey methods, breaks not checked. No values interpolated.\nCheck: removed gini_disposable 1970 (another concept: INSEE computes years before 1996 without financial income and says they are not directly comparable with later years; 1970 also has narrower coverage).\nCheck: removed gini_disposable 1975 (another concept: INSEE computes years before 1996 without financial income and says they are not directly comparable with later years).\nCheck: removed gini_disposable 1979 (another concept: INSEE computes years before 1996 without financial income and says they are not directly comparable with later years).\nCheck: removed gini_disposable 1984 (another concept: INSEE computes years before 1996 without financial income and says they are not directly comparable with later years).\nCheck: removed gini_disposable 1990 (another concept: INSEE computes years before 1996 without financial income and says they are not directly comparable with later years).\nCheck: the earlier note on gini_disposable 1970-1990 refers to entries that are now removed."
+}

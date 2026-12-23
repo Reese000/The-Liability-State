@@ -1,0 +1,1574 @@
+{
+ "country": "China",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 2003,
+    "value": 0.479,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2003: 0.479"
+   },
+   {
+    "year": 2004,
+    "value": 0.473,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2004: 0.473"
+   },
+   {
+    "year": 2005,
+    "value": 0.485,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2005: 0.485"
+   },
+   {
+    "year": 2006,
+    "value": 0.487,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2006: 0.487"
+   },
+   {
+    "year": 2007,
+    "value": 0.484,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2007: 0.484"
+   },
+   {
+    "year": 2008,
+    "value": 0.491,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2008: 0.491"
+   },
+   {
+    "year": 2009,
+    "value": 0.49,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2009: 0.490"
+   },
+   {
+    "year": 2010,
+    "value": 0.481,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2010: 0.481"
+   },
+   {
+    "year": 2011,
+    "value": 0.477,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions); back-calculated by NBS in 2013 from the old separate urban and rural surveys",
+    "source_url": "https://chinadigitaltimes.net/chinese/?p=275161",
+    "source_title": "NBS press conference of 18 January 2013, figures as reproduced by China Digital Times",
+    "quote": "2011: 0.477"
+   },
+   {
+    "year": 2012,
+    "value": 0.474,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2012: 0.474"
+   },
+   {
+    "year": 2013,
+    "value": 0.473,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2013: 0.473"
+   },
+   {
+    "year": 2014,
+    "value": 0.469,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2014: 0.469"
+   },
+   {
+    "year": 2015,
+    "value": 0.462,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2015: 0.462"
+   },
+   {
+    "year": 2016,
+    "value": 0.465,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2016: 0.465"
+   },
+   {
+    "year": 2017,
+    "value": 0.467,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2017: 0.467"
+   },
+   {
+    "year": 2018,
+    "value": 0.468,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2018: 0.468"
+   },
+   {
+    "year": 2019,
+    "value": 0.465,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2019: 0.465"
+   },
+   {
+    "year": 2020,
+    "value": 0.468,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2020: 0.468"
+   },
+   {
+    "year": 2021,
+    "value": 0.466,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2021: 0.466"
+   },
+   {
+    "year": 2022,
+    "value": 0.467,
+    "concept": "Official NBS Gini of per capita disposable income, national households (market income plus transfers, minus direct taxes and contributions)",
+    "source_url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903941.html",
+    "source_title": "NBS explainer on the Gini coefficient, figure 2 (2012-2022)",
+    "quote": "chart label 2022: 0.467"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 1979,
+    "value": 0.3783,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1979,0.3783"
+   },
+   {
+    "year": 1980,
+    "value": 0.3847,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1980,0.3847"
+   },
+   {
+    "year": 1981,
+    "value": 0.3894,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1981,0.3894"
+   },
+   {
+    "year": 1982,
+    "value": 0.3916,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1982,0.3916"
+   },
+   {
+    "year": 1983,
+    "value": 0.3943,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1983,0.3943"
+   },
+   {
+    "year": 1984,
+    "value": 0.3992,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1984,0.3992"
+   },
+   {
+    "year": 1985,
+    "value": 0.4067,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1985,0.4067"
+   },
+   {
+    "year": 1986,
+    "value": 0.4165,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1986,0.4165"
+   },
+   {
+    "year": 1987,
+    "value": 0.4203,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1987,0.4203"
+   },
+   {
+    "year": 1988,
+    "value": 0.4238,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1988,0.4238"
+   },
+   {
+    "year": 1989,
+    "value": 0.4327,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1989,0.4327"
+   },
+   {
+    "year": 1990,
+    "value": 0.4295,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1990,0.4295"
+   },
+   {
+    "year": 1991,
+    "value": 0.4447,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1991,0.4447"
+   },
+   {
+    "year": 1992,
+    "value": 0.4594,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1992,0.4594"
+   },
+   {
+    "year": 1993,
+    "value": 0.4742,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1993,0.4742"
+   },
+   {
+    "year": 1994,
+    "value": 0.4802,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1994,0.4802"
+   },
+   {
+    "year": 1995,
+    "value": 0.4742,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1995,0.4742"
+   },
+   {
+    "year": 1996,
+    "value": 0.4684,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1996,0.4684"
+   },
+   {
+    "year": 1997,
+    "value": 0.4681,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1997,0.4681"
+   },
+   {
+    "year": 1998,
+    "value": 0.469,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1998,0.469"
+   },
+   {
+    "year": 1999,
+    "value": 0.4782,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1999,0.4782"
+   },
+   {
+    "year": 2000,
+    "value": 0.495,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2000,0.495"
+   },
+   {
+    "year": 2001,
+    "value": 0.5044,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2001,0.5044"
+   },
+   {
+    "year": 2002,
+    "value": 0.5315,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2002,0.5315"
+   },
+   {
+    "year": 2003,
+    "value": 0.5398,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2003,0.5398"
+   },
+   {
+    "year": 2004,
+    "value": 0.5431,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2004,0.5431"
+   },
+   {
+    "year": 2005,
+    "value": 0.5551,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2005,0.5551"
+   },
+   {
+    "year": 2006,
+    "value": 0.5563,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2006,0.5563"
+   },
+   {
+    "year": 2007,
+    "value": 0.5597,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2007,0.5597"
+   },
+   {
+    "year": 2008,
+    "value": 0.56,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2008,0.56"
+   },
+   {
+    "year": 2009,
+    "value": 0.5606,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2009,0.5606"
+   },
+   {
+    "year": 2010,
+    "value": 0.5647,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2010,0.5647"
+   },
+   {
+    "year": 2011,
+    "value": 0.563,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2011,0.563"
+   },
+   {
+    "year": 2012,
+    "value": 0.5517,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2012,0.5517"
+   },
+   {
+    "year": 2013,
+    "value": 0.56,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2013,0.56"
+   },
+   {
+    "year": 2014,
+    "value": 0.5528,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2014,0.5528"
+   },
+   {
+    "year": 2015,
+    "value": 0.5536,
+    "concept": "Gini of pre-tax national income (WID). Counted after pensions and unemployment insurance, before other taxes and transfers. Not the same survey or concept as gini_disposable",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2015,0.5536"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 2005,
+    "value": 0.18335,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2005,18.335173 (percent)"
+   },
+   {
+    "year": 2006,
+    "value": 0.2188,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD); unexplained one-year spike, do not use the 2005-2006 or 2006-2007 change",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2006,21.880392 (percent)"
+   },
+   {
+    "year": 2007,
+    "value": 0.20325,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2007,20.324614 (percent)"
+   },
+   {
+    "year": 2008,
+    "value": 0.21763,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2008,21.762566 (percent)"
+   },
+   {
+    "year": 2009,
+    "value": 0.22085,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2009,22.085337 (percent)"
+   },
+   {
+    "year": 2010,
+    "value": 0.22638,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2010,22.638287 (percent)"
+   },
+   {
+    "year": 2011,
+    "value": 0.23834,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2011,23.834412 (percent)"
+   },
+   {
+    "year": 2012,
+    "value": 0.24346,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2012,24.345581 (percent)"
+   },
+   {
+    "year": 2013,
+    "value": 0.244,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2013,24.400135 (percent)"
+   },
+   {
+    "year": 2014,
+    "value": 0.24391,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2014,24.390665 (percent)"
+   },
+   {
+    "year": 2015,
+    "value": 0.24327,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2015,24.327402 (percent)"
+   },
+   {
+    "year": 2016,
+    "value": 0.23779,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2016,23.779253 (percent)"
+   },
+   {
+    "year": 2017,
+    "value": 0.23963,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2017,23.962616 (percent)"
+   },
+   {
+    "year": 2018,
+    "value": 0.24808,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2018,24.80751 (percent)"
+   },
+   {
+    "year": 2019,
+    "value": 0.23332,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2019,23.332006 (percent)"
+   },
+   {
+    "year": 2020,
+    "value": 0.21061,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2020,21.061478 (percent)"
+   },
+   {
+    "year": 2021,
+    "value": 0.22329,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2021,22.32925 (percent)"
+   },
+   {
+    "year": 2022,
+    "value": 0.21215,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2022,21.214642 (percent)"
+   },
+   {
+    "year": 2023,
+    "value": 0.22095,
+    "concept": "Taxes including social contributions, share of GDP (UNU-WIDER GRD)",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "China,2023,22.09546 (percent)"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1990,
+    "value": 0.00803,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 149.3, unemployment 2.5, work injury blank; GDP 1890960000000 yuan"
+   },
+   {
+    "year": 1995,
+    "value": 0.01408,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 847.6, unemployment 18.9, work injury 1.8; GDP 6164940000000 yuan"
+   },
+   {
+    "year": 2000,
+    "value": 0.02224,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 2115.5, unemployment 123.4, work injury 13.8; GDP 10130860000000 yuan"
+   },
+   {
+    "year": 2001,
+    "value": 0.02224,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 2321.3, unemployment 156.6, work injury 16.5; GDP 11215730000000 yuan"
+   },
+   {
+    "year": 2002,
+    "value": 0.02473,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 2842.9, unemployment 186.6, work injury 19.9; GDP 12331190000000 yuan"
+   },
+   {
+    "year": 2003,
+    "value": 0.02403,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 3122.1, unemployment 199.8, work injury 27.1; GDP 13937730000000 yuan"
+   },
+   {
+    "year": 2004,
+    "value": 0.02281,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 3502.1, unemployment 211.3, work injury 33.3; GDP 16422800000000 yuan"
+   },
+   {
+    "year": 2005,
+    "value": 0.02261,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 4040.3, unemployment 206.9, work injury 47.5; GDP 18990750000000 yuan"
+   },
+   {
+    "year": 2006,
+    "value": 0.0232,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 4896.7, unemployment 198.0, work injury 68.5; GDP 22257840000000 yuan"
+   },
+   {
+    "year": 2007,
+    "value": 0.02287,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 5964.9, unemployment 217.7, work injury 87.9; GDP 27417970000000 yuan"
+   },
+   {
+    "year": 2008,
+    "value": 0.02396,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 7389.6, unemployment 253.5, work injury 126.9; GDP 32431780000000 yuan"
+   },
+   {
+    "year": 2009,
+    "value": 0.02656,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2020/html/E2424.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 8894.4, unemployment 366.8, work injury 155.7; GDP 35452160000000 yuan"
+   },
+   {
+    "year": 2010,
+    "value": 0.02712,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 10755.3, unemployment 423.3, work injury 192.4; GDP 41925330000000 yuan"
+   },
+   {
+    "year": 2011,
+    "value": 0.02841,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 13363.2, unemployment 432.8, work injury 286.4; GDP 49570760000000 yuan"
+   },
+   {
+    "year": 2012,
+    "value": 0.03209,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 16711.5, unemployment 450.6, work injury 406.3; GDP 54751060000000 yuan"
+   },
+   {
+    "year": 2013,
+    "value": 0.03451,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 19818.7, unemployment 531.6, work injury 482.1; GDP 60366040000000 yuan"
+   },
+   {
+    "year": 2014,
+    "value": 0.03736,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 23325.8, unemployment 614.7, work injury 560.5; GDP 65578290000000 yuan"
+   },
+   {
+    "year": 2015,
+    "value": 0.04166,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 27929.4, unemployment 736.4, work injury 598.7; GDP 70251150000000 yuan"
+   },
+   {
+    "year": 2016,
+    "value": 0.04676,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 34004.3, unemployment 976.1, work injury 610.3; GDP 76119300000000 yuan"
+   },
+   {
+    "year": 2017,
+    "value": 0.04954,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 40423.8, unemployment 893.8, work injury 662.3; GDP 84738290000000 yuan"
+   },
+   {
+    "year": 2018,
+    "value": 0.05257,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 47550.4, unemployment 915.3, work injury 742.0; GDP 93601010000000 yuan"
+   },
+   {
+    "year": 2019,
+    "value": 0.05417,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 52342.3, unemployment 1333.2, work injury 816.9; GDP 100587240000000 yuan"
+   },
+   {
+    "year": 2020,
+    "value": 0.05564,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 54656.5, unemployment 2103.0, work injury 820.3; GDP 103486760000000 yuan"
+   },
+   {
+    "year": 2021,
+    "value": 0.0534,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 60196.5, unemployment 1500.0, work injury 990.2; GDP 117382300000000 yuan"
+   },
+   {
+    "year": 2022,
+    "value": 0.05358,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 63079.0, unemployment 2017.8, work injury 1025.0; GDP 123402940000000 yuan"
+   },
+   {
+    "year": 2023,
+    "value": 0.05493,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 68369.4, unemployment 1485.2, work injury 1236.7; GDP 129427170000000 yuan"
+   },
+   {
+    "year": 2024,
+    "value": 0.05646,
+    "concept": "Social insurance fund expenses on basic pension, unemployment and work injury (no work injury fund figure in 1990), divided by GDP. A lower bound on public cash benefits: no dibao, no pensions paid from the budget",
+    "source_url": "https://www.stats.gov.cn/sj/ndsj/2025/html/E24-24.jpg",
+    "source_title": "China Statistical Yearbook table 24-24 (NBS); GDP from World Bank NY.GDP.MKTP.CN",
+    "quote": "expenses, 100 million yuan: pension 72977.9, unemployment 1842.3, work injury 1297.9; GDP 134806620000000 yuan"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1991,
+    "value": 0.0237,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1991: 2.37"
+   },
+   {
+    "year": 1992,
+    "value": 0.0237,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1992: 2.37"
+   },
+   {
+    "year": 1993,
+    "value": 0.0269,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1993: 2.69"
+   },
+   {
+    "year": 1994,
+    "value": 0.029,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1994: 2.9"
+   },
+   {
+    "year": 1995,
+    "value": 0.03,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1995: 3"
+   },
+   {
+    "year": 1996,
+    "value": 0.0312,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1996: 3.12"
+   },
+   {
+    "year": 1997,
+    "value": 0.0323,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1997: 3.23"
+   },
+   {
+    "year": 1998,
+    "value": 0.0324,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1998: 3.24"
+   },
+   {
+    "year": 1999,
+    "value": 0.0325,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "1999: 3.25"
+   },
+   {
+    "year": 2000,
+    "value": 0.0326,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2000: 3.26"
+   },
+   {
+    "year": 2001,
+    "value": 0.038,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2001: 3.8"
+   },
+   {
+    "year": 2002,
+    "value": 0.0424,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2002: 4.24"
+   },
+   {
+    "year": 2003,
+    "value": 0.0458,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2003: 4.58"
+   },
+   {
+    "year": 2004,
+    "value": 0.0449,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2004: 4.49"
+   },
+   {
+    "year": 2005,
+    "value": 0.0452,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2005: 4.52"
+   },
+   {
+    "year": 2006,
+    "value": 0.0443,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2006: 4.43"
+   },
+   {
+    "year": 2007,
+    "value": 0.0435,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2007: 4.35"
+   },
+   {
+    "year": 2008,
+    "value": 0.0459,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2008: 4.59"
+   },
+   {
+    "year": 2009,
+    "value": 0.0472,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2009: 4.72"
+   },
+   {
+    "year": 2010,
+    "value": 0.0453,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2010: 4.53"
+   },
+   {
+    "year": 2011,
+    "value": 0.0455,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2011: 4.55"
+   },
+   {
+    "year": 2012,
+    "value": 0.0458,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2012: 4.58"
+   },
+   {
+    "year": 2013,
+    "value": 0.046,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2013: 4.6"
+   },
+   {
+    "year": 2014,
+    "value": 0.0463,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2014: 4.63"
+   },
+   {
+    "year": 2015,
+    "value": 0.0465,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2015: 4.65"
+   },
+   {
+    "year": 2016,
+    "value": 0.0456,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2016: 4.56"
+   },
+   {
+    "year": 2017,
+    "value": 0.0447,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2017: 4.47"
+   },
+   {
+    "year": 2018,
+    "value": 0.0431,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2018: 4.31"
+   },
+   {
+    "year": 2019,
+    "value": 0.0456,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2019: 4.56"
+   },
+   {
+    "year": 2020,
+    "value": 0.05,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2020: 5"
+   },
+   {
+    "year": 2021,
+    "value": 0.0455,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2021: 4.55"
+   },
+   {
+    "year": 2022,
+    "value": 0.0498,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2022: 4.98"
+   },
+   {
+    "year": 2023,
+    "value": 0.0467,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2023: 4.67"
+   },
+   {
+    "year": 2024,
+    "value": 0.0459,
+    "concept": "ILO modelled unemployment rate, share of total labour force",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SL.UEM.TOTL.ZS?format=json&per_page=100",
+    "source_title": "World Bank WDI SL.UEM.TOTL.ZS (ILO modelled estimate)",
+    "quote": "2024: 4.59"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1979,
+    "value": 0.0656,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1979,6.56 (percent)"
+   },
+   {
+    "year": 1980,
+    "value": 0.0661,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1980,6.61 (percent)"
+   },
+   {
+    "year": 1981,
+    "value": 0.069,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1981,6.9 (percent)"
+   },
+   {
+    "year": 1982,
+    "value": 0.0713,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1982,7.13 (percent)"
+   },
+   {
+    "year": 1983,
+    "value": 0.0731,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1983,7.31 (percent)"
+   },
+   {
+    "year": 1984,
+    "value": 0.0765,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1984,7.65 (percent)"
+   },
+   {
+    "year": 1985,
+    "value": 0.0822,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1985,8.22 (percent)"
+   },
+   {
+    "year": 1986,
+    "value": 0.0815,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1986,8.15 (percent)"
+   },
+   {
+    "year": 1987,
+    "value": 0.0804,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1987,8.04 (percent)"
+   },
+   {
+    "year": 1988,
+    "value": 0.0817,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1988,8.17 (percent)"
+   },
+   {
+    "year": 1989,
+    "value": 0.0837,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1989,8.37 (percent)"
+   },
+   {
+    "year": 1990,
+    "value": 0.0825,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1990,8.25 (percent)"
+   },
+   {
+    "year": 1991,
+    "value": 0.0846,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1991,8.46 (percent)"
+   },
+   {
+    "year": 1992,
+    "value": 0.0889,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1992,8.89 (percent)"
+   },
+   {
+    "year": 1993,
+    "value": 0.0933,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1993,9.33 (percent)"
+   },
+   {
+    "year": 1994,
+    "value": 0.0958,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1994,9.58 (percent)"
+   },
+   {
+    "year": 1995,
+    "value": 0.0942,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1995,9.42 (percent)"
+   },
+   {
+    "year": 1996,
+    "value": 0.0969,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1996,9.69 (percent)"
+   },
+   {
+    "year": 1997,
+    "value": 0.0969,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1997,9.69 (percent)"
+   },
+   {
+    "year": 1998,
+    "value": 0.0998,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1998,9.98 (percent)"
+   },
+   {
+    "year": 1999,
+    "value": 0.1006,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,1999,10.06 (percent)"
+   },
+   {
+    "year": 2000,
+    "value": 0.105,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2000,10.5 (percent)"
+   },
+   {
+    "year": 2001,
+    "value": 0.11,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2001,11 (percent)"
+   },
+   {
+    "year": 2002,
+    "value": 0.1269,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2002,12.69 (percent)"
+   },
+   {
+    "year": 2003,
+    "value": 0.1327,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2003,13.27 (percent)"
+   },
+   {
+    "year": 2004,
+    "value": 0.1397,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2004,13.97 (percent)"
+   },
+   {
+    "year": 2005,
+    "value": 0.1434,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2005,14.34 (percent)"
+   },
+   {
+    "year": 2006,
+    "value": 0.1491,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2006,14.91 (percent)"
+   },
+   {
+    "year": 2007,
+    "value": 0.1542,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2007,15.42 (percent)"
+   },
+   {
+    "year": 2008,
+    "value": 0.1533,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2008,15.33 (percent)"
+   },
+   {
+    "year": 2009,
+    "value": 0.1556,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2009,15.56 (percent)"
+   },
+   {
+    "year": 2010,
+    "value": 0.1524,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2010,15.24 (percent)"
+   },
+   {
+    "year": 2011,
+    "value": 0.1471,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2011,14.71 (percent)"
+   },
+   {
+    "year": 2012,
+    "value": 0.1387,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2012,13.87 (percent)"
+   },
+   {
+    "year": 2013,
+    "value": 0.1393,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2013,13.93 (percent)"
+   },
+   {
+    "year": 2014,
+    "value": 0.1378,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2014,13.78 (percent)"
+   },
+   {
+    "year": 2015,
+    "value": 0.1404,
+    "concept": "Top 1% share of pre-tax national income (WID)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "China,2015,14.04 (percent)"
+   }
+  ]
+ },
+ "alternates": {
+  "gini_consumption": [
+   {
+    "year": 1990,
+    "value": 0.322,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "1990: 32.2"
+   },
+   {
+    "year": 1993,
+    "value": 0.338,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "1993: 33.8"
+   },
+   {
+    "year": 1996,
+    "value": 0.352,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "1996: 35.2"
+   },
+   {
+    "year": 1999,
+    "value": 0.387,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "1999: 38.7"
+   },
+   {
+    "year": 2002,
+    "value": 0.42,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2002: 42"
+   },
+   {
+    "year": 2005,
+    "value": 0.409,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2005: 40.9"
+   },
+   {
+    "year": 2008,
+    "value": 0.429,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2008: 42.9"
+   },
+   {
+    "year": 2010,
+    "value": 0.437,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2010: 43.7"
+   },
+   {
+    "year": 2011,
+    "value": 0.423,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2011: 42.3"
+   },
+   {
+    "year": 2012,
+    "value": 0.421,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2012: 42.1"
+   },
+   {
+    "year": 2013,
+    "value": 0.397,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2013: 39.7"
+   },
+   {
+    "year": 2014,
+    "value": 0.392,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2014: 39.2"
+   },
+   {
+    "year": 2015,
+    "value": 0.386,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2015: 38.6"
+   },
+   {
+    "year": 2016,
+    "value": 0.385,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2016: 38.5"
+   },
+   {
+    "year": 2017,
+    "value": 0.39,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2017: 39"
+   },
+   {
+    "year": 2018,
+    "value": 0.385,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2018: 38.5"
+   },
+   {
+    "year": 2019,
+    "value": 0.382,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2019: 38.2"
+   },
+   {
+    "year": 2020,
+    "value": 0.371,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2020: 37.1"
+   },
+   {
+    "year": 2021,
+    "value": 0.358,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2021: 35.8"
+   },
+   {
+    "year": 2022,
+    "value": 0.36,
+    "concept": "World Bank Gini of per capita consumption",
+    "source_url": "https://api.worldbank.org/v2/country/CHN/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank WDI SI.POV.GINI",
+    "quote": "2022: 36"
+   }
+  ]
+ },
+ "notes": "gini_disposable is the official NBS income Gini. 2003-2011 were back-calculated from the old surveys; an integrated survey starts in 2013. 2023 is left out (secondary reports give 0.465 or 0.466) and so is 2024 (no official page found; secondary reports give 0.462 or 0.465). No income Gini of the same family before 2003. A separate consumption Gini for 1990-2022 is under alternates; do not mix it with gini_disposable. Its 1981-1987 values are income based and are omitted. gini_market and top1_income_share are WID estimates, available here to 2015; do not subtract gini_disposable from gini_market as a redistribution measure. tax_gdp starts in 2005. cash_transfers_gdp is a partial measure: maternity is left out because it is merged into medical insurance from 2019; urban and rural resident pensions enter the pension column from 2010; the fund's coverage of public sector pensions changed around 2014-2015. GDP is the current World Bank vintage. unemployment is modelled, not the registered or surveyed urban rate. Cash transfer values for 1991-1994 and 1996-1999 are not filled in.\nRelabelled tax_gdp 2005: removed 'large step to 2006, possibly a coverage break' from the concept (value kept).\nRelabelled tax_gdp 2006: flagged as an unexplained one-year spike (value kept; it matches the source). Yearbook tax revenue (table 7-4) plus social insurance revenue (table 24-24) over GDP gives about 19.5% against 21.9% here; for 2005 and 2007 the gap is under 0.5 points.\nChecked gini_disposable 2003-2011: the source is a reproduction, not an NBS page, and calls it the national income Gini computed to the new standard from old data; it does not itself say 'disposable'. No value changed.\nChecked gini_market and top1_income_share: values also match the current WID bulk file. WID metadata says the 1978-2015 series combine surveys, tax data and national accounts and that later years are extrapolated, so ending at 2015 is correct. They are model estimates, not survey measurements.\nChecked unemployment: ILO modelled estimates, so they are not measurements; the source also has 2025, which is not included.\nChecked alternates gini_consumption: the World Bank poverty platform marks a comparability break between 2012 and 2013; do not read that step as a change in inequality."
+}

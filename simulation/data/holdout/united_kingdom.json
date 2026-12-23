@@ -1,0 +1,2338 @@
+{
+ "country": "United Kingdom",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 1977,
+    "value": 0.255,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1977, All individuals, Disposable income: 25.5"
+   },
+   {
+    "year": 1978,
+    "value": 0.25,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1978, All individuals, Disposable income: 25"
+   },
+   {
+    "year": 1979,
+    "value": 0.254,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1979, All individuals, Disposable income: 25.4"
+   },
+   {
+    "year": 1980,
+    "value": 0.267,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1980, All individuals, Disposable income: 26.7"
+   },
+   {
+    "year": 1981,
+    "value": 0.274,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1981, All individuals, Disposable income: 27.4"
+   },
+   {
+    "year": 1982,
+    "value": 0.276,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1982, All individuals, Disposable income: 27.6"
+   },
+   {
+    "year": 1983,
+    "value": 0.283,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1983, All individuals, Disposable income: 28.3"
+   },
+   {
+    "year": 1984,
+    "value": 0.27,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1984, All individuals, Disposable income: 27"
+   },
+   {
+    "year": 1985,
+    "value": 0.296,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1985, All individuals, Disposable income: 29.6"
+   },
+   {
+    "year": 1986,
+    "value": 0.301,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1986, All individuals, Disposable income: 30.1"
+   },
+   {
+    "year": 1987,
+    "value": 0.315,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1987, All individuals, Disposable income: 31.5"
+   },
+   {
+    "year": 1988,
+    "value": 0.333,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1988, All individuals, Disposable income: 33.3"
+   },
+   {
+    "year": 1989,
+    "value": 0.327,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1989, All individuals, Disposable income: 32.7"
+   },
+   {
+    "year": 1990,
+    "value": 0.349,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1990, All individuals, Disposable income: 34.9"
+   },
+   {
+    "year": 1991,
+    "value": 0.339,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1991, All individuals, Disposable income: 33.9"
+   },
+   {
+    "year": 1992,
+    "value": 0.334,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1992, All individuals, Disposable income: 33.4"
+   },
+   {
+    "year": 1993,
+    "value": 0.337,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1993, All individuals, Disposable income: 33.7"
+   },
+   {
+    "year": 1994,
+    "value": 0.325,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1994/95, All individuals, Disposable income: 32.5"
+   },
+   {
+    "year": 1995,
+    "value": 0.323,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1995/96, All individuals, Disposable income: 32.3"
+   },
+   {
+    "year": 1996,
+    "value": 0.332,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1996/97, All individuals, Disposable income: 33.2"
+   },
+   {
+    "year": 1997,
+    "value": 0.334,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1997/98, All individuals, Disposable income: 33.4"
+   },
+   {
+    "year": 1998,
+    "value": 0.344,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1998/99, All individuals, Disposable income: 34.4"
+   },
+   {
+    "year": 1999,
+    "value": 0.351,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1999/00, All individuals, Disposable income: 35.1"
+   },
+   {
+    "year": 2000,
+    "value": 0.343,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2000/01, All individuals, Disposable income: 34.3"
+   },
+   {
+    "year": 2001,
+    "value": 0.359,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2001/02, All individuals, Disposable income: 35.9"
+   },
+   {
+    "year": 2002,
+    "value": 0.348,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2002/03, All individuals, Disposable income: 34.8"
+   },
+   {
+    "year": 2003,
+    "value": 0.34,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2003/04, All individuals, Disposable income: 34"
+   },
+   {
+    "year": 2004,
+    "value": 0.343,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2004/05, All individuals, Disposable income: 34.3"
+   },
+   {
+    "year": 2005,
+    "value": 0.359,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2005/06, All individuals, Disposable income: 35.9"
+   },
+   {
+    "year": 2006,
+    "value": 0.37,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2006/07, All individuals, Disposable income: 37"
+   },
+   {
+    "year": 2007,
+    "value": 0.386,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2007/08, All individuals, Disposable income: 38.6"
+   },
+   {
+    "year": 2008,
+    "value": 0.356,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2008/09, All individuals, Disposable income: 35.6"
+   },
+   {
+    "year": 2009,
+    "value": 0.366,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2009/10, All individuals, Disposable income: 36.6"
+   },
+   {
+    "year": 2010,
+    "value": 0.341,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2010/11, All individuals, Disposable income: 34.1"
+   },
+   {
+    "year": 2011,
+    "value": 0.338,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2011/12, All individuals, Disposable income: 33.8"
+   },
+   {
+    "year": 2012,
+    "value": 0.344,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2012/13, All individuals, Disposable income: 34.4"
+   },
+   {
+    "year": 2013,
+    "value": 0.353,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2013/14, All individuals, Disposable income: 35.3"
+   },
+   {
+    "year": 2014,
+    "value": 0.347,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2014/15, All individuals, Disposable income: 34.7"
+   },
+   {
+    "year": 2015,
+    "value": 0.351,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2015/16, All individuals, Disposable income: 35.1"
+   },
+   {
+    "year": 2016,
+    "value": 0.334,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2016/17, All individuals, Disposable income: 33.4"
+   },
+   {
+    "year": 2017,
+    "value": 0.35,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2017/18, All individuals, Disposable income: 35"
+   },
+   {
+    "year": 2018,
+    "value": 0.36,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2018/19, All individuals, Disposable income: 36"
+   },
+   {
+    "year": 2019,
+    "value": 0.354,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2019/20, All individuals, Disposable income: 35.4"
+   },
+   {
+    "year": 2020,
+    "value": 0.344,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2020/21, All individuals, Disposable income: 34.4"
+   },
+   {
+    "year": 2021,
+    "value": 0.355,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2021/22, All individuals, Disposable income: 35.5"
+   },
+   {
+    "year": 2022,
+    "value": 0.331,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2022/23, All individuals, Disposable income: 33.1"
+   },
+   {
+    "year": 2023,
+    "value": 0.329,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2023/24, All individuals, Disposable income: 32.9"
+   },
+   {
+    "year": 2024,
+    "value": 0.327,
+    "concept": "Gini, equivalised household disposable income (after cash benefits and direct taxes), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2024/25, All individuals, Disposable income: 32.7"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 1977,
+    "value": 0.368,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1977, All individuals, Original income: 36.8"
+   },
+   {
+    "year": 1978,
+    "value": 0.371,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1978, All individuals, Original income: 37.1"
+   },
+   {
+    "year": 1979,
+    "value": 0.372,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1979, All individuals, Original income: 37.2"
+   },
+   {
+    "year": 1980,
+    "value": 0.383,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1980, All individuals, Original income: 38.3"
+   },
+   {
+    "year": 1981,
+    "value": 0.403,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1981, All individuals, Original income: 40.3"
+   },
+   {
+    "year": 1982,
+    "value": 0.417,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1982, All individuals, Original income: 41.7"
+   },
+   {
+    "year": 1983,
+    "value": 0.433,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1983, All individuals, Original income: 43.3"
+   },
+   {
+    "year": 1984,
+    "value": 0.43,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1984, All individuals, Original income: 43"
+   },
+   {
+    "year": 1985,
+    "value": 0.448,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1985, All individuals, Original income: 44.8"
+   },
+   {
+    "year": 1986,
+    "value": 0.452,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1986, All individuals, Original income: 45.2"
+   },
+   {
+    "year": 1987,
+    "value": 0.462,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1987, All individuals, Original income: 46.2"
+   },
+   {
+    "year": 1988,
+    "value": 0.458,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1988, All individuals, Original income: 45.8"
+   },
+   {
+    "year": 1989,
+    "value": 0.449,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1989, All individuals, Original income: 44.9"
+   },
+   {
+    "year": 1990,
+    "value": 0.467,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1990, All individuals, Original income: 46.7"
+   },
+   {
+    "year": 1991,
+    "value": 0.466,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1991, All individuals, Original income: 46.6"
+   },
+   {
+    "year": 1992,
+    "value": 0.48,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1992, All individuals, Original income: 48"
+   },
+   {
+    "year": 1993,
+    "value": 0.495,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1993, All individuals, Original income: 49.5"
+   },
+   {
+    "year": 1994,
+    "value": 0.485,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1994/95, All individuals, Original income: 48.5"
+   },
+   {
+    "year": 1995,
+    "value": 0.483,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1995/96, All individuals, Original income: 48.3"
+   },
+   {
+    "year": 1996,
+    "value": 0.485,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1996/97, All individuals, Original income: 48.5"
+   },
+   {
+    "year": 1997,
+    "value": 0.482,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1997/98, All individuals, Original income: 48.2"
+   },
+   {
+    "year": 1998,
+    "value": 0.49,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1998/99, All individuals, Original income: 49"
+   },
+   {
+    "year": 1999,
+    "value": 0.49,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "1999/00, All individuals, Original income: 49"
+   },
+   {
+    "year": 2000,
+    "value": 0.479,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2000/01, All individuals, Original income: 47.9"
+   },
+   {
+    "year": 2001,
+    "value": 0.505,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2001/02, All individuals, Original income: 50.5"
+   },
+   {
+    "year": 2002,
+    "value": 0.497,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2002/03, All individuals, Original income: 49.7"
+   },
+   {
+    "year": 2003,
+    "value": 0.494,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2003/04, All individuals, Original income: 49.4"
+   },
+   {
+    "year": 2004,
+    "value": 0.499,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2004/05, All individuals, Original income: 49.9"
+   },
+   {
+    "year": 2005,
+    "value": 0.514,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2005/06, All individuals, Original income: 51.4"
+   },
+   {
+    "year": 2006,
+    "value": 0.52,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2006/07, All individuals, Original income: 52"
+   },
+   {
+    "year": 2007,
+    "value": 0.535,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2007/08, All individuals, Original income: 53.5"
+   },
+   {
+    "year": 2008,
+    "value": 0.522,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2008/09, All individuals, Original income: 52.2"
+   },
+   {
+    "year": 2009,
+    "value": 0.534,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2009/10, All individuals, Original income: 53.4"
+   },
+   {
+    "year": 2010,
+    "value": 0.514,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2010/11, All individuals, Original income: 51.4"
+   },
+   {
+    "year": 2011,
+    "value": 0.517,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2011/12, All individuals, Original income: 51.7"
+   },
+   {
+    "year": 2012,
+    "value": 0.52,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2012/13, All individuals, Original income: 52"
+   },
+   {
+    "year": 2013,
+    "value": 0.521,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2013/14, All individuals, Original income: 52.1"
+   },
+   {
+    "year": 2014,
+    "value": 0.513,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2014/15, All individuals, Original income: 51.3"
+   },
+   {
+    "year": 2015,
+    "value": 0.516,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2015/16, All individuals, Original income: 51.6"
+   },
+   {
+    "year": 2016,
+    "value": 0.494,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2016/17, All individuals, Original income: 49.4"
+   },
+   {
+    "year": 2017,
+    "value": 0.51,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2017/18, All individuals, Original income: 51"
+   },
+   {
+    "year": 2018,
+    "value": 0.509,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2018/19, All individuals, Original income: 50.9"
+   },
+   {
+    "year": 2019,
+    "value": 0.497,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2019/20, All individuals, Original income: 49.7"
+   },
+   {
+    "year": 2020,
+    "value": 0.486,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2020/21, All individuals, Original income: 48.6"
+   },
+   {
+    "year": 2021,
+    "value": 0.501,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2021/22, All individuals, Original income: 50.1"
+   },
+   {
+    "year": 2022,
+    "value": 0.472,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2022/23, All individuals, Original income: 47.2"
+   },
+   {
+    "year": 2023,
+    "value": 0.476,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2023/24, All individuals, Original income: 47.6"
+   },
+   {
+    "year": 2024,
+    "value": 0.471,
+    "concept": "Gini, equivalised household original income (before taxes and state benefits; includes private pensions), all individuals, UK, ONS table headed 'Adjusted series' (top-earner adjustment applies from 2001/02 only); year = start of financial year if written yyyy/yy",
+    "source_url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/datasets/householddisposableincomeandinequality/financialyearending2025/hdiifye2025correction.xlsx",
+    "source_title": "ONS, Effects of taxes and benefits on household income, reference tables 2024/25, Table 9",
+    "quote": "2024/25, All individuals, Original income: 47.1"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1965,
+    "value": 0.30097,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1965, Tax revenue, % of GDP: 30.096793708408953"
+   },
+   {
+    "year": 1966,
+    "value": 0.30808,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1966, Tax revenue, % of GDP: 30.80771611305962"
+   },
+   {
+    "year": 1967,
+    "value": 0.3252,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1967, Tax revenue, % of GDP: 32.51953125"
+   },
+   {
+    "year": 1968,
+    "value": 0.33354,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1968, Tax revenue, % of GDP: 33.35412026726058"
+   },
+   {
+    "year": 1969,
+    "value": 0.34896,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1969, Tax revenue, % of GDP: 34.896037257609166"
+   },
+   {
+    "year": 1970,
+    "value": 0.35041,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1970, Tax revenue, % of GDP: 35.04067877541275"
+   },
+   {
+    "year": 1971,
+    "value": 0.33137,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1971, Tax revenue, % of GDP: 33.13670719684522"
+   },
+   {
+    "year": 1972,
+    "value": 0.31554,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1972, Tax revenue, % of GDP: 31.554353895435977"
+   },
+   {
+    "year": 1973,
+    "value": 0.29677,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1973, Tax revenue, % of GDP: 29.676565641143092"
+   },
+   {
+    "year": 1974,
+    "value": 0.32773,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1974, Tax revenue, % of GDP: 32.7727566537768"
+   },
+   {
+    "year": 1975,
+    "value": 0.34174,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1975, Tax revenue, % of GDP: 34.17372842579205"
+   },
+   {
+    "year": 1976,
+    "value": 0.33954,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1976, Tax revenue, % of GDP: 33.95442255697181"
+   },
+   {
+    "year": 1977,
+    "value": 0.33411,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1977, Tax revenue, % of GDP: 33.41091130914492"
+   },
+   {
+    "year": 1978,
+    "value": 0.31616,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1978, Tax revenue, % of GDP: 31.61626599224722"
+   },
+   {
+    "year": 1979,
+    "value": 0.30693,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1979, Tax revenue, % of GDP: 30.69278750367837"
+   },
+   {
+    "year": 1980,
+    "value": 0.33383,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1980, Tax revenue, % of GDP: 33.38297058375875"
+   },
+   {
+    "year": 1981,
+    "value": 0.34517,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1981, Tax revenue, % of GDP: 34.516974190311615"
+   },
+   {
+    "year": 1982,
+    "value": 0.36712,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1982, Tax revenue, % of GDP: 36.71229995861797"
+   },
+   {
+    "year": 1983,
+    "value": 0.35091,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1983, Tax revenue, % of GDP: 35.09122262779372"
+   },
+   {
+    "year": 1984,
+    "value": 0.3519,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1984, Tax revenue, % of GDP: 35.19049073919284"
+   },
+   {
+    "year": 1985,
+    "value": 0.35069,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1985, Tax revenue, % of GDP: 35.06902276977634"
+   },
+   {
+    "year": 1986,
+    "value": 0.35517,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1986, Tax revenue, % of GDP: 35.51671780673685"
+   },
+   {
+    "year": 1987,
+    "value": 0.33972,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1987, Tax revenue, % of GDP: 33.97234436853706"
+   },
+   {
+    "year": 1988,
+    "value": 0.33828,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1988, Tax revenue, % of GDP: 33.827987124539014"
+   },
+   {
+    "year": 1989,
+    "value": 0.33007,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1989, Tax revenue, % of GDP: 33.0072443302172"
+   },
+   {
+    "year": 1990,
+    "value": 0.32869,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1990, Tax revenue, % of GDP: 32.869396579028155"
+   },
+   {
+    "year": 1991,
+    "value": 0.31684,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1991, Tax revenue, % of GDP: 31.684378501341122"
+   },
+   {
+    "year": 1992,
+    "value": 0.30893,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1992, Tax revenue, % of GDP: 30.893077644048383"
+   },
+   {
+    "year": 1993,
+    "value": 0.29875,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1993, Tax revenue, % of GDP: 29.87534864793835"
+   },
+   {
+    "year": 1994,
+    "value": 0.30601,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1994, Tax revenue, % of GDP: 30.601479342347517"
+   },
+   {
+    "year": 1995,
+    "value": 0.29195,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1995, Tax revenue, % of GDP: 29.1953291590685"
+   },
+   {
+    "year": 1996,
+    "value": 0.28982,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1996, Tax revenue, % of GDP: 28.981544621386174"
+   },
+   {
+    "year": 1997,
+    "value": 0.29657,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1997, Tax revenue, % of GDP: 29.65732223727986"
+   },
+   {
+    "year": 1998,
+    "value": 0.31118,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1998, Tax revenue, % of GDP: 31.117845561046824"
+   },
+   {
+    "year": 1999,
+    "value": 0.31758,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 1999, Tax revenue, % of GDP: 31.75832858042259"
+   },
+   {
+    "year": 2000,
+    "value": 0.32539,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2000, Tax revenue, % of GDP: 32.53949503918954"
+   },
+   {
+    "year": 2001,
+    "value": 0.32053,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2001, Tax revenue, % of GDP: 32.05280641645416"
+   },
+   {
+    "year": 2002,
+    "value": 0.3132,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2002, Tax revenue, % of GDP: 31.31982193888399"
+   },
+   {
+    "year": 2003,
+    "value": 0.31065,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2003, Tax revenue, % of GDP: 31.065087646836204"
+   },
+   {
+    "year": 2004,
+    "value": 0.31986,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2004, Tax revenue, % of GDP: 31.98587098963337"
+   },
+   {
+    "year": 2005,
+    "value": 0.32395,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2005, Tax revenue, % of GDP: 32.394587146825685"
+   },
+   {
+    "year": 2006,
+    "value": 0.32695,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2006, Tax revenue, % of GDP: 32.694940696638206"
+   },
+   {
+    "year": 2007,
+    "value": 0.32816,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2007, Tax revenue, % of GDP: 32.816406229853925"
+   },
+   {
+    "year": 2008,
+    "value": 0.31972,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2008, Tax revenue, % of GDP: 31.971904874019565"
+   },
+   {
+    "year": 2009,
+    "value": 0.30865,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2009, Tax revenue, % of GDP: 30.86523080268436"
+   },
+   {
+    "year": 2010,
+    "value": 0.31902,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2010, Tax revenue, % of GDP: 31.90153869453887"
+   },
+   {
+    "year": 2011,
+    "value": 0.32719,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2011, Tax revenue, % of GDP: 32.71928117393088"
+   },
+   {
+    "year": 2012,
+    "value": 0.31989,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2012, Tax revenue, % of GDP: 31.989106166667053"
+   },
+   {
+    "year": 2013,
+    "value": 0.31886,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2013, Tax revenue, % of GDP: 31.88608395861095"
+   },
+   {
+    "year": 2014,
+    "value": 0.31497,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2014, Tax revenue, % of GDP: 31.49739795825853"
+   },
+   {
+    "year": 2015,
+    "value": 0.31733,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2015, Tax revenue, % of GDP: 31.73274781253112"
+   },
+   {
+    "year": 2016,
+    "value": 0.32254,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2016, Tax revenue, % of GDP: 32.254087617304855"
+   },
+   {
+    "year": 2017,
+    "value": 0.32519,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2017, Tax revenue, % of GDP: 32.51918730508358"
+   },
+   {
+    "year": 2018,
+    "value": 0.32476,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2018, Tax revenue, % of GDP: 32.47608509440407"
+   },
+   {
+    "year": 2019,
+    "value": 0.32243,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2019, Tax revenue, % of GDP: 32.2425663968644"
+   },
+   {
+    "year": 2020,
+    "value": 0.32521,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2020, Tax revenue, % of GDP: 32.52142726285958"
+   },
+   {
+    "year": 2021,
+    "value": 0.33672,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2021, Tax revenue, % of GDP: 33.672235698294024"
+   },
+   {
+    "year": 2022,
+    "value": 0.34409,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2022, Tax revenue, % of GDP: 34.40899636536871"
+   },
+   {
+    "year": 2023,
+    "value": 0.34411,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2023, Tax revenue, % of GDP: 34.41056914345511"
+   },
+   {
+    "year": 2024,
+    "value": 0.3385,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/GBR..........A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "GBR, 2024, Tax revenue, % of GDP: 33.84963314193112"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1980,
+    "value": 0.10803,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1980, Public, In cash spending, % of GDP: 10.803"
+   },
+   {
+    "year": 1981,
+    "value": 0.11953,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1981, Public, In cash spending, % of GDP: 11.953"
+   },
+   {
+    "year": 1982,
+    "value": 0.12553,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1982, Public, In cash spending, % of GDP: 12.553"
+   },
+   {
+    "year": 1983,
+    "value": 0.12646,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1983, Public, In cash spending, % of GDP: 12.646"
+   },
+   {
+    "year": 1984,
+    "value": 0.12716,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1984, Public, In cash spending, % of GDP: 12.716"
+   },
+   {
+    "year": 1985,
+    "value": 0.12516,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1985, Public, In cash spending, % of GDP: 12.516"
+   },
+   {
+    "year": 1986,
+    "value": 0.12467,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1986, Public, In cash spending, % of GDP: 12.467"
+   },
+   {
+    "year": 1987,
+    "value": 0.11721,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1987, Public, In cash spending, % of GDP: 11.721"
+   },
+   {
+    "year": 1988,
+    "value": 0.10787,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1988, Public, In cash spending, % of GDP: 10.787"
+   },
+   {
+    "year": 1989,
+    "value": 0.10305,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1989, Public, In cash spending, % of GDP: 10.305"
+   },
+   {
+    "year": 1990,
+    "value": 0.10682,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1990, Public, In cash spending, % of GDP: 10.682"
+   },
+   {
+    "year": 1991,
+    "value": 0.11798,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1991, Public, In cash spending, % of GDP: 11.798"
+   },
+   {
+    "year": 1992,
+    "value": 0.12767,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1992, Public, In cash spending, % of GDP: 12.767"
+   },
+   {
+    "year": 1993,
+    "value": 0.13065,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1993, Public, In cash spending, % of GDP: 13.065"
+   },
+   {
+    "year": 1994,
+    "value": 0.12417,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1994, Public, In cash spending, % of GDP: 12.417"
+   },
+   {
+    "year": 1995,
+    "value": 0.11545,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1995, Public, In cash spending, % of GDP: 11.545"
+   },
+   {
+    "year": 1996,
+    "value": 0.11345,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1996, Public, In cash spending, % of GDP: 11.345"
+   },
+   {
+    "year": 1997,
+    "value": 0.11142,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1997, Public, In cash spending, % of GDP: 11.142"
+   },
+   {
+    "year": 1998,
+    "value": 0.10763,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1998, Public, In cash spending, % of GDP: 10.763"
+   },
+   {
+    "year": 1999,
+    "value": 0.10836,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 1999, Public, In cash spending, % of GDP: 10.836"
+   },
+   {
+    "year": 2000,
+    "value": 0.11152,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2000, Public, In cash spending, % of GDP: 11.152"
+   },
+   {
+    "year": 2001,
+    "value": 0.11365,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2001, Public, In cash spending, % of GDP: 11.365"
+   },
+   {
+    "year": 2002,
+    "value": 0.10892,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2002, Public, In cash spending, % of GDP: 10.892"
+   },
+   {
+    "year": 2003,
+    "value": 0.11072,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2003, Public, In cash spending, % of GDP: 11.072"
+   },
+   {
+    "year": 2004,
+    "value": 0.11157,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2004, Public, In cash spending, % of GDP: 11.157"
+   },
+   {
+    "year": 2005,
+    "value": 0.11143,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2005, Public, In cash spending, % of GDP: 11.143"
+   },
+   {
+    "year": 2006,
+    "value": 0.10998,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2006, Public, In cash spending, % of GDP: 10.998"
+   },
+   {
+    "year": 2007,
+    "value": 0.10951,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2007, Public, In cash spending, % of GDP: 10.951"
+   },
+   {
+    "year": 2008,
+    "value": 0.11706,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2008, Public, In cash spending, % of GDP: 11.706"
+   },
+   {
+    "year": 2009,
+    "value": 0.12883,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2009, Public, In cash spending, % of GDP: 12.883"
+   },
+   {
+    "year": 2010,
+    "value": 0.12922,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2010, Public, In cash spending, % of GDP: 12.922"
+   },
+   {
+    "year": 2011,
+    "value": 0.12895,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2011, Public, In cash spending, % of GDP: 12.895"
+   },
+   {
+    "year": 2012,
+    "value": 0.13112,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2012, Public, In cash spending, % of GDP: 13.112"
+   },
+   {
+    "year": 2013,
+    "value": 0.12772,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2013, Public, In cash spending, % of GDP: 12.772"
+   },
+   {
+    "year": 2014,
+    "value": 0.12555,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2014, Public, In cash spending, % of GDP: 12.555"
+   },
+   {
+    "year": 2015,
+    "value": 0.12343,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2015, Public, In cash spending, % of GDP: 12.343"
+   },
+   {
+    "year": 2016,
+    "value": 0.11764,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2016, Public, In cash spending, % of GDP: 11.764"
+   },
+   {
+    "year": 2017,
+    "value": 0.11797,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2017, Public, In cash spending, % of GDP: 11.797"
+   },
+   {
+    "year": 2018,
+    "value": 0.11428,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2018, Public, In cash spending, % of GDP: 11.428"
+   },
+   {
+    "year": 2019,
+    "value": 0.11221,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2019, Public, In cash spending, % of GDP: 11.221"
+   },
+   {
+    "year": 2020,
+    "value": 0.12446,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2020, Public, In cash spending, % of GDP: 12.446"
+   },
+   {
+    "year": 2021,
+    "value": 0.1154,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2021, Public, In cash spending, % of GDP: 11.54"
+   },
+   {
+    "year": 2022,
+    "value": 0.10955,
+    "concept": "Public social expenditure in cash, % of GDP (includes pensions)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,1.0/GBR.A..PT_B1GQ.ES10..._Z?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "GBR, 2022, Public, In cash spending, % of GDP: 10.955"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1971,
+    "value": 0.041,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1971\",\"4.1\""
+   },
+   {
+    "year": 1972,
+    "value": 0.043,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1972\",\"4.3\""
+   },
+   {
+    "year": 1973,
+    "value": 0.037,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1973\",\"3.7\""
+   },
+   {
+    "year": 1974,
+    "value": 0.037,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1974\",\"3.7\""
+   },
+   {
+    "year": 1975,
+    "value": 0.045,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1975\",\"4.5\""
+   },
+   {
+    "year": 1976,
+    "value": 0.054,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1976\",\"5.4\""
+   },
+   {
+    "year": 1977,
+    "value": 0.056,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1977\",\"5.6\""
+   },
+   {
+    "year": 1978,
+    "value": 0.055,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1978\",\"5.5\""
+   },
+   {
+    "year": 1979,
+    "value": 0.054,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1979\",\"5.4\""
+   },
+   {
+    "year": 1980,
+    "value": 0.068,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1980\",\"6.8\""
+   },
+   {
+    "year": 1981,
+    "value": 0.096,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1981\",\"9.6\""
+   },
+   {
+    "year": 1982,
+    "value": 0.107,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1982\",\"10.7\""
+   },
+   {
+    "year": 1983,
+    "value": 0.115,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1983\",\"11.5\""
+   },
+   {
+    "year": 1984,
+    "value": 0.118,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1984\",\"11.8\""
+   },
+   {
+    "year": 1985,
+    "value": 0.114,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1985\",\"11.4\""
+   },
+   {
+    "year": 1986,
+    "value": 0.113,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1986\",\"11.3\""
+   },
+   {
+    "year": 1987,
+    "value": 0.104,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1987\",\"10.4\""
+   },
+   {
+    "year": 1988,
+    "value": 0.086,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1988\",\"8.6\""
+   },
+   {
+    "year": 1989,
+    "value": 0.072,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1989\",\"7.2\""
+   },
+   {
+    "year": 1990,
+    "value": 0.071,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1990\",\"7.1\""
+   },
+   {
+    "year": 1991,
+    "value": 0.089,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1991\",\"8.9\""
+   },
+   {
+    "year": 1992,
+    "value": 0.099,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1992\",\"9.9\""
+   },
+   {
+    "year": 1993,
+    "value": 0.104,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1993\",\"10.4\""
+   },
+   {
+    "year": 1994,
+    "value": 0.095,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1994\",\"9.5\""
+   },
+   {
+    "year": 1995,
+    "value": 0.086,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1995\",\"8.6\""
+   },
+   {
+    "year": 1996,
+    "value": 0.081,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1996\",\"8.1\""
+   },
+   {
+    "year": 1997,
+    "value": 0.069,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1997\",\"6.9\""
+   },
+   {
+    "year": 1998,
+    "value": 0.062,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1998\",\"6.2\""
+   },
+   {
+    "year": 1999,
+    "value": 0.06,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"1999\",\"6.0\""
+   },
+   {
+    "year": 2000,
+    "value": 0.054,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2000\",\"5.4\""
+   },
+   {
+    "year": 2001,
+    "value": 0.051,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2001\",\"5.1\""
+   },
+   {
+    "year": 2002,
+    "value": 0.052,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2002\",\"5.2\""
+   },
+   {
+    "year": 2003,
+    "value": 0.05,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2003\",\"5.0\""
+   },
+   {
+    "year": 2004,
+    "value": 0.048,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2004\",\"4.8\""
+   },
+   {
+    "year": 2005,
+    "value": 0.048,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2005\",\"4.8\""
+   },
+   {
+    "year": 2006,
+    "value": 0.054,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2006\",\"5.4\""
+   },
+   {
+    "year": 2007,
+    "value": 0.053,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2007\",\"5.3\""
+   },
+   {
+    "year": 2008,
+    "value": 0.057,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2008\",\"5.7\""
+   },
+   {
+    "year": 2009,
+    "value": 0.076,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2009\",\"7.6\""
+   },
+   {
+    "year": 2010,
+    "value": 0.079,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2010\",\"7.9\""
+   },
+   {
+    "year": 2011,
+    "value": 0.081,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2011\",\"8.1\""
+   },
+   {
+    "year": 2012,
+    "value": 0.079,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2012\",\"7.9\""
+   },
+   {
+    "year": 2013,
+    "value": 0.076,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2013\",\"7.6\""
+   },
+   {
+    "year": 2014,
+    "value": 0.062,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2014\",\"6.2\""
+   },
+   {
+    "year": 2015,
+    "value": 0.054,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2015\",\"5.4\""
+   },
+   {
+    "year": 2016,
+    "value": 0.049,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2016\",\"4.9\""
+   },
+   {
+    "year": 2017,
+    "value": 0.044,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2017\",\"4.4\""
+   },
+   {
+    "year": 2018,
+    "value": 0.041,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2018\",\"4.1\""
+   },
+   {
+    "year": 2019,
+    "value": 0.038,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2019\",\"3.8\""
+   },
+   {
+    "year": 2020,
+    "value": 0.046,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2020\",\"4.6\""
+   },
+   {
+    "year": 2021,
+    "value": 0.046,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2021\",\"4.6\""
+   },
+   {
+    "year": 2022,
+    "value": 0.038,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2022\",\"3.8\""
+   },
+   {
+    "year": 2023,
+    "value": 0.041,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2023\",\"4.1\""
+   },
+   {
+    "year": 2024,
+    "value": 0.043,
+    "concept": "LFS unemployment rate, aged 16 and over, seasonally adjusted, annual, UK",
+    "source_url": "https://www.ons.gov.uk/generator?format=csv&uri=/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
+    "source_title": "ONS time series MGSX (LMS), release 15-12-2026",
+    "quote": "\"2024\",\"4.3\""
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1982,
+    "value": 0.0692,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1982,6.92"
+   },
+   {
+    "year": 1983,
+    "value": 0.0688,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1983,6.88"
+   },
+   {
+    "year": 1984,
+    "value": 0.0715,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1984,7.15"
+   },
+   {
+    "year": 1985,
+    "value": 0.0731,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1985,7.31"
+   },
+   {
+    "year": 1986,
+    "value": 0.0743,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1986,7.43"
+   },
+   {
+    "year": 1987,
+    "value": 0.0765,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1987,7.65"
+   },
+   {
+    "year": 1988,
+    "value": 0.083,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1988,8.3"
+   },
+   {
+    "year": 1989,
+    "value": 0.0832,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1989,8.32"
+   },
+   {
+    "year": 1990,
+    "value": 0.091,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1990,9.1"
+   },
+   {
+    "year": 1991,
+    "value": 0.0954,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1991,9.54"
+   },
+   {
+    "year": 1992,
+    "value": 0.0924,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1992,9.24"
+   },
+   {
+    "year": 1993,
+    "value": 0.0972,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1993,9.72"
+   },
+   {
+    "year": 1994,
+    "value": 0.0996,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1994,9.96"
+   },
+   {
+    "year": 1995,
+    "value": 0.1012,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1995,10.12"
+   },
+   {
+    "year": 1996,
+    "value": 0.1159,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1996,11.59"
+   },
+   {
+    "year": 1997,
+    "value": 0.1208,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1997,12.08"
+   },
+   {
+    "year": 1998,
+    "value": 0.1298,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1998,12.98"
+   },
+   {
+    "year": 1999,
+    "value": 0.1215,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,1999,12.15"
+   },
+   {
+    "year": 2000,
+    "value": 0.1173,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2000,11.73"
+   },
+   {
+    "year": 2001,
+    "value": 0.1164,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2001,11.64"
+   },
+   {
+    "year": 2002,
+    "value": 0.12,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2002,12"
+   },
+   {
+    "year": 2003,
+    "value": 0.1314,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2003,13.14"
+   },
+   {
+    "year": 2004,
+    "value": 0.1297,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2004,12.97"
+   },
+   {
+    "year": 2005,
+    "value": 0.1428,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2005,14.28"
+   },
+   {
+    "year": 2006,
+    "value": 0.1467,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2006,14.67"
+   },
+   {
+    "year": 2007,
+    "value": 0.1469,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2007,14.69"
+   },
+   {
+    "year": 2008,
+    "value": 0.1407,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2008,14.07"
+   },
+   {
+    "year": 2009,
+    "value": 0.1427,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2009,14.27"
+   },
+   {
+    "year": 2010,
+    "value": 0.1229,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2010,12.29"
+   },
+   {
+    "year": 2011,
+    "value": 0.1317,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2011,13.17"
+   },
+   {
+    "year": 2012,
+    "value": 0.1276,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2012,12.76"
+   },
+   {
+    "year": 2015,
+    "value": 0.123,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2015,12.3"
+   },
+   {
+    "year": 2016,
+    "value": 0.1248,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2016,12.48"
+   },
+   {
+    "year": 2017,
+    "value": 0.1344,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2017,13.44"
+   },
+   {
+    "year": 2018,
+    "value": 0.1307,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2018,13.07"
+   },
+   {
+    "year": 2019,
+    "value": 0.127,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2019,12.7"
+   },
+   {
+    "year": 2021,
+    "value": 0.1291,
+    "concept": "Top 1% share of pretax national income (World Inequality Database)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data: income share of the richest 1% before tax (WID)",
+    "quote": "United Kingdom,GBR,2021,12.91"
+   }
+  ]
+ },
+ "notes": "Gini: both series come from one ONS table, so they cover the same people and incomes; it starts in 1977. Earlier disposable-income Ginis exist for 1961 onwards from another source (https://www.sussex.ac.uk/britishlivingstandards/documents/t09-gini-coefficient-and-inequal-ratios-4-equiv-household-income.pdf, for example 0.26 in 1961); they are left out so that concepts are not mixed. Financial years (from 1994/95 in the table, where so labelled) are filed under their first calendar year. ONS figures are rounded to 0.1 point. tax_gdp: the 2025 value is left out. cash_transfers_gdp: no 1960-1979 values in this database; 2023-2024 not published in the file used. unemployment: the ONS series starts in 1971. top1_income_share: the file used has no UK values before 1982 and none for 2013-2014.\nRemoved top1_income_share 2020 (0.127): the same file family shows the 2019 values repeated for 2020 in the top 0.1%, top 1%, top 10% and Gini series, so it looks carried forward, not measured.\nChanged the concept text of gini_disposable and gini_market (no values changed): ONS note 11 says the top-earner adjustment applies from 2001/02 onwards, so there is a method break between 2000/01 and 2001/02."
+}

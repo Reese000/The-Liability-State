@@ -1,0 +1,1874 @@
+{
+ "country": "Japan",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 1985,
+    "value": 0.304,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 1985 METH2011: 0.304"
+   },
+   {
+    "year": 1995,
+    "value": 0.323,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 1995 METH2011: 0.323"
+   },
+   {
+    "year": 2000,
+    "value": 0.337,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2000 METH2011: 0.337"
+   },
+   {
+    "year": 2003,
+    "value": 0.321,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2003 METH2011: 0.321"
+   },
+   {
+    "year": 2006,
+    "value": 0.329,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2006 METH2011: 0.329"
+   },
+   {
+    "year": 2009,
+    "value": 0.336,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2009 METH2011: 0.336"
+   },
+   {
+    "year": 2012,
+    "value": 0.33,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2012 METH2011: 0.33"
+   },
+   {
+    "year": 2015,
+    "value": 0.339,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2015 METH2011: 0.339"
+   },
+   {
+    "year": 2018,
+    "value": 0.334,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2018 METH2012: 0.334"
+   },
+   {
+    "year": 2021,
+    "value": 0.338,
+    "concept": "Gini of equivalised household disposable income, whole population, OECD IDD current definition, METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_DISP_GINI 2021 METH2012: 0.338"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 1985,
+    "value": 0.345,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 1985 METH2011: 0.345"
+   },
+   {
+    "year": 1995,
+    "value": 0.403,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 1995 METH2011: 0.403"
+   },
+   {
+    "year": 2000,
+    "value": 0.432,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2000 METH2011: 0.432"
+   },
+   {
+    "year": 2003,
+    "value": 0.443,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2003 METH2011: 0.443"
+   },
+   {
+    "year": 2006,
+    "value": 0.462,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2006 METH2011: 0.462"
+   },
+   {
+    "year": 2009,
+    "value": 0.488,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2009 METH2011: 0.488"
+   },
+   {
+    "year": 2012,
+    "value": 0.488,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2012 METH2011: 0.488"
+   },
+   {
+    "year": 2015,
+    "value": 0.504,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2015 METH2011: 0.504"
+   },
+   {
+    "year": 2018,
+    "value": 0.501,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2018 METH2012: 0.501"
+   },
+   {
+    "year": 2021,
+    "value": 0.513,
+    "concept": "Gini of equivalised household market income (before taxes and transfers), whole population, OECD IDD current definition, METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/JPN.A.INC_DISP_GINI+INC_MRKT_GINI......?format=csvfile",
+    "source_title": "OECD Income Distribution Database, Japan",
+    "quote": "INC_MRKT_GINI 2021 METH2012: 0.513"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1965,
+    "value": 0.172638,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1965: 17.263834"
+   },
+   {
+    "year": 1966,
+    "value": 0.167318,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1966: 16.731788"
+   },
+   {
+    "year": 1967,
+    "value": 0.17195,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1967: 17.194996"
+   },
+   {
+    "year": 1968,
+    "value": 0.174252,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1968: 17.42521"
+   },
+   {
+    "year": 1969,
+    "value": 0.177391,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1969: 17.739131"
+   },
+   {
+    "year": 1970,
+    "value": 0.186088,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1970: 18.608818"
+   },
+   {
+    "year": 1971,
+    "value": 0.18889,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1971: 18.889037"
+   },
+   {
+    "year": 1972,
+    "value": 0.195119,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1972: 19.511917"
+   },
+   {
+    "year": 1973,
+    "value": 0.211577,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1973: 21.157701"
+   },
+   {
+    "year": 1974,
+    "value": 0.216913,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1974: 21.691312"
+   },
+   {
+    "year": 1975,
+    "value": 0.197816,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1975: 19.781577"
+   },
+   {
+    "year": 1976,
+    "value": 0.205753,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1976: 20.57527"
+   },
+   {
+    "year": 1977,
+    "value": 0.211066,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1977: 21.106598"
+   },
+   {
+    "year": 1978,
+    "value": 0.226937,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1978: 22.693658"
+   },
+   {
+    "year": 1979,
+    "value": 0.230984,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1979: 23.098373"
+   },
+   {
+    "year": 1980,
+    "value": 0.240317,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1980: 24.031693"
+   },
+   {
+    "year": 1981,
+    "value": 0.246565,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1981: 24.656473"
+   },
+   {
+    "year": 1982,
+    "value": 0.251204,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1982: 25.120374"
+   },
+   {
+    "year": 1983,
+    "value": 0.255405,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1983: 25.540483"
+   },
+   {
+    "year": 1984,
+    "value": 0.25689,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1984: 25.689028"
+   },
+   {
+    "year": 1985,
+    "value": 0.259196,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1985: 25.919637"
+   },
+   {
+    "year": 1986,
+    "value": 0.268618,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1986: 26.861798"
+   },
+   {
+    "year": 1987,
+    "value": 0.277125,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1987: 27.712492"
+   },
+   {
+    "year": 1988,
+    "value": 0.281621,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1988: 28.162101"
+   },
+   {
+    "year": 1989,
+    "value": 0.284316,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1989: 28.431592"
+   },
+   {
+    "year": 1990,
+    "value": 0.276902,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1990: 27.690182"
+   },
+   {
+    "year": 1991,
+    "value": 0.27356,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1991: 27.355992"
+   },
+   {
+    "year": 1992,
+    "value": 0.25858,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1992: 25.857992"
+   },
+   {
+    "year": 1993,
+    "value": 0.258438,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1993: 25.843828"
+   },
+   {
+    "year": 1994,
+    "value": 0.250013,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1994: 25.001284"
+   },
+   {
+    "year": 1995,
+    "value": 0.254012,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1995: 25.401185"
+   },
+   {
+    "year": 1996,
+    "value": 0.253425,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1996: 25.342517"
+   },
+   {
+    "year": 1997,
+    "value": 0.257355,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1997: 25.735515"
+   },
+   {
+    "year": 1998,
+    "value": 0.252589,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1998: 25.25886"
+   },
+   {
+    "year": 1999,
+    "value": 0.248025,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 1999: 24.802498"
+   },
+   {
+    "year": 2000,
+    "value": 0.253408,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2000: 25.340807"
+   },
+   {
+    "year": 2001,
+    "value": 0.255336,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2001: 25.533598"
+   },
+   {
+    "year": 2002,
+    "value": 0.24504,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2002: 24.503965"
+   },
+   {
+    "year": 2003,
+    "value": 0.241357,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2003: 24.135708"
+   },
+   {
+    "year": 2004,
+    "value": 0.247597,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2004: 24.75969"
+   },
+   {
+    "year": 2005,
+    "value": 0.258269,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2005: 25.826924"
+   },
+   {
+    "year": 2006,
+    "value": 0.266176,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2006: 26.617589"
+   },
+   {
+    "year": 2007,
+    "value": 0.271591,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2007: 27.159121"
+   },
+   {
+    "year": 2008,
+    "value": 0.270491,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2008: 27.049112"
+   },
+   {
+    "year": 2009,
+    "value": 0.256862,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2009: 25.686228"
+   },
+   {
+    "year": 2010,
+    "value": 0.262411,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2010: 26.241053"
+   },
+   {
+    "year": 2011,
+    "value": 0.271317,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2011: 27.131728"
+   },
+   {
+    "year": 2012,
+    "value": 0.27952,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2012: 27.951971"
+   },
+   {
+    "year": 2013,
+    "value": 0.28557,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2013: 28.556958"
+   },
+   {
+    "year": 2014,
+    "value": 0.299732,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2014: 29.973182"
+   },
+   {
+    "year": 2015,
+    "value": 0.302422,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2015: 30.242208"
+   },
+   {
+    "year": 2016,
+    "value": 0.302792,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2016: 30.279212"
+   },
+   {
+    "year": 2017,
+    "value": 0.309163,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2017: 30.916262"
+   },
+   {
+    "year": 2018,
+    "value": 0.315484,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2018: 31.548441"
+   },
+   {
+    "year": 2019,
+    "value": 0.315068,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2019: 31.506777"
+   },
+   {
+    "year": 2020,
+    "value": 0.329088,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2020: 32.908842"
+   },
+   {
+    "year": 2021,
+    "value": 0.338825,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2021: 33.882545"
+   },
+   {
+    "year": 2022,
+    "value": 0.344409,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,1.1/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Revenue Statistics, Japan",
+    "quote": "TOTALTAX PT_B1GQ 2022: 34.440871"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1980,
+    "value": 0.04915,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1980: 4.915"
+   },
+   {
+    "year": 1981,
+    "value": 0.05271,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1981: 5.271"
+   },
+   {
+    "year": 1982,
+    "value": 0.05531,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1982: 5.531"
+   },
+   {
+    "year": 1983,
+    "value": 0.05646,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1983: 5.646"
+   },
+   {
+    "year": 1984,
+    "value": 0.05655,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1984: 5.655"
+   },
+   {
+    "year": 1985,
+    "value": 0.05674,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1985: 5.674"
+   },
+   {
+    "year": 1986,
+    "value": 0.05934,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1986: 5.934"
+   },
+   {
+    "year": 1987,
+    "value": 0.05943,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1987: 5.943"
+   },
+   {
+    "year": 1988,
+    "value": 0.05744,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1988: 5.744"
+   },
+   {
+    "year": 1989,
+    "value": 0.0566,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1989: 5.66"
+   },
+   {
+    "year": 1990,
+    "value": 0.05572,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1990: 5.572"
+   },
+   {
+    "year": 1991,
+    "value": 0.05601,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1991: 5.601"
+   },
+   {
+    "year": 1992,
+    "value": 0.05899,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1992: 5.899"
+   },
+   {
+    "year": 1993,
+    "value": 0.06239,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1993: 6.239"
+   },
+   {
+    "year": 1994,
+    "value": 0.0655,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1994: 6.55"
+   },
+   {
+    "year": 1995,
+    "value": 0.06887,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1995: 6.887"
+   },
+   {
+    "year": 1996,
+    "value": 0.06966,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1996: 6.966"
+   },
+   {
+    "year": 1997,
+    "value": 0.07184,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1997: 7.184"
+   },
+   {
+    "year": 1998,
+    "value": 0.07682,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1998: 7.682"
+   },
+   {
+    "year": 1999,
+    "value": 0.07998,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 1999: 7.998"
+   },
+   {
+    "year": 2000,
+    "value": 0.08142,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2000: 8.142"
+   },
+   {
+    "year": 2001,
+    "value": 0.08491,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2001: 8.491"
+   },
+   {
+    "year": 2002,
+    "value": 0.08796,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2002: 8.796"
+   },
+   {
+    "year": 2003,
+    "value": 0.08878,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2003: 8.878"
+   },
+   {
+    "year": 2004,
+    "value": 0.08996,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2004: 8.996"
+   },
+   {
+    "year": 2005,
+    "value": 0.09151,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2005: 9.151"
+   },
+   {
+    "year": 2006,
+    "value": 0.093,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2006: 9.3"
+   },
+   {
+    "year": 2007,
+    "value": 0.09499,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2007: 9.499"
+   },
+   {
+    "year": 2008,
+    "value": 0.10053,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2008: 10.053"
+   },
+   {
+    "year": 2009,
+    "value": 0.11072,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2009: 11.072"
+   },
+   {
+    "year": 2010,
+    "value": 0.11306,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2010: 11.306"
+   },
+   {
+    "year": 2011,
+    "value": 0.11503,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2011: 11.503"
+   },
+   {
+    "year": 2012,
+    "value": 0.11499,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2012: 11.499"
+   },
+   {
+    "year": 2013,
+    "value": 0.11384,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2013: 11.384"
+   },
+   {
+    "year": 2014,
+    "value": 0.11133,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2014: 11.133"
+   },
+   {
+    "year": 2015,
+    "value": 0.10968,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2015: 10.968"
+   },
+   {
+    "year": 2016,
+    "value": 0.10959,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2016: 10.959"
+   },
+   {
+    "year": 2017,
+    "value": 0.1089,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2017: 10.89"
+   },
+   {
+    "year": 2018,
+    "value": 0.10875,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2018: 10.875"
+   },
+   {
+    "year": 2019,
+    "value": 0.11037,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2019: 11.037"
+   },
+   {
+    "year": 2020,
+    "value": 0.115,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2020: 11.5"
+   },
+   {
+    "year": 2021,
+    "value": 0.11739,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2021: 11.739"
+   },
+   {
+    "year": 2022,
+    "value": 0.11212,
+    "concept": "Public social cash benefits (incl. public pensions), share of GDP; excludes benefits in kind",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/JPN.......?startPeriod=1960&format=csvfile",
+    "source_title": "OECD Social Expenditure Database (SOCX), Japan",
+    "quote": "ES10 C _T PT_B1GQ 2022: 11.212"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1960,
+    "value": 0.017,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1960 unemployment rate (percent), both sexes: 1.7"
+   },
+   {
+    "year": 1961,
+    "value": 0.014,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1961 unemployment rate (percent), both sexes: 1.4"
+   },
+   {
+    "year": 1962,
+    "value": 0.013,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1962 unemployment rate (percent), both sexes: 1.3"
+   },
+   {
+    "year": 1963,
+    "value": 0.013,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1963 unemployment rate (percent), both sexes: 1.3"
+   },
+   {
+    "year": 1964,
+    "value": 0.011,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1964 unemployment rate (percent), both sexes: 1.1"
+   },
+   {
+    "year": 1965,
+    "value": 0.012,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1965 unemployment rate (percent), both sexes: 1.2"
+   },
+   {
+    "year": 1966,
+    "value": 0.013,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1966 unemployment rate (percent), both sexes: 1.3"
+   },
+   {
+    "year": 1967,
+    "value": 0.013,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1967 unemployment rate (percent), both sexes: 1.3"
+   },
+   {
+    "year": 1968,
+    "value": 0.012,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1968 unemployment rate (percent), both sexes: 1.2"
+   },
+   {
+    "year": 1969,
+    "value": 0.011,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1969 unemployment rate (percent), both sexes: 1.1"
+   },
+   {
+    "year": 1970,
+    "value": 0.011,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1970 unemployment rate (percent), both sexes: 1.1"
+   },
+   {
+    "year": 1971,
+    "value": 0.012,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1971 unemployment rate (percent), both sexes: 1.2"
+   },
+   {
+    "year": 1972,
+    "value": 0.014,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey; excludes Okinawa",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1972 unemployment rate (percent), both sexes: 1.4"
+   },
+   {
+    "year": 1973,
+    "value": 0.013,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1973 unemployment rate (percent), both sexes: 1.3"
+   },
+   {
+    "year": 1974,
+    "value": 0.014,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1974 unemployment rate (percent), both sexes: 1.4"
+   },
+   {
+    "year": 1975,
+    "value": 0.019,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1975 unemployment rate (percent), both sexes: 1.9"
+   },
+   {
+    "year": 1976,
+    "value": 0.02,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1976 unemployment rate (percent), both sexes: 2"
+   },
+   {
+    "year": 1977,
+    "value": 0.02,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1977 unemployment rate (percent), both sexes: 2"
+   },
+   {
+    "year": 1978,
+    "value": 0.022,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1978 unemployment rate (percent), both sexes: 2.2"
+   },
+   {
+    "year": 1979,
+    "value": 0.021,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1979 unemployment rate (percent), both sexes: 2.1"
+   },
+   {
+    "year": 1980,
+    "value": 0.02,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1980 unemployment rate (percent), both sexes: 2"
+   },
+   {
+    "year": 1981,
+    "value": 0.022,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1981 unemployment rate (percent), both sexes: 2.2"
+   },
+   {
+    "year": 1982,
+    "value": 0.024,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1982 unemployment rate (percent), both sexes: 2.4"
+   },
+   {
+    "year": 1983,
+    "value": 0.026,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1983 unemployment rate (percent), both sexes: 2.6"
+   },
+   {
+    "year": 1984,
+    "value": 0.027,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1984 unemployment rate (percent), both sexes: 2.7"
+   },
+   {
+    "year": 1985,
+    "value": 0.026,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1985 unemployment rate (percent), both sexes: 2.6"
+   },
+   {
+    "year": 1986,
+    "value": 0.028,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1986 unemployment rate (percent), both sexes: 2.8"
+   },
+   {
+    "year": 1987,
+    "value": 0.028,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1987 unemployment rate (percent), both sexes: 2.8"
+   },
+   {
+    "year": 1988,
+    "value": 0.025,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1988 unemployment rate (percent), both sexes: 2.5"
+   },
+   {
+    "year": 1989,
+    "value": 0.023,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1989 unemployment rate (percent), both sexes: 2.3"
+   },
+   {
+    "year": 1990,
+    "value": 0.021,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1990 unemployment rate (percent), both sexes: 2.1"
+   },
+   {
+    "year": 1991,
+    "value": 0.021,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1991 unemployment rate (percent), both sexes: 2.1"
+   },
+   {
+    "year": 1992,
+    "value": 0.022,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1992 unemployment rate (percent), both sexes: 2.2"
+   },
+   {
+    "year": 1993,
+    "value": 0.025,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1993 unemployment rate (percent), both sexes: 2.5"
+   },
+   {
+    "year": 1994,
+    "value": 0.029,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1994 unemployment rate (percent), both sexes: 2.9"
+   },
+   {
+    "year": 1995,
+    "value": 0.032,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1995 unemployment rate (percent), both sexes: 3.2"
+   },
+   {
+    "year": 1996,
+    "value": 0.034,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1996 unemployment rate (percent), both sexes: 3.4"
+   },
+   {
+    "year": 1997,
+    "value": 0.034,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1997 unemployment rate (percent), both sexes: 3.4"
+   },
+   {
+    "year": 1998,
+    "value": 0.041,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1998 unemployment rate (percent), both sexes: 4.1"
+   },
+   {
+    "year": 1999,
+    "value": 0.047,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "1999 unemployment rate (percent), both sexes: 4.7"
+   },
+   {
+    "year": 2000,
+    "value": 0.047,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2000 unemployment rate (percent), both sexes: 4.7"
+   },
+   {
+    "year": 2001,
+    "value": 0.05,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2001 unemployment rate (percent), both sexes: 5"
+   },
+   {
+    "year": 2002,
+    "value": 0.054,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2002 unemployment rate (percent), both sexes: 5.4"
+   },
+   {
+    "year": 2003,
+    "value": 0.053,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2003 unemployment rate (percent), both sexes: 5.3"
+   },
+   {
+    "year": 2004,
+    "value": 0.047,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2004 unemployment rate (percent), both sexes: 4.7"
+   },
+   {
+    "year": 2005,
+    "value": 0.044,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2005 unemployment rate (percent), both sexes: 4.4"
+   },
+   {
+    "year": 2006,
+    "value": 0.041,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2006 unemployment rate (percent), both sexes: 4.1"
+   },
+   {
+    "year": 2007,
+    "value": 0.039,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2007 unemployment rate (percent), both sexes: 3.9"
+   },
+   {
+    "year": 2008,
+    "value": 0.04,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2008 unemployment rate (percent), both sexes: 4"
+   },
+   {
+    "year": 2009,
+    "value": 0.051,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2009 unemployment rate (percent), both sexes: 5.1"
+   },
+   {
+    "year": 2010,
+    "value": 0.051,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2010 unemployment rate (percent), both sexes: 5.1"
+   },
+   {
+    "year": 2011,
+    "value": 0.046,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2011 unemployment rate (percent), both sexes: 4.6"
+   },
+   {
+    "year": 2012,
+    "value": 0.043,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2012 unemployment rate (percent), both sexes: 4.3"
+   },
+   {
+    "year": 2013,
+    "value": 0.04,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2013 unemployment rate (percent), both sexes: 4"
+   },
+   {
+    "year": 2014,
+    "value": 0.036,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2014 unemployment rate (percent), both sexes: 3.6"
+   },
+   {
+    "year": 2015,
+    "value": 0.034,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2015 unemployment rate (percent), both sexes: 3.4"
+   },
+   {
+    "year": 2016,
+    "value": 0.031,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2016 unemployment rate (percent), both sexes: 3.1"
+   },
+   {
+    "year": 2017,
+    "value": 0.028,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2017 unemployment rate (percent), both sexes: 2.8"
+   },
+   {
+    "year": 2018,
+    "value": 0.024,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2018 unemployment rate (percent), both sexes: 2.4"
+   },
+   {
+    "year": 2019,
+    "value": 0.024,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2019 unemployment rate (percent), both sexes: 2.4"
+   },
+   {
+    "year": 2020,
+    "value": 0.028,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2020 unemployment rate (percent), both sexes: 2.8"
+   },
+   {
+    "year": 2021,
+    "value": 0.028,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2021 unemployment rate (percent), both sexes: 2.8"
+   },
+   {
+    "year": 2022,
+    "value": 0.026,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2022 unemployment rate (percent), both sexes: 2.6"
+   },
+   {
+    "year": 2023,
+    "value": 0.026,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2023 unemployment rate (percent), both sexes: 2.6"
+   },
+   {
+    "year": 2024,
+    "value": 0.025,
+    "concept": "Unemployment rate, both sexes, age 15+, annual average, Labour Force Survey",
+    "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000001082681&fileKind=0",
+    "source_title": "Statistics Bureau of Japan, Labour Force Survey, historical data 2",
+    "quote": "2024 unemployment rate (percent), both sexes: 2.5"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1960,
+    "value": 0.0817,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1960 20.75 8.17 5.51 2.22 0.58 12.57 2.66 3.29 1.64 0.58"
+   },
+   {
+    "year": 1961,
+    "value": 0.0844,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1961 20.68 8.44 5.79 2.31 0.60 12.24 2.65 3.49 1.71 0.60"
+   },
+   {
+    "year": 1962,
+    "value": 0.0868,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1962 21.19 8.68 5.91 2.35 0.61 12.51 2.77 3.57 1.74 0.61"
+   },
+   {
+    "year": 1963,
+    "value": 0.085,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1963 21.03 8.50 5.74 2.31 0.60 12.53 2.76 3.43 1.71 0.60"
+   },
+   {
+    "year": 1964,
+    "value": 0.0833,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1964 20.62 8.33 5.59 2.18 0.56 12.29 2.74 3.41 1.61 0.56"
+   },
+   {
+    "year": 1965,
+    "value": 0.0791,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1965 20.04 7.91 5.26 2.04 0.52 12.13 2.65 3.22 1.51 0.52"
+   },
+   {
+    "year": 1966,
+    "value": 0.0762,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1966 19.47 7.62 5.07 1.94 0.49 11.85 2.55 3.13 1.45 0.49"
+   },
+   {
+    "year": 1967,
+    "value": 0.0763,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1967 19.86 7.63 5.11 1.96 0.49 12.23 2.53 3.14 1.48 0.49"
+   },
+   {
+    "year": 1968,
+    "value": 0.0756,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1968 19.45 7.56 5.05 1.91 0.46 11.89 2.51 3.13 1.45 0.46"
+   },
+   {
+    "year": 1969,
+    "value": 0.0801,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1969 20.38 8.01 5.27 1.91 0.47 12.37 2.73 3.36 1.45 0.47"
+   },
+   {
+    "year": 1970,
+    "value": 0.0819,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1970 21.13 8.19 5.50 2.05 0.57 12.94 2.69 3.46 1.48 0.57"
+   },
+   {
+    "year": 1971,
+    "value": 0.0842,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1971 21.67 8.42 5.49 1.94 0.63 13.25 2.93 3.55 1.31 0.63"
+   },
+   {
+    "year": 1972,
+    "value": 0.081,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1972 21.49 8.10 5.14 1.60 0.44 13.39 2.96 3.54 1.16 0.44"
+   },
+   {
+    "year": 1973,
+    "value": 0.0762,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1973 21.01 7.62 5.02 2.18 0.86 13.40 2.59 2.84 1.32 0.86"
+   },
+   {
+    "year": 1974,
+    "value": 0.072,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1974 19.93 7.20 4.61 1.78 0.57 12.73 2.60 2.83 1.21 0.57"
+   },
+   {
+    "year": 1975,
+    "value": 0.0708,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1975 19.58 7.08 4.60 1.77 0.61 12.50 2.48 2.84 1.16 0.61"
+   },
+   {
+    "year": 1976,
+    "value": 0.0681,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1976 19.52 6.81 4.28 1.51 0.34 12.71 2.52 2.78 1.16 0.34"
+   },
+   {
+    "year": 1977,
+    "value": 0.0677,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1977 19.45 6.77 4.26 1.48 0.34 12.68 2.51 2.78 1.14 0.34"
+   },
+   {
+    "year": 1978,
+    "value": 0.0696,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1978 19.74 6.96 4.39 1.52 0.35 12.78 2.57 2.86 1.18 0.35"
+   },
+   {
+    "year": 1979,
+    "value": 0.0725,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1979 20.23 7.25 4.68 1.65 0.38 12.98 2.57 3.03 1.28 0.38"
+   },
+   {
+    "year": 1980,
+    "value": 0.0716,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1980 20.10 7.16 4.65 1.65 0.38 12.94 2.51 2.99 1.28 0.38"
+   },
+   {
+    "year": 1981,
+    "value": 0.0711,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1981 20.07 7.11 4.61 1.59 0.36 12.97 2.50 3.02 1.24 0.36"
+   },
+   {
+    "year": 1982,
+    "value": 0.0702,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1982 19.99 7.02 4.60 1.62 0.40 12.96 2.42 2.98 1.23 0.40"
+   },
+   {
+    "year": 1983,
+    "value": 0.0694,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1983 20.03 6.94 4.46 1.50 0.34 13.08 2.48 2.96 1.16 0.34"
+   },
+   {
+    "year": 1984,
+    "value": 0.0695,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1984 20.09 6.95 4.48 1.49 0.35 13.14 2.48 2.98 1.15 0.35"
+   },
+   {
+    "year": 1985,
+    "value": 0.0703,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1985 20.25 7.03 4.50 1.50 0.35 13.22 2.53 3.01 1.14 0.35"
+   },
+   {
+    "year": 1986,
+    "value": 0.0721,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1986 20.60 7.21 4.59 1.54 0.40 13.39 2.62 3.05 1.14 0.40"
+   },
+   {
+    "year": 1987,
+    "value": 0.0766,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1987 21.42 7.66 4.88 1.65 0.51 13.75 2.78 3.23 1.14 0.51"
+   },
+   {
+    "year": 1988,
+    "value": 0.0763,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1988 21.52 7.63 4.79 1.62 0.53 13.89 2.84 3.17 1.09 0.53"
+   },
+   {
+    "year": 1989,
+    "value": 0.079,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1989 21.70 7.90 5.07 1.83 0.72 13.80 2.84 3.23 1.11 0.72"
+   },
+   {
+    "year": 1990,
+    "value": 0.0805,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1990 21.78 8.05 5.22 2.04 0.86 13.73 2.83 3.18 1.18 0.86"
+   },
+   {
+    "year": 1991,
+    "value": 0.0754,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1991 21.16 7.54 4.84 1.81 0.73 13.62 2.70 3.03 1.08 0.73"
+   },
+   {
+    "year": 1992,
+    "value": 0.0712,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1992 20.58 7.12 4.60 1.65 0.50 13.46 2.52 2.96 1.15 0.50"
+   },
+   {
+    "year": 1993,
+    "value": 0.0715,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1993 20.72 7.15 4.61 1.62 0.49 13.57 2.54 2.99 1.13 0.49"
+   },
+   {
+    "year": 1994,
+    "value": 0.0707,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1994 20.93 7.07 4.50 1.62 0.49 13.87 2.57 2.88 1.13 0.49"
+   },
+   {
+    "year": 1995,
+    "value": 0.073,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1995 21.47 7.30 4.68 1.64 0.47 14.17 2.62 3.03 1.17 0.47"
+   },
+   {
+    "year": 1996,
+    "value": 0.0736,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1996 21.61 7.36 4.71 1.69 0.50 14.25 2.66 3.01 1.20 0.50"
+   },
+   {
+    "year": 1997,
+    "value": 0.0732,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1997 21.72 7.32 4.66 1.69 0.45 14.41 2.66 2.97 1.24 0.45"
+   },
+   {
+    "year": 1998,
+    "value": 0.0759,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1998 22.30 7.59 4.85 1.74 0.45 14.72 2.74 3.11 1.29 0.45"
+   },
+   {
+    "year": 1999,
+    "value": 0.0776,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "1999 22.77 7.76 4.93 1.77 0.47 15.01 2.83 3.16 1.30 0.47"
+   },
+   {
+    "year": 2000,
+    "value": 0.0822,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "2000 23.52 8.22 5.32 2.04 0.57 15.30 2.90 3.28 1.47 0.57"
+   },
+   {
+    "year": 2001,
+    "value": 0.0849,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "2001 24.16 8.49 5.55 2.14 0.60 15.67 2.93 3.41 1.54 0.60"
+   },
+   {
+    "year": 2002,
+    "value": 0.0865,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "2002 24.60 8.65 5.64 2.16 0.58 15.95 3.01 3.48 1.57 0.58"
+   },
+   {
+    "year": 2003,
+    "value": 0.0875,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "2003 24.96 8.75 5.70 2.16 0.60 16.21 3.05 3.53 1.57 0.60"
+   },
+   {
+    "year": 2004,
+    "value": 0.0904,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "2004 25.29 9.04 5.92 2.32 0.69 16.25 3.12 3.60 1.63 0.69"
+   },
+   {
+    "year": 2005,
+    "value": 0.092,
+    "concept": "Top 1% share of fiscal income (tax statistics), excl. capital gains, adults 20+; not the WID pre-tax national income series",
+    "source_url": "https://wid.world/www-site/uploads/2016/06/Moriguchi_Saez_Chapter3_2010.pdf",
+    "source_title": "Moriguchi and Saez, The evolution of income concentration in Japan, 1886-2005, Table 3A.2",
+    "quote": "2005 25.33 9.20 6.07 2.40 0.80 16.13 3.14 3.67 1.60 0.80"
+   }
+  ]
+ },
+ "notes": "gini: OECD IDD only; 1985-2015 use METH2011, 2018 and 2021 use METH2012 (2018 overlap: disposable 0.334 in both; market 0.499 old, 0.501 new). No pre-1985 Gini in this series; older estimates use other concepts and are not spliced. The Ministry of Health Income Redistribution Survey is a longer but different source. tax_gdp starts 1965; cash_transfers_gdp starts 1980. top1 ends 2005 and is fiscal income. unemployment before 1973 excludes Okinawa; 1953-1977 are official linked figures."
+}

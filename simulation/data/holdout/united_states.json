@@ -1,0 +1,2786 @@
+{
+ "country": "United States",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 1963,
+    "value": 0.329248,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1963: After tax = 0.32924846"
+   },
+   {
+    "year": 1964,
+    "value": 0.333927,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1964: After tax = 0.3339265"
+   },
+   {
+    "year": 1965,
+    "value": 0.330527,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1965: After tax = 0.33052742"
+   },
+   {
+    "year": 1966,
+    "value": 0.327519,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1966: After tax = 0.32751852"
+   },
+   {
+    "year": 1967,
+    "value": 0.325055,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1967: After tax = 0.3250547"
+   },
+   {
+    "year": 1968,
+    "value": 0.318334,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1968: After tax = 0.31833425"
+   },
+   {
+    "year": 1969,
+    "value": 0.316216,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1969: After tax = 0.31621566"
+   },
+   {
+    "year": 1970,
+    "value": 0.323789,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1970: After tax = 0.32378906"
+   },
+   {
+    "year": 1971,
+    "value": 0.328534,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1971: After tax = 0.32853422"
+   },
+   {
+    "year": 1972,
+    "value": 0.327712,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1972: After tax = 0.32771203"
+   },
+   {
+    "year": 1973,
+    "value": 0.322299,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1973: After tax = 0.32229897"
+   },
+   {
+    "year": 1974,
+    "value": 0.317831,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1974: After tax = 0.31783098"
+   },
+   {
+    "year": 1975,
+    "value": 0.318698,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1975: After tax = 0.31869796"
+   },
+   {
+    "year": 1976,
+    "value": 0.318227,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1976: After tax = 0.31822723"
+   },
+   {
+    "year": 1977,
+    "value": 0.316105,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1977: After tax = 0.31610453"
+   },
+   {
+    "year": 1978,
+    "value": 0.310285,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1978: After tax = 0.31028518"
+   },
+   {
+    "year": 1979,
+    "value": 0.3126,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1979: After tax = 0.31260028"
+   },
+   {
+    "year": 1980,
+    "value": 0.310469,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1980: After tax = 0.3104688"
+   },
+   {
+    "year": 1981,
+    "value": 0.316384,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1981: After tax = 0.3163838"
+   },
+   {
+    "year": 1982,
+    "value": 0.329461,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1982: After tax = 0.32946143"
+   },
+   {
+    "year": 1983,
+    "value": 0.33663,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1983: After tax = 0.33662972"
+   },
+   {
+    "year": 1984,
+    "value": 0.337883,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1984: After tax = 0.33788282"
+   },
+   {
+    "year": 1985,
+    "value": 0.341316,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1985: After tax = 0.3413163"
+   },
+   {
+    "year": 1986,
+    "value": 0.342161,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1986: After tax = 0.34216058"
+   },
+   {
+    "year": 1987,
+    "value": 0.339251,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1987: After tax = 0.3392513"
+   },
+   {
+    "year": 1988,
+    "value": 0.343541,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1988: After tax = 0.3435406"
+   },
+   {
+    "year": 1989,
+    "value": 0.347287,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1989: After tax = 0.34728727"
+   },
+   {
+    "year": 1990,
+    "value": 0.34523,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1990: After tax = 0.34522954"
+   },
+   {
+    "year": 1991,
+    "value": 0.344788,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1991: After tax = 0.34478763"
+   },
+   {
+    "year": 1992,
+    "value": 0.350608,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1992: After tax = 0.3506084"
+   },
+   {
+    "year": 1993,
+    "value": 0.372949,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1993: After tax = 0.37294948"
+   },
+   {
+    "year": 1994,
+    "value": 0.369036,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1994: After tax = 0.36903572"
+   },
+   {
+    "year": 1995,
+    "value": 0.36519,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1995: After tax = 0.36518994"
+   },
+   {
+    "year": 1996,
+    "value": 0.368028,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1996: After tax = 0.36802804"
+   },
+   {
+    "year": 1997,
+    "value": 0.372197,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1997: After tax = 0.37219736"
+   },
+   {
+    "year": 1998,
+    "value": 0.366763,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1998: After tax = 0.36676338"
+   },
+   {
+    "year": 1999,
+    "value": 0.366807,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1999: After tax = 0.36680663"
+   },
+   {
+    "year": 2000,
+    "value": 0.369674,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2000: After tax = 0.3696743"
+   },
+   {
+    "year": 2001,
+    "value": 0.374392,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2001: After tax = 0.37439248"
+   },
+   {
+    "year": 2002,
+    "value": 0.373212,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2002: After tax = 0.37321174"
+   },
+   {
+    "year": 2003,
+    "value": 0.379425,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2003: After tax = 0.37942544"
+   },
+   {
+    "year": 2004,
+    "value": 0.376519,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2004: After tax = 0.37651882"
+   },
+   {
+    "year": 2005,
+    "value": 0.385858,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2005: After tax = 0.38585797"
+   },
+   {
+    "year": 2006,
+    "value": 0.39174,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2006: After tax = 0.39173996"
+   },
+   {
+    "year": 2007,
+    "value": 0.382804,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2007: After tax = 0.38280368"
+   },
+   {
+    "year": 2008,
+    "value": 0.382716,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2008: After tax = 0.38271618"
+   },
+   {
+    "year": 2009,
+    "value": 0.377472,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2009: After tax = 0.37747183"
+   },
+   {
+    "year": 2010,
+    "value": 0.371463,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2010: After tax = 0.37146288"
+   },
+   {
+    "year": 2011,
+    "value": 0.382483,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2011: After tax = 0.38248253"
+   },
+   {
+    "year": 2012,
+    "value": 0.382967,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2012: After tax = 0.38296717"
+   },
+   {
+    "year": 2013,
+    "value": 0.380902,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2013: After tax = 0.38090244"
+   },
+   {
+    "year": 2014,
+    "value": 0.386312,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2014: After tax = 0.38631243"
+   },
+   {
+    "year": 2015,
+    "value": 0.383357,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2015: After tax = 0.38335663"
+   },
+   {
+    "year": 2016,
+    "value": 0.384641,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2016: After tax = 0.38464108"
+   },
+   {
+    "year": 2017,
+    "value": 0.385378,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2017: After tax = 0.38537842"
+   },
+   {
+    "year": 2018,
+    "value": 0.391108,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2018: After tax = 0.391108"
+   },
+   {
+    "year": 2019,
+    "value": 0.393874,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2019: After tax = 0.39387378"
+   },
+   {
+    "year": 2020,
+    "value": 0.375758,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2020: After tax = 0.3757584"
+   },
+   {
+    "year": 2021,
+    "value": 0.371103,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2021: After tax = 0.37110254"
+   },
+   {
+    "year": 2022,
+    "value": 0.393409,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2022: After tax = 0.39340857"
+   },
+   {
+    "year": 2023,
+    "value": 0.392374,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2023: After tax = 0.39237365"
+   },
+   {
+    "year": 2024,
+    "value": 0.394337,
+    "concept": "Gini of household disposable income (after taxes and cash benefits), equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2024: After tax = 0.3943369"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 1970,
+    "value": 0.398798,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1970: Before tax = 0.39879784"
+   },
+   {
+    "year": 1972,
+    "value": 0.410013,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1972: Before tax = 0.41001284"
+   },
+   {
+    "year": 1973,
+    "value": 0.407689,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1973: Before tax = 0.40768868"
+   },
+   {
+    "year": 1974,
+    "value": 0.408602,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1974: Before tax = 0.40860152"
+   },
+   {
+    "year": 1975,
+    "value": 0.421575,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1975: Before tax = 0.4215754"
+   },
+   {
+    "year": 1976,
+    "value": 0.41878,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1976: Before tax = 0.4187797"
+   },
+   {
+    "year": 1977,
+    "value": 0.421959,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1977: Before tax = 0.42195877"
+   },
+   {
+    "year": 1978,
+    "value": 0.417258,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1978: Before tax = 0.4172576"
+   },
+   {
+    "year": 1979,
+    "value": 0.418917,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1979: Before tax = 0.41891742"
+   },
+   {
+    "year": 1980,
+    "value": 0.423642,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1980: Before tax = 0.42364198"
+   },
+   {
+    "year": 1981,
+    "value": 0.429335,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1981: Before tax = 0.4293349"
+   },
+   {
+    "year": 1982,
+    "value": 0.441726,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1982: Before tax = 0.44172585"
+   },
+   {
+    "year": 1983,
+    "value": 0.445575,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1983: Before tax = 0.44557524"
+   },
+   {
+    "year": 1984,
+    "value": 0.440062,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1984: Before tax = 0.4400621"
+   },
+   {
+    "year": 1985,
+    "value": 0.444877,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1985: Before tax = 0.44487703"
+   },
+   {
+    "year": 1986,
+    "value": 0.447419,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1986: Before tax = 0.4474186"
+   },
+   {
+    "year": 1987,
+    "value": 0.449145,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1987: Before tax = 0.44914526"
+   },
+   {
+    "year": 1988,
+    "value": 0.450691,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1988: Before tax = 0.4506911"
+   },
+   {
+    "year": 1989,
+    "value": 0.453993,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1989: Before tax = 0.45399272"
+   },
+   {
+    "year": 1990,
+    "value": 0.452506,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1990: Before tax = 0.45250615"
+   },
+   {
+    "year": 1991,
+    "value": 0.456304,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1991: Before tax = 0.45630428"
+   },
+   {
+    "year": 1992,
+    "value": 0.463893,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1992: Before tax = 0.46389338"
+   },
+   {
+    "year": 1993,
+    "value": 0.488949,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1993: Before tax = 0.48894906"
+   },
+   {
+    "year": 1994,
+    "value": 0.486527,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1994: Before tax = 0.48652685"
+   },
+   {
+    "year": 1995,
+    "value": 0.481931,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1995: Before tax = 0.48193106"
+   },
+   {
+    "year": 1996,
+    "value": 0.483362,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1996: Before tax = 0.48336154"
+   },
+   {
+    "year": 1997,
+    "value": 0.485641,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1997: Before tax = 0.4856412"
+   },
+   {
+    "year": 1998,
+    "value": 0.479813,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1998: Before tax = 0.47981346"
+   },
+   {
+    "year": 1999,
+    "value": 0.48011,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "1999: Before tax = 0.48010984"
+   },
+   {
+    "year": 2000,
+    "value": 0.480254,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2000: Before tax = 0.48025402"
+   },
+   {
+    "year": 2001,
+    "value": 0.485532,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2001: Before tax = 0.4855316"
+   },
+   {
+    "year": 2002,
+    "value": 0.483887,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2002: Before tax = 0.48388666"
+   },
+   {
+    "year": 2003,
+    "value": 0.487392,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2003: Before tax = 0.48739174"
+   },
+   {
+    "year": 2004,
+    "value": 0.488236,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2004: Before tax = 0.48823562"
+   },
+   {
+    "year": 2005,
+    "value": 0.491222,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2005: Before tax = 0.4912216"
+   },
+   {
+    "year": 2006,
+    "value": 0.491215,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2006: Before tax = 0.4912153"
+   },
+   {
+    "year": 2007,
+    "value": 0.482986,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2007: Before tax = 0.4829857"
+   },
+   {
+    "year": 2008,
+    "value": 0.492215,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2008: Before tax = 0.49221516"
+   },
+   {
+    "year": 2009,
+    "value": 0.504352,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2009: Before tax = 0.5043523"
+   },
+   {
+    "year": 2010,
+    "value": 0.504703,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2010: Before tax = 0.5047029"
+   },
+   {
+    "year": 2011,
+    "value": 0.513417,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2011: Before tax = 0.5134166"
+   },
+   {
+    "year": 2012,
+    "value": 0.51181,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2012: Before tax = 0.51181024"
+   },
+   {
+    "year": 2013,
+    "value": 0.508123,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2013: Before tax = 0.50812256"
+   },
+   {
+    "year": 2014,
+    "value": 0.508461,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2014: Before tax = 0.50846124"
+   },
+   {
+    "year": 2015,
+    "value": 0.506886,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2015: Before tax = 0.50688636"
+   },
+   {
+    "year": 2016,
+    "value": 0.507266,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2016: Before tax = 0.50726646"
+   },
+   {
+    "year": 2017,
+    "value": 0.505984,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2017: Before tax = 0.50598377"
+   },
+   {
+    "year": 2018,
+    "value": 0.506438,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2018: Before tax = 0.50643814"
+   },
+   {
+    "year": 2019,
+    "value": 0.50523,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2019: Before tax = 0.50523"
+   },
+   {
+    "year": 2020,
+    "value": 0.52127,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2020: Before tax = 0.52127016"
+   },
+   {
+    "year": 2021,
+    "value": 0.517093,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2021: Before tax = 0.517093"
+   },
+   {
+    "year": 2022,
+    "value": 0.512435,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2022: Before tax = 0.5124353"
+   },
+   {
+    "year": 2023,
+    "value": 0.50658,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2023: Before tax = 0.50657976"
+   },
+   {
+    "year": 2024,
+    "value": 0.508718,
+    "concept": "Gini of household income before taxes and benefits, equivalized (square root scale); LIS",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-after-vs-before-tax-lis-scatter.csv?csvType=full",
+    "source_title": "Our World in Data, Gini after vs before tax (Luxembourg Income Study)",
+    "quote": "2024: Before tax = 0.5087179"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1965,
+    "value": 0.235561,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1965: S13 total tax revenue, % of GDP = 23.556100538388243"
+   },
+   {
+    "year": 1966,
+    "value": 0.238242,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1966: S13 total tax revenue, % of GDP = 23.824233243849147"
+   },
+   {
+    "year": 1967,
+    "value": 0.249033,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1967: S13 total tax revenue, % of GDP = 24.903346362168794"
+   },
+   {
+    "year": 1968,
+    "value": 0.243462,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1968: S13 total tax revenue, % of GDP = 24.346176081996028"
+   },
+   {
+    "year": 1969,
+    "value": 0.266695,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1969: S13 total tax revenue, % of GDP = 26.66948858608761"
+   },
+   {
+    "year": 1970,
+    "value": 0.257827,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1970: S13 total tax revenue, % of GDP = 25.782747276398176"
+   },
+   {
+    "year": 1971,
+    "value": 0.239291,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1971: S13 total tax revenue, % of GDP = 23.92908958234966"
+   },
+   {
+    "year": 1972,
+    "value": 0.244773,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1972: S13 total tax revenue, % of GDP = 24.477253715474042"
+   },
+   {
+    "year": 1973,
+    "value": 0.244703,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1973: S13 total tax revenue, % of GDP = 24.47031520104169"
+   },
+   {
+    "year": 1974,
+    "value": 0.252091,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1974: S13 total tax revenue, % of GDP = 25.209109505754114"
+   },
+   {
+    "year": 1975,
+    "value": 0.246534,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1975: S13 total tax revenue, % of GDP = 24.653392715549373"
+   },
+   {
+    "year": 1976,
+    "value": 0.240213,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1976: S13 total tax revenue, % of GDP = 24.0212510649019"
+   },
+   {
+    "year": 1977,
+    "value": 0.252648,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1977: S13 total tax revenue, % of GDP = 25.26483961675952"
+   },
+   {
+    "year": 1978,
+    "value": 0.250154,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1978: S13 total tax revenue, % of GDP = 25.01536188780485"
+   },
+   {
+    "year": 1979,
+    "value": 0.252164,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1979: S13 total tax revenue, % of GDP = 25.21640766511135"
+   },
+   {
+    "year": 1980,
+    "value": 0.255721,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1980: S13 total tax revenue, % of GDP = 25.572050885676624"
+   },
+   {
+    "year": 1981,
+    "value": 0.259719,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1981: S13 total tax revenue, % of GDP = 25.97191616820614"
+   },
+   {
+    "year": 1982,
+    "value": 0.260544,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1982: S13 total tax revenue, % of GDP = 26.054425084836392"
+   },
+   {
+    "year": 1983,
+    "value": 0.240126,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1983: S13 total tax revenue, % of GDP = 24.01262727577422"
+   },
+   {
+    "year": 1984,
+    "value": 0.241101,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1984: S13 total tax revenue, % of GDP = 24.110086826052918"
+   },
+   {
+    "year": 1985,
+    "value": 0.246582,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1985: S13 total tax revenue, % of GDP = 24.65819723948883"
+   },
+   {
+    "year": 1986,
+    "value": 0.246299,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1986: S13 total tax revenue, % of GDP = 24.629888303227922"
+   },
+   {
+    "year": 1987,
+    "value": 0.256904,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1987: S13 total tax revenue, % of GDP = 25.690376224327867"
+   },
+   {
+    "year": 1988,
+    "value": 0.254783,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1988: S13 total tax revenue, % of GDP = 25.478273589795197"
+   },
+   {
+    "year": 1989,
+    "value": 0.256626,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1989: S13 total tax revenue, % of GDP = 25.662633517560685"
+   },
+   {
+    "year": 1990,
+    "value": 0.260335,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1990: S13 total tax revenue, % of GDP = 26.033458859957097"
+   },
+   {
+    "year": 1991,
+    "value": 0.258554,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1991: S13 total tax revenue, % of GDP = 25.855426542704773"
+   },
+   {
+    "year": 1992,
+    "value": 0.257462,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1992: S13 total tax revenue, % of GDP = 25.746186042509827"
+   },
+   {
+    "year": 1993,
+    "value": 0.259503,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1993: S13 total tax revenue, % of GDP = 25.950329216384954"
+   },
+   {
+    "year": 1994,
+    "value": 0.262856,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1994: S13 total tax revenue, % of GDP = 26.285586469273127"
+   },
+   {
+    "year": 1995,
+    "value": 0.265497,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1995: S13 total tax revenue, % of GDP = 26.549650911306124"
+   },
+   {
+    "year": 1996,
+    "value": 0.270444,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1996: S13 total tax revenue, % of GDP = 27.044423706219227"
+   },
+   {
+    "year": 1997,
+    "value": 0.274844,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1997: S13 total tax revenue, % of GDP = 27.48440720615859"
+   },
+   {
+    "year": 1998,
+    "value": 0.278666,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1998: S13 total tax revenue, % of GDP = 27.86656201929268"
+   },
+   {
+    "year": 1999,
+    "value": 0.279322,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "1999: S13 total tax revenue, % of GDP = 27.93216734162779"
+   },
+   {
+    "year": 2000,
+    "value": 0.282951,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2000: S13 total tax revenue, % of GDP = 28.29511893139291"
+   },
+   {
+    "year": 2001,
+    "value": 0.272609,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2001: S13 total tax revenue, % of GDP = 27.260905171448417"
+   },
+   {
+    "year": 2002,
+    "value": 0.250106,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2002: S13 total tax revenue, % of GDP = 25.010563899633897"
+   },
+   {
+    "year": 2003,
+    "value": 0.244841,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2003: S13 total tax revenue, % of GDP = 24.484088613837617"
+   },
+   {
+    "year": 2004,
+    "value": 0.247623,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2004: S13 total tax revenue, % of GDP = 24.762283096710572"
+   },
+   {
+    "year": 2005,
+    "value": 0.260972,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2005: S13 total tax revenue, % of GDP = 26.09720529569421"
+   },
+   {
+    "year": 2006,
+    "value": 0.267753,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2006: S13 total tax revenue, % of GDP = 26.775274702486314"
+   },
+   {
+    "year": 2007,
+    "value": 0.267276,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2007: S13 total tax revenue, % of GDP = 26.72758353675236"
+   },
+   {
+    "year": 2008,
+    "value": 0.256429,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2008: S13 total tax revenue, % of GDP = 25.642858680737845"
+   },
+   {
+    "year": 2009,
+    "value": 0.229106,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2009: S13 total tax revenue, % of GDP = 22.910642491155762"
+   },
+   {
+    "year": 2010,
+    "value": 0.233713,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2010: S13 total tax revenue, % of GDP = 23.371322663855228"
+   },
+   {
+    "year": 2011,
+    "value": 0.237612,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2011: S13 total tax revenue, % of GDP = 23.761240449515412"
+   },
+   {
+    "year": 2012,
+    "value": 0.239156,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2012: S13 total tax revenue, % of GDP = 23.915586653599092"
+   },
+   {
+    "year": 2013,
+    "value": 0.254128,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2013: S13 total tax revenue, % of GDP = 25.412801484394908"
+   },
+   {
+    "year": 2014,
+    "value": 0.257859,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2014: S13 total tax revenue, % of GDP = 25.785922054904386"
+   },
+   {
+    "year": 2015,
+    "value": 0.260875,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2015: S13 total tax revenue, % of GDP = 26.087485233002493"
+   },
+   {
+    "year": 2016,
+    "value": 0.257132,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2016: S13 total tax revenue, % of GDP = 25.71324419315314"
+   },
+   {
+    "year": 2017,
+    "value": 0.264594,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2017: S13 total tax revenue, % of GDP = 26.459359838124442"
+   },
+   {
+    "year": 2018,
+    "value": 0.248162,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2018: S13 total tax revenue, % of GDP = 24.81623711375142"
+   },
+   {
+    "year": 2019,
+    "value": 0.249601,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2019: S13 total tax revenue, % of GDP = 24.960072900710873"
+   },
+   {
+    "year": 2020,
+    "value": 0.254905,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2020: S13 total tax revenue, % of GDP = 25.490476499466837"
+   },
+   {
+    "year": 2021,
+    "value": 0.267678,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2021: S13 total tax revenue, % of GDP = 26.76784260238236"
+   },
+   {
+    "year": 2022,
+    "value": 0.280111,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2022: S13 total tax revenue, % of GDP = 28.011062071385894"
+   },
+   {
+    "year": 2023,
+    "value": 0.252715,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2023: S13 total tax revenue, % of GDP = 25.271491555099274"
+   },
+   {
+    "year": 2024,
+    "value": 0.254536,
+    "concept": "Total tax revenue incl. social security contributions, general government, % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, comparative tax revenues",
+    "quote": "2024: S13 total tax revenue, % of GDP = 25.453615438016225"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1980,
+    "value": 0.08236,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1980: public, cash, all programmes, % of GDP = 8.236"
+   },
+   {
+    "year": 1981,
+    "value": 0.08457,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1981: public, cash, all programmes, % of GDP = 8.457"
+   },
+   {
+    "year": 1982,
+    "value": 0.08768,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1982: public, cash, all programmes, % of GDP = 8.768"
+   },
+   {
+    "year": 1983,
+    "value": 0.08804,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1983: public, cash, all programmes, % of GDP = 8.804"
+   },
+   {
+    "year": 1984,
+    "value": 0.08045,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1984: public, cash, all programmes, % of GDP = 8.045"
+   },
+   {
+    "year": 1985,
+    "value": 0.0777,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1985: public, cash, all programmes, % of GDP = 7.77"
+   },
+   {
+    "year": 1986,
+    "value": 0.07764,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1986: public, cash, all programmes, % of GDP = 7.764"
+   },
+   {
+    "year": 1987,
+    "value": 0.07638,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1987: public, cash, all programmes, % of GDP = 7.638"
+   },
+   {
+    "year": 1988,
+    "value": 0.07558,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1988: public, cash, all programmes, % of GDP = 7.558"
+   },
+   {
+    "year": 1989,
+    "value": 0.07445,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1989: public, cash, all programmes, % of GDP = 7.445"
+   },
+   {
+    "year": 1990,
+    "value": 0.07533,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1990: public, cash, all programmes, % of GDP = 7.533"
+   },
+   {
+    "year": 1991,
+    "value": 0.07976,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1991: public, cash, all programmes, % of GDP = 7.976"
+   },
+   {
+    "year": 1992,
+    "value": 0.08297,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1992: public, cash, all programmes, % of GDP = 8.297"
+   },
+   {
+    "year": 1993,
+    "value": 0.083,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1993: public, cash, all programmes, % of GDP = 8.3"
+   },
+   {
+    "year": 1994,
+    "value": 0.08079,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1994: public, cash, all programmes, % of GDP = 8.079"
+   },
+   {
+    "year": 1995,
+    "value": 0.07848,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1995: public, cash, all programmes, % of GDP = 7.848"
+   },
+   {
+    "year": 1996,
+    "value": 0.07756,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1996: public, cash, all programmes, % of GDP = 7.756"
+   },
+   {
+    "year": 1997,
+    "value": 0.07499,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1997: public, cash, all programmes, % of GDP = 7.499"
+   },
+   {
+    "year": 1998,
+    "value": 0.07389,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1998: public, cash, all programmes, % of GDP = 7.389"
+   },
+   {
+    "year": 1999,
+    "value": 0.07233,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "1999: public, cash, all programmes, % of GDP = 7.233"
+   },
+   {
+    "year": 2000,
+    "value": 0.07174,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2000: public, cash, all programmes, % of GDP = 7.174"
+   },
+   {
+    "year": 2001,
+    "value": 0.07344,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2001: public, cash, all programmes, % of GDP = 7.344"
+   },
+   {
+    "year": 2002,
+    "value": 0.07723,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2002: public, cash, all programmes, % of GDP = 7.723"
+   },
+   {
+    "year": 2003,
+    "value": 0.07793,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2003: public, cash, all programmes, % of GDP = 7.793"
+   },
+   {
+    "year": 2004,
+    "value": 0.07586,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2004: public, cash, all programmes, % of GDP = 7.586"
+   },
+   {
+    "year": 2005,
+    "value": 0.07432,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2005: public, cash, all programmes, % of GDP = 7.432"
+   },
+   {
+    "year": 2006,
+    "value": 0.07345,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2006: public, cash, all programmes, % of GDP = 7.345"
+   },
+   {
+    "year": 2007,
+    "value": 0.07412,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2007: public, cash, all programmes, % of GDP = 7.412"
+   },
+   {
+    "year": 2008,
+    "value": 0.07699,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2008: public, cash, all programmes, % of GDP = 7.699"
+   },
+   {
+    "year": 2009,
+    "value": 0.08926,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2009: public, cash, all programmes, % of GDP = 8.926"
+   },
+   {
+    "year": 2010,
+    "value": 0.09336,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2010: public, cash, all programmes, % of GDP = 9.336"
+   },
+   {
+    "year": 2011,
+    "value": 0.09101,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2011: public, cash, all programmes, % of GDP = 9.101"
+   },
+   {
+    "year": 2012,
+    "value": 0.08953,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2012: public, cash, all programmes, % of GDP = 8.953"
+   },
+   {
+    "year": 2013,
+    "value": 0.08927,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2013: public, cash, all programmes, % of GDP = 8.927"
+   },
+   {
+    "year": 2014,
+    "value": 0.08781,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2014: public, cash, all programmes, % of GDP = 8.781"
+   },
+   {
+    "year": 2015,
+    "value": 0.08722,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2015: public, cash, all programmes, % of GDP = 8.722"
+   },
+   {
+    "year": 2016,
+    "value": 0.08784,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2016: public, cash, all programmes, % of GDP = 8.784"
+   },
+   {
+    "year": 2017,
+    "value": 0.08659,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2017: public, cash, all programmes, % of GDP = 8.659"
+   },
+   {
+    "year": 2018,
+    "value": 0.08513,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2018: public, cash, all programmes, % of GDP = 8.513"
+   },
+   {
+    "year": 2019,
+    "value": 0.08526,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2019: public, cash, all programmes, % of GDP = 8.526"
+   },
+   {
+    "year": 2020,
+    "value": 0.09499,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2020: public, cash, all programmes, % of GDP = 9.499"
+   },
+   {
+    "year": 2021,
+    "value": 0.093,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2021: public, cash, all programmes, % of GDP = 9.3"
+   },
+   {
+    "year": 2022,
+    "value": 0.08419,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2022: public, cash, all programmes, % of GDP = 8.419"
+   },
+   {
+    "year": 2023,
+    "value": 0.08555,
+    "concept": "Public social expenditure in cash (includes pensions; excludes in-kind benefits and refundable-credit tax breaks not booked as spending), % of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/USA..........?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), aggregates",
+    "quote": "2023: public, cash, all programmes, % of GDP = 8.555"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1960,
+    "value": 0.055,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1960: UNRATE = 5.5"
+   },
+   {
+    "year": 1961,
+    "value": 0.067,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1961: UNRATE = 6.7"
+   },
+   {
+    "year": 1962,
+    "value": 0.056,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1962: UNRATE = 5.6"
+   },
+   {
+    "year": 1963,
+    "value": 0.056,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1963: UNRATE = 5.6"
+   },
+   {
+    "year": 1964,
+    "value": 0.052,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1964: UNRATE = 5.2"
+   },
+   {
+    "year": 1965,
+    "value": 0.045,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1965: UNRATE = 4.5"
+   },
+   {
+    "year": 1966,
+    "value": 0.038,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1966: UNRATE = 3.8"
+   },
+   {
+    "year": 1967,
+    "value": 0.038,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1967: UNRATE = 3.8"
+   },
+   {
+    "year": 1968,
+    "value": 0.036,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1968: UNRATE = 3.6"
+   },
+   {
+    "year": 1969,
+    "value": 0.035,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1969: UNRATE = 3.5"
+   },
+   {
+    "year": 1970,
+    "value": 0.05,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1970: UNRATE = 5.0"
+   },
+   {
+    "year": 1971,
+    "value": 0.06,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1971: UNRATE = 6.0"
+   },
+   {
+    "year": 1972,
+    "value": 0.056,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1972: UNRATE = 5.6"
+   },
+   {
+    "year": 1973,
+    "value": 0.049,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1973: UNRATE = 4.9"
+   },
+   {
+    "year": 1974,
+    "value": 0.056,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1974: UNRATE = 5.6"
+   },
+   {
+    "year": 1975,
+    "value": 0.085,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1975: UNRATE = 8.5"
+   },
+   {
+    "year": 1976,
+    "value": 0.077,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1976: UNRATE = 7.7"
+   },
+   {
+    "year": 1977,
+    "value": 0.071,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1977: UNRATE = 7.1"
+   },
+   {
+    "year": 1978,
+    "value": 0.061,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1978: UNRATE = 6.1"
+   },
+   {
+    "year": 1979,
+    "value": 0.059,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1979: UNRATE = 5.9"
+   },
+   {
+    "year": 1980,
+    "value": 0.072,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1980: UNRATE = 7.2"
+   },
+   {
+    "year": 1981,
+    "value": 0.076,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1981: UNRATE = 7.6"
+   },
+   {
+    "year": 1982,
+    "value": 0.097,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1982: UNRATE = 9.7"
+   },
+   {
+    "year": 1983,
+    "value": 0.096,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1983: UNRATE = 9.6"
+   },
+   {
+    "year": 1984,
+    "value": 0.075,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1984: UNRATE = 7.5"
+   },
+   {
+    "year": 1985,
+    "value": 0.072,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1985: UNRATE = 7.2"
+   },
+   {
+    "year": 1986,
+    "value": 0.07,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1986: UNRATE = 7.0"
+   },
+   {
+    "year": 1987,
+    "value": 0.062,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1987: UNRATE = 6.2"
+   },
+   {
+    "year": 1988,
+    "value": 0.055,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1988: UNRATE = 5.5"
+   },
+   {
+    "year": 1989,
+    "value": 0.053,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1989: UNRATE = 5.3"
+   },
+   {
+    "year": 1990,
+    "value": 0.056,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1990: UNRATE = 5.6"
+   },
+   {
+    "year": 1991,
+    "value": 0.069,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1991: UNRATE = 6.9"
+   },
+   {
+    "year": 1992,
+    "value": 0.075,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1992: UNRATE = 7.5"
+   },
+   {
+    "year": 1993,
+    "value": 0.069,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1993: UNRATE = 6.9"
+   },
+   {
+    "year": 1994,
+    "value": 0.061,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1994: UNRATE = 6.1"
+   },
+   {
+    "year": 1995,
+    "value": 0.056,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1995: UNRATE = 5.6"
+   },
+   {
+    "year": 1996,
+    "value": 0.054,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1996: UNRATE = 5.4"
+   },
+   {
+    "year": 1997,
+    "value": 0.049,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1997: UNRATE = 4.9"
+   },
+   {
+    "year": 1998,
+    "value": 0.045,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1998: UNRATE = 4.5"
+   },
+   {
+    "year": 1999,
+    "value": 0.042,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "1999: UNRATE = 4.2"
+   },
+   {
+    "year": 2000,
+    "value": 0.04,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2000: UNRATE = 4.0"
+   },
+   {
+    "year": 2001,
+    "value": 0.047,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2001: UNRATE = 4.7"
+   },
+   {
+    "year": 2002,
+    "value": 0.058,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2002: UNRATE = 5.8"
+   },
+   {
+    "year": 2003,
+    "value": 0.06,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2003: UNRATE = 6.0"
+   },
+   {
+    "year": 2004,
+    "value": 0.055,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2004: UNRATE = 5.5"
+   },
+   {
+    "year": 2005,
+    "value": 0.051,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2005: UNRATE = 5.1"
+   },
+   {
+    "year": 2006,
+    "value": 0.046,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2006: UNRATE = 4.6"
+   },
+   {
+    "year": 2007,
+    "value": 0.046,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2007: UNRATE = 4.6"
+   },
+   {
+    "year": 2008,
+    "value": 0.058,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2008: UNRATE = 5.8"
+   },
+   {
+    "year": 2009,
+    "value": 0.093,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2009: UNRATE = 9.3"
+   },
+   {
+    "year": 2010,
+    "value": 0.096,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2010: UNRATE = 9.6"
+   },
+   {
+    "year": 2011,
+    "value": 0.089,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2011: UNRATE = 8.9"
+   },
+   {
+    "year": 2012,
+    "value": 0.081,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2012: UNRATE = 8.1"
+   },
+   {
+    "year": 2013,
+    "value": 0.074,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2013: UNRATE = 7.4"
+   },
+   {
+    "year": 2014,
+    "value": 0.062,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2014: UNRATE = 6.2"
+   },
+   {
+    "year": 2015,
+    "value": 0.053,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2015: UNRATE = 5.3"
+   },
+   {
+    "year": 2016,
+    "value": 0.049,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2016: UNRATE = 4.9"
+   },
+   {
+    "year": 2017,
+    "value": 0.044,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2017: UNRATE = 4.4"
+   },
+   {
+    "year": 2018,
+    "value": 0.039,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2018: UNRATE = 3.9"
+   },
+   {
+    "year": 2019,
+    "value": 0.037,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2019: UNRATE = 3.7"
+   },
+   {
+    "year": 2020,
+    "value": 0.081,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2020: UNRATE = 8.1"
+   },
+   {
+    "year": 2021,
+    "value": 0.054,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2021: UNRATE = 5.4"
+   },
+   {
+    "year": 2022,
+    "value": 0.037,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2022: UNRATE = 3.7"
+   },
+   {
+    "year": 2023,
+    "value": 0.036,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2023: UNRATE = 3.6"
+   },
+   {
+    "year": 2024,
+    "value": 0.04,
+    "concept": "Civilian unemployment rate, annual average, ages 16 and over (BLS)",
+    "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&fq=Annual&fas=avg",
+    "source_title": "FRED UNRATE (U.S. Bureau of Labor Statistics), annual average",
+    "quote": "2024: UNRATE = 4.0"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1960,
+    "value": 0.1243,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1960: Share (richest 1%, before tax) = 12.43"
+   },
+   {
+    "year": 1961,
+    "value": 0.1253,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1961: Share (richest 1%, before tax) = 12.53"
+   },
+   {
+    "year": 1962,
+    "value": 0.1284,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1962: Share (richest 1%, before tax) = 12.84"
+   },
+   {
+    "year": 1964,
+    "value": 0.1311,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1964: Share (richest 1%, before tax) = 13.11"
+   },
+   {
+    "year": 1966,
+    "value": 0.1297,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1966: Share (richest 1%, before tax) = 12.97"
+   },
+   {
+    "year": 1967,
+    "value": 0.1237,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1967: Share (richest 1%, before tax) = 12.37"
+   },
+   {
+    "year": 1968,
+    "value": 0.1261,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1968: Share (richest 1%, before tax) = 12.61"
+   },
+   {
+    "year": 1969,
+    "value": 0.116,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1969: Share (richest 1%, before tax) = 11.6"
+   },
+   {
+    "year": 1970,
+    "value": 0.107,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1970: Share (richest 1%, before tax) = 10.7"
+   },
+   {
+    "year": 1971,
+    "value": 0.1105,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1971: Share (richest 1%, before tax) = 11.05"
+   },
+   {
+    "year": 1972,
+    "value": 0.1108,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1972: Share (richest 1%, before tax) = 11.08"
+   },
+   {
+    "year": 1973,
+    "value": 0.1088,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1973: Share (richest 1%, before tax) = 10.88"
+   },
+   {
+    "year": 1974,
+    "value": 0.1037,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1974: Share (richest 1%, before tax) = 10.37"
+   },
+   {
+    "year": 1975,
+    "value": 0.1043,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1975: Share (richest 1%, before tax) = 10.43"
+   },
+   {
+    "year": 1976,
+    "value": 0.1036,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1976: Share (richest 1%, before tax) = 10.36"
+   },
+   {
+    "year": 1977,
+    "value": 0.1058,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1977: Share (richest 1%, before tax) = 10.58"
+   },
+   {
+    "year": 1978,
+    "value": 0.1035,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1978: Share (richest 1%, before tax) = 10.35"
+   },
+   {
+    "year": 1979,
+    "value": 0.1086,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1979: Share (richest 1%, before tax) = 10.86"
+   },
+   {
+    "year": 1980,
+    "value": 0.1042,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1980: Share (richest 1%, before tax) = 10.42"
+   },
+   {
+    "year": 1981,
+    "value": 0.1067,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1981: Share (richest 1%, before tax) = 10.67"
+   },
+   {
+    "year": 1982,
+    "value": 0.1099,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1982: Share (richest 1%, before tax) = 10.99"
+   },
+   {
+    "year": 1983,
+    "value": 0.115,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1983: Share (richest 1%, before tax) = 11.5"
+   },
+   {
+    "year": 1984,
+    "value": 0.1215,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1984: Share (richest 1%, before tax) = 12.15"
+   },
+   {
+    "year": 1985,
+    "value": 0.1227,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1985: Share (richest 1%, before tax) = 12.27"
+   },
+   {
+    "year": 1986,
+    "value": 0.1198,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1986: Share (richest 1%, before tax) = 11.98"
+   },
+   {
+    "year": 1987,
+    "value": 0.1324,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1987: Share (richest 1%, before tax) = 13.24"
+   },
+   {
+    "year": 1988,
+    "value": 0.1521,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1988: Share (richest 1%, before tax) = 15.21"
+   },
+   {
+    "year": 1989,
+    "value": 0.1469,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1989: Share (richest 1%, before tax) = 14.69"
+   },
+   {
+    "year": 1990,
+    "value": 0.1471,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1990: Share (richest 1%, before tax) = 14.71"
+   },
+   {
+    "year": 1991,
+    "value": 0.1365,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1991: Share (richest 1%, before tax) = 13.65"
+   },
+   {
+    "year": 1992,
+    "value": 0.1468,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1992: Share (richest 1%, before tax) = 14.68"
+   },
+   {
+    "year": 1993,
+    "value": 0.1415,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1993: Share (richest 1%, before tax) = 14.15"
+   },
+   {
+    "year": 1994,
+    "value": 0.1402,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1994: Share (richest 1%, before tax) = 14.02"
+   },
+   {
+    "year": 1995,
+    "value": 0.1452,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1995: Share (richest 1%, before tax) = 14.52"
+   },
+   {
+    "year": 1996,
+    "value": 0.1525,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1996: Share (richest 1%, before tax) = 15.25"
+   },
+   {
+    "year": 1997,
+    "value": 0.16,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1997: Share (richest 1%, before tax) = 16"
+   },
+   {
+    "year": 1998,
+    "value": 0.1632,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1998: Share (richest 1%, before tax) = 16.32"
+   },
+   {
+    "year": 1999,
+    "value": 0.1676,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "1999: Share (richest 1%, before tax) = 16.76"
+   },
+   {
+    "year": 2000,
+    "value": 0.1734,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2000: Share (richest 1%, before tax) = 17.34"
+   },
+   {
+    "year": 2001,
+    "value": 0.1659,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2001: Share (richest 1%, before tax) = 16.59"
+   },
+   {
+    "year": 2002,
+    "value": 0.161,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2002: Share (richest 1%, before tax) = 16.1"
+   },
+   {
+    "year": 2003,
+    "value": 0.1632,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2003: Share (richest 1%, before tax) = 16.32"
+   },
+   {
+    "year": 2004,
+    "value": 0.1706,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2004: Share (richest 1%, before tax) = 17.06"
+   },
+   {
+    "year": 2005,
+    "value": 0.1806,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2005: Share (richest 1%, before tax) = 18.06"
+   },
+   {
+    "year": 2006,
+    "value": 0.1852,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2006: Share (richest 1%, before tax) = 18.52"
+   },
+   {
+    "year": 2007,
+    "value": 0.1838,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2007: Share (richest 1%, before tax) = 18.38"
+   },
+   {
+    "year": 2008,
+    "value": 0.1793,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2008: Share (richest 1%, before tax) = 17.93"
+   },
+   {
+    "year": 2009,
+    "value": 0.167,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2009: Share (richest 1%, before tax) = 16.7"
+   },
+   {
+    "year": 2010,
+    "value": 0.1789,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2010: Share (richest 1%, before tax) = 17.89"
+   },
+   {
+    "year": 2011,
+    "value": 0.1808,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2011: Share (richest 1%, before tax) = 18.08"
+   },
+   {
+    "year": 2012,
+    "value": 0.1949,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2012: Share (richest 1%, before tax) = 19.49"
+   },
+   {
+    "year": 2013,
+    "value": 0.1846,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2013: Share (richest 1%, before tax) = 18.46"
+   },
+   {
+    "year": 2014,
+    "value": 0.1897,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2014: Share (richest 1%, before tax) = 18.97"
+   },
+   {
+    "year": 2015,
+    "value": 0.1889,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2015: Share (richest 1%, before tax) = 18.89"
+   },
+   {
+    "year": 2016,
+    "value": 0.1866,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2016: Share (richest 1%, before tax) = 18.66"
+   },
+   {
+    "year": 2017,
+    "value": 0.1905,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2017: Share (richest 1%, before tax) = 19.05"
+   },
+   {
+    "year": 2018,
+    "value": 0.1924,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2018: Share (richest 1%, before tax) = 19.24"
+   },
+   {
+    "year": 2019,
+    "value": 0.1904,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2019: Share (richest 1%, before tax) = 19.04"
+   },
+   {
+    "year": 2020,
+    "value": 0.1817,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2020: Share (richest 1%, before tax) = 18.17"
+   },
+   {
+    "year": 2021,
+    "value": 0.1988,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2021: Share (richest 1%, before tax) = 19.88"
+   },
+   {
+    "year": 2022,
+    "value": 0.2073,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance); WID",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid.csv?csvType=full",
+    "source_title": "Our World in Data, top 1% income share (World Inequality Database)",
+    "quote": "2022: Share (richest 1%, before tax) = 20.73"
+   }
+  ]
+ },
+ "notes": "Gini disposable and market are both LIS, equivalized (square root scale), read from the Our World in Data file; the raw LIS microdata were not accessed. Market income has no value for 1960-69 and 1971. Jump in both Ginis between 1992 and 1993 (about 0.35 to 0.37 disposable): likely a change in the underlying household survey (CPS), not checked against LIS documentation; treat as a possible break. How LIS handles US taxes before about 1980 was not checked. OECD IDD gives other values (disposable 2023 about 0.394, market about 0.506) and was not mixed in. tax_gdp starts in 1965 and cash_transfers_gdp in 1980 (nothing earlier in these OECD files). cash_transfers_gdp is public cash social spending, so it includes old-age and survivor pensions. top1_income_share is pre-tax national income, a different income concept from the LIS Ginis; 2023 and 2024 are left out because the file repeats the 2022 value exactly.\nRemoved top1_income_share 1963 (value 0.1298): the data authors' codebook (PSZ) says there are no micro-files for this year (no public tax return sample); the value sits at the midpoint of its neighbours, so it is treated as filled in, not measured.\nRemoved top1_income_share 1965 (value 0.1303): the data authors' codebook (PSZ) says there are no micro-files for this year (no public tax return sample); the value sits at the midpoint of its neighbours, so it is treated as filled in, not measured."
+}

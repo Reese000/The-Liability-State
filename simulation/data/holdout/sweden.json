@@ -1,0 +1,2210 @@
+{
+ "country": "Sweden",
+ "series": {
+  "gini_disposable": [
+   {
+    "year": 1975,
+    "value": 0.212,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1975: 0.212 (METH2011)"
+   },
+   {
+    "year": 1983,
+    "value": 0.198,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1983: 0.198 (METH2011)"
+   },
+   {
+    "year": 1991,
+    "value": 0.209,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1991: 0.209 (METH2011)"
+   },
+   {
+    "year": 1995,
+    "value": 0.211,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1995: 0.211 (METH2011)"
+   },
+   {
+    "year": 2000,
+    "value": 0.243,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2000: 0.243 (METH2011)"
+   },
+   {
+    "year": 2004,
+    "value": 0.234,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2004: 0.234 (METH2011)"
+   },
+   {
+    "year": 2008,
+    "value": 0.259,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2008: 0.259 (METH2011)"
+   },
+   {
+    "year": 2009,
+    "value": 0.269,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2009: 0.269 (METH2011)"
+   },
+   {
+    "year": 2010,
+    "value": 0.269,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2010: 0.269 (METH2011)"
+   },
+   {
+    "year": 2011,
+    "value": 0.273,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2011: 0.273 (METH2011)"
+   },
+   {
+    "year": 2013,
+    "value": 0.267,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2013: 0.267 (METH2012)"
+   },
+   {
+    "year": 2014,
+    "value": 0.272,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2014: 0.272 (METH2012)"
+   },
+   {
+    "year": 2015,
+    "value": 0.276,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2015: 0.276 (METH2012)"
+   },
+   {
+    "year": 2016,
+    "value": 0.28,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2016: 0.28 (METH2012)"
+   },
+   {
+    "year": 2017,
+    "value": 0.28183,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2017: 0.28183 (METH2012)"
+   },
+   {
+    "year": 2018,
+    "value": 0.273,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2018: 0.273 (METH2012)"
+   },
+   {
+    "year": 2019,
+    "value": 0.277,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2019: 0.277 (METH2012)"
+   },
+   {
+    "year": 2020,
+    "value": 0.276,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2020: 0.276 (METH2012)"
+   },
+   {
+    "year": 2021,
+    "value": 0.286,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2021: 0.286 (METH2012)"
+   },
+   {
+    "year": 2022,
+    "value": 0.29,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2022: 0.29 (METH2012)"
+   },
+   {
+    "year": 2023,
+    "value": 0.289,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2023: 0.289000005 (METH2012)"
+   },
+   {
+    "year": 2024,
+    "value": 0.289,
+    "concept": "Gini of household disposable income (after taxes and cash transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2024: 0.289000005 (METH2012)"
+   }
+  ],
+  "gini_market": [
+   {
+    "year": 1975,
+    "value": 0.389,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1975: 0.389 (METH2011)"
+   },
+   {
+    "year": 1983,
+    "value": 0.404,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1983: 0.404 (METH2011)"
+   },
+   {
+    "year": 1991,
+    "value": 0.408,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1991: 0.408 (METH2011)"
+   },
+   {
+    "year": 1995,
+    "value": 0.438,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "1995: 0.438 (METH2011)"
+   },
+   {
+    "year": 2000,
+    "value": 0.446,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2000: 0.446 (METH2011)"
+   },
+   {
+    "year": 2004,
+    "value": 0.432,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2004: 0.432 (METH2011)"
+   },
+   {
+    "year": 2008,
+    "value": 0.426,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2008: 0.426 (METH2011)"
+   },
+   {
+    "year": 2009,
+    "value": 0.444,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2009: 0.444 (METH2011)"
+   },
+   {
+    "year": 2010,
+    "value": 0.441,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2010: 0.441 (METH2011)"
+   },
+   {
+    "year": 2011,
+    "value": 0.435,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2011",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2011: 0.435 (METH2011)"
+   },
+   {
+    "year": 2013,
+    "value": 0.424,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2013: 0.424 (METH2012)"
+   },
+   {
+    "year": 2014,
+    "value": 0.428,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2014: 0.428 (METH2012)"
+   },
+   {
+    "year": 2015,
+    "value": 0.43,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2015: 0.43 (METH2012)"
+   },
+   {
+    "year": 2016,
+    "value": 0.434,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2016: 0.434 (METH2012)"
+   },
+   {
+    "year": 2017,
+    "value": 0.43357,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2017: 0.43357 (METH2012)"
+   },
+   {
+    "year": 2018,
+    "value": 0.428,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2018: 0.428 (METH2012)"
+   },
+   {
+    "year": 2019,
+    "value": 0.429,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2019: 0.429 (METH2012)"
+   },
+   {
+    "year": 2020,
+    "value": 0.433,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2020: 0.433 (METH2012)"
+   },
+   {
+    "year": 2021,
+    "value": 0.44,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2021: 0.44 (METH2012)"
+   },
+   {
+    "year": 2022,
+    "value": 0.439,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2022: 0.439 (METH2012)"
+   },
+   {
+    "year": 2023,
+    "value": 0.432,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2023: 0.432000011 (METH2012)"
+   },
+   {
+    "year": 2024,
+    "value": 0.431,
+    "concept": "Gini of household market income (before taxes and transfers), equivalised, total population; OECD IDD METH2012",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,/SWE........?format=csvfilewithlabels",
+    "source_title": "OECD Income Distribution Database (IDD), Sweden",
+    "quote": "2024: 0.430999994 (METH2012)"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1965,
+    "value": 0.30976,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1965: 30.975561139445347"
+   },
+   {
+    "year": 1966,
+    "value": 0.31654,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1966: 31.654279542988146"
+   },
+   {
+    "year": 1967,
+    "value": 0.32511,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1967: 32.51120102789252"
+   },
+   {
+    "year": 1968,
+    "value": 0.34381,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1968: 34.38108299923211"
+   },
+   {
+    "year": 1969,
+    "value": 0.35273,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1969: 35.272594969261014"
+   },
+   {
+    "year": 1970,
+    "value": 0.35211,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1970: 35.21142847495831"
+   },
+   {
+    "year": 1971,
+    "value": 0.35938,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1971: 35.93781770492617"
+   },
+   {
+    "year": 1972,
+    "value": 0.3717,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1972: 37.169907503708366"
+   },
+   {
+    "year": 1973,
+    "value": 0.36436,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1973: 36.43589911423268"
+   },
+   {
+    "year": 1974,
+    "value": 0.37487,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1974: 37.48700423466801"
+   },
+   {
+    "year": 1975,
+    "value": 0.38402,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1975: 38.40244580045163"
+   },
+   {
+    "year": 1976,
+    "value": 0.42177,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1976: 42.176767309422"
+   },
+   {
+    "year": 1977,
+    "value": 0.44166,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1977: 44.16600079804178"
+   },
+   {
+    "year": 1978,
+    "value": 0.4452,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1978: 44.51991147762194"
+   },
+   {
+    "year": 1979,
+    "value": 0.43364,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1979: 43.36401032730235"
+   },
+   {
+    "year": 1980,
+    "value": 0.43194,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1980: 43.1939336451724"
+   },
+   {
+    "year": 1981,
+    "value": 0.44443,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1981: 44.44316751488851"
+   },
+   {
+    "year": 1982,
+    "value": 0.43483,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1982: 43.48272196830919"
+   },
+   {
+    "year": 1983,
+    "value": 0.4414,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1983: 44.13994686074286"
+   },
+   {
+    "year": 1984,
+    "value": 0.43757,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1984: 43.75740146899098"
+   },
+   {
+    "year": 1985,
+    "value": 0.4421,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1985: 44.210208101292736"
+   },
+   {
+    "year": 1986,
+    "value": 0.46429,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1986: 46.429365958855215"
+   },
+   {
+    "year": 1987,
+    "value": 0.48908,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1987: 48.9084029100448"
+   },
+   {
+    "year": 1988,
+    "value": 0.48212,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1988: 48.21155565045057"
+   },
+   {
+    "year": 1989,
+    "value": 0.4872,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1989: 48.72015133810245"
+   },
+   {
+    "year": 1990,
+    "value": 0.48848,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1990: 48.84779320406584"
+   },
+   {
+    "year": 1991,
+    "value": 0.46922,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1991: 46.922160578305146"
+   },
+   {
+    "year": 1992,
+    "value": 0.44472,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1992: 44.47237331672939"
+   },
+   {
+    "year": 1993,
+    "value": 0.43795,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1993: 43.7951710412314"
+   },
+   {
+    "year": 1994,
+    "value": 0.44082,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1994: 44.08185909663263"
+   },
+   {
+    "year": 1995,
+    "value": 0.45106,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1995: 45.10635706640223"
+   },
+   {
+    "year": 1996,
+    "value": 0.46748,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1996: 46.74820999339059"
+   },
+   {
+    "year": 1997,
+    "value": 0.47642,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1997: 47.64184039619951"
+   },
+   {
+    "year": 1998,
+    "value": 0.47695,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1998: 47.695106678486034"
+   },
+   {
+    "year": 1999,
+    "value": 0.48186,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "1999: 48.186300808990666"
+   },
+   {
+    "year": 2000,
+    "value": 0.50017,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2000: 50.01686277857832"
+   },
+   {
+    "year": 2001,
+    "value": 0.47103,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2001: 47.103178328330905"
+   },
+   {
+    "year": 2002,
+    "value": 0.45039,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2002: 45.038579336002115"
+   },
+   {
+    "year": 2003,
+    "value": 0.45562,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2003: 45.56172378698162"
+   },
+   {
+    "year": 2004,
+    "value": 0.46012,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2004: 46.012009811474655"
+   },
+   {
+    "year": 2005,
+    "value": 0.47369,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2005: 47.36875041497004"
+   },
+   {
+    "year": 2006,
+    "value": 0.4597,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2006: 45.96964725473208"
+   },
+   {
+    "year": 2007,
+    "value": 0.45022,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2007: 45.02201073757561"
+   },
+   {
+    "year": 2008,
+    "value": 0.44235,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2008: 44.23465582905079"
+   },
+   {
+    "year": 2009,
+    "value": 0.43923,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2009: 43.92297410166254"
+   },
+   {
+    "year": 2010,
+    "value": 0.43144,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2010: 43.14382648139357"
+   },
+   {
+    "year": 2011,
+    "value": 0.42223,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2011: 42.22311310511423"
+   },
+   {
+    "year": 2012,
+    "value": 0.42336,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2012: 42.335538770531315"
+   },
+   {
+    "year": 2013,
+    "value": 0.42698,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2013: 42.69756112691643"
+   },
+   {
+    "year": 2014,
+    "value": 0.4249,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2014: 42.49032811679137"
+   },
+   {
+    "year": 2015,
+    "value": 0.42926,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2015: 42.9258640123013"
+   },
+   {
+    "year": 2016,
+    "value": 0.44319,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2016: 44.318611860070604"
+   },
+   {
+    "year": 2017,
+    "value": 0.44571,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2017: 44.57051335087389"
+   },
+   {
+    "year": 2018,
+    "value": 0.44243,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2018: 44.242975069580645"
+   },
+   {
+    "year": 2019,
+    "value": 0.43074,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2019: 43.07430564208419"
+   },
+   {
+    "year": 2020,
+    "value": 0.42649,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2020: 42.64932134712854"
+   },
+   {
+    "year": 2021,
+    "value": 0.43133,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2021: 43.132529212700454"
+   },
+   {
+    "year": 2022,
+    "value": 0.42869,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2022: 42.868506584937634"
+   },
+   {
+    "year": 2023,
+    "value": 0.41708,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2023: 41.708097306505564"
+   },
+   {
+    "year": 2024,
+    "value": 0.40805,
+    "concept": "Total tax revenue incl. social security contributions, general government, share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.CTP.TPS,DSD_REV_COMP_OECD@DF_RSOECD,/SWE..S13._T..PT_B1GQ.A?format=csvfilewithlabels",
+    "source_title": "OECD Revenue Statistics, Sweden",
+    "quote": "2024: 40.80490649765895"
+   }
+  ],
+  "cash_transfers_gdp": [
+   {
+    "year": 1980,
+    "value": 0.12761,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1980: 12.761"
+   },
+   {
+    "year": 1981,
+    "value": 0.13447,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1981: 13.447"
+   },
+   {
+    "year": 1982,
+    "value": 0.13472,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1982: 13.472"
+   },
+   {
+    "year": 1983,
+    "value": 0.13708,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1983: 13.708"
+   },
+   {
+    "year": 1984,
+    "value": 0.13153,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1984: 13.153"
+   },
+   {
+    "year": 1985,
+    "value": 0.13753,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1985: 13.753"
+   },
+   {
+    "year": 1986,
+    "value": 0.14027,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1986: 14.027"
+   },
+   {
+    "year": 1987,
+    "value": 0.14245,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1987: 14.245"
+   },
+   {
+    "year": 1988,
+    "value": 0.14804,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1988: 14.804"
+   },
+   {
+    "year": 1989,
+    "value": 0.14607,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1989: 14.607"
+   },
+   {
+    "year": 1990,
+    "value": 0.14885,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1990: 14.885"
+   },
+   {
+    "year": 1991,
+    "value": 0.15936,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1991: 15.936"
+   },
+   {
+    "year": 1992,
+    "value": 0.16988,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1992: 16.988"
+   },
+   {
+    "year": 1993,
+    "value": 0.18417,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1993: 18.417"
+   },
+   {
+    "year": 1994,
+    "value": 0.17627,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1994: 17.627"
+   },
+   {
+    "year": 1995,
+    "value": 0.16427,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1995: 16.427"
+   },
+   {
+    "year": 1996,
+    "value": 0.15766,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1996: 15.766"
+   },
+   {
+    "year": 1997,
+    "value": 0.15108,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1997: 15.108"
+   },
+   {
+    "year": 1998,
+    "value": 0.14715,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1998: 14.715"
+   },
+   {
+    "year": 1999,
+    "value": 0.14392,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "1999: 14.392"
+   },
+   {
+    "year": 2000,
+    "value": 0.13856,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2000: 13.856"
+   },
+   {
+    "year": 2001,
+    "value": 0.1374,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2001: 13.74"
+   },
+   {
+    "year": 2002,
+    "value": 0.13906,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2002: 13.906"
+   },
+   {
+    "year": 2003,
+    "value": 0.14619,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2003: 14.619"
+   },
+   {
+    "year": 2004,
+    "value": 0.14402,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2004: 14.402"
+   },
+   {
+    "year": 2005,
+    "value": 0.14037,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2005: 14.037"
+   },
+   {
+    "year": 2006,
+    "value": 0.13357,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2006: 13.357"
+   },
+   {
+    "year": 2007,
+    "value": 0.12571,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2007: 12.571"
+   },
+   {
+    "year": 2008,
+    "value": 0.12541,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2008: 12.541"
+   },
+   {
+    "year": 2009,
+    "value": 0.13627,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2009: 13.627"
+   },
+   {
+    "year": 2010,
+    "value": 0.12603,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2010: 12.603"
+   },
+   {
+    "year": 2011,
+    "value": 0.12083,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2011: 12.083"
+   },
+   {
+    "year": 2012,
+    "value": 0.12615,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2012: 12.615"
+   },
+   {
+    "year": 2013,
+    "value": 0.12985,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2013: 12.985"
+   },
+   {
+    "year": 2014,
+    "value": 0.1258,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2014: 12.58"
+   },
+   {
+    "year": 2015,
+    "value": 0.12231,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2015: 12.231"
+   },
+   {
+    "year": 2016,
+    "value": 0.1222,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2016: 12.22"
+   },
+   {
+    "year": 2017,
+    "value": 0.12048,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2017: 12.048"
+   },
+   {
+    "year": 2018,
+    "value": 0.11905,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2018: 11.905"
+   },
+   {
+    "year": 2019,
+    "value": 0.11664,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2019: 11.664"
+   },
+   {
+    "year": 2020,
+    "value": 0.12814,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2020: 12.814"
+   },
+   {
+    "year": 2021,
+    "value": 0.11475,
+    "concept": "Public social expenditure paid in cash (incl. old-age pensions), share of GDP",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ELS.SPD,DSD_SOCX_AGG@DF_SOCX_AGG,/SWE.A..PT_B1GQ.......?format=csvfilewithlabels",
+    "source_title": "OECD Social Expenditure Database (SOCX), Sweden",
+    "quote": "2021: 11.475"
+   }
+  ],
+  "unemployment": [
+   {
+    "year": 1960,
+    "value": 0.02306,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1960: 2.30563035496243"
+   },
+   {
+    "year": 1961,
+    "value": 0.02,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1961: 2.0002473990708"
+   },
+   {
+    "year": 1962,
+    "value": 0.01987,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1962: 1.98738114896856"
+   },
+   {
+    "year": 1963,
+    "value": 0.02234,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1963: 2.23407096014485"
+   },
+   {
+    "year": 1964,
+    "value": 0.02092,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1964: 2.09183423337911"
+   },
+   {
+    "year": 1965,
+    "value": 0.01579,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1965: 1.5788313115154"
+   },
+   {
+    "year": 1966,
+    "value": 0.02086,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1966: 2.08640427907741"
+   },
+   {
+    "year": 1967,
+    "value": 0.02836,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1967: 2.83622935617431"
+   },
+   {
+    "year": 1968,
+    "value": 0.02975,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1968: 2.97535861153737"
+   },
+   {
+    "year": 1969,
+    "value": 0.02536,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1969: 2.5363287542738"
+   },
+   {
+    "year": 1970,
+    "value": 0.02022,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1970: 2.02222428086178"
+   },
+   {
+    "year": 1971,
+    "value": 0.03408,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1971: 3.40752315004202"
+   },
+   {
+    "year": 1972,
+    "value": 0.036,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1972: 3.59996041404008"
+   },
+   {
+    "year": 1973,
+    "value": 0.03294,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1973: 3.29398213841904"
+   },
+   {
+    "year": 1974,
+    "value": 0.0265,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1974: 2.65016063309063"
+   },
+   {
+    "year": 1975,
+    "value": 0.02175,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1975: 2.17542589027146"
+   },
+   {
+    "year": 1976,
+    "value": 0.0213,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1976: 2.13030951278968"
+   },
+   {
+    "year": 1977,
+    "value": 0.02441,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1977: 2.44117009503357"
+   },
+   {
+    "year": 1978,
+    "value": 0.03014,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1978: 3.0139606309656"
+   },
+   {
+    "year": 1979,
+    "value": 0.02802,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1979: 2.80181606090309"
+   },
+   {
+    "year": 1980,
+    "value": 0.0269,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1980: 2.69043328376454"
+   },
+   {
+    "year": 1981,
+    "value": 0.03342,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1981: 3.34244426881683"
+   },
+   {
+    "year": 1982,
+    "value": 0.04249,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1982: 4.24880161796455"
+   },
+   {
+    "year": 1983,
+    "value": 0.04657,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1983: 4.65736973288109"
+   },
+   {
+    "year": 1984,
+    "value": 0.04182,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1984: 4.18211700772266"
+   },
+   {
+    "year": 1985,
+    "value": 0.03687,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1985: 3.68672538452004"
+   },
+   {
+    "year": 1986,
+    "value": 0.03411,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1986: 3.4112041070118"
+   },
+   {
+    "year": 1987,
+    "value": 0.02744,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1987: 2.74394006184779"
+   },
+   {
+    "year": 1988,
+    "value": 0.0226,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1988: 2.25960316184431"
+   },
+   {
+    "year": 1989,
+    "value": 0.01968,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1989: 1.96808078291088"
+   },
+   {
+    "year": 1990,
+    "value": 0.02166,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1990: 2.1664183647307"
+   },
+   {
+    "year": 1991,
+    "value": 0.03837,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1991: 3.83733547711891"
+   },
+   {
+    "year": 1992,
+    "value": 0.06783,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1992: 6.78250461379978"
+   },
+   {
+    "year": 1993,
+    "value": 0.10987,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1993: 10.9865654916606"
+   },
+   {
+    "year": 1994,
+    "value": 0.11404,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1994: 11.4040396148031"
+   },
+   {
+    "year": 1995,
+    "value": 0.10713,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1995: 10.7130378707342"
+   },
+   {
+    "year": 1996,
+    "value": 0.11659,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1996: 11.6592633804681"
+   },
+   {
+    "year": 1997,
+    "value": 0.11926,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1997: 11.9264807724775"
+   },
+   {
+    "year": 1998,
+    "value": 0.0993,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1998: 9.9304252872136"
+   },
+   {
+    "year": 1999,
+    "value": 0.08388,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "1999: 8.38840507903384"
+   },
+   {
+    "year": 2000,
+    "value": 0.06908,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2000: 6.90820344535786"
+   },
+   {
+    "year": 2001,
+    "value": 0.05973,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2001: 5.9732406956547"
+   },
+   {
+    "year": 2002,
+    "value": 0.0609,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2002: 6.08959976840124"
+   },
+   {
+    "year": 2003,
+    "value": 0.06705,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2003: 6.7048579450233"
+   },
+   {
+    "year": 2004,
+    "value": 0.07513,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2004: 7.5132297903856"
+   },
+   {
+    "year": 2005,
+    "value": 0.07917,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2005: 7.91697297759139"
+   },
+   {
+    "year": 2006,
+    "value": 0.07175,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2006: 7.17459747600871"
+   },
+   {
+    "year": 2007,
+    "value": 0.06232,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2007: 6.23235105590492"
+   },
+   {
+    "year": 2008,
+    "value": 0.06284,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2008: 6.28361607066436"
+   },
+   {
+    "year": 2009,
+    "value": 0.08433,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2009: 8.43264157940701"
+   },
+   {
+    "year": 2010,
+    "value": 0.08701,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2010: 8.70131212952809"
+   },
+   {
+    "year": 2011,
+    "value": 0.07877,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2011: 7.87706378469448"
+   },
+   {
+    "year": 2012,
+    "value": 0.08061,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2012: 8.06149380439483"
+   },
+   {
+    "year": 2013,
+    "value": 0.08125,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2013: 8.12459127094048"
+   },
+   {
+    "year": 2014,
+    "value": 0.08033,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2014: 8.03281498635136"
+   },
+   {
+    "year": 2015,
+    "value": 0.07511,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2015: 7.51069759382355"
+   },
+   {
+    "year": 2016,
+    "value": 0.07063,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2016: 7.06295306407171"
+   },
+   {
+    "year": 2017,
+    "value": 0.06792,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2017: 6.7923075484285"
+   },
+   {
+    "year": 2018,
+    "value": 0.06454,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2018: 6.4535668707345"
+   },
+   {
+    "year": 2019,
+    "value": 0.06911,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2019: 6.91061557243253"
+   },
+   {
+    "year": 2020,
+    "value": 0.08516,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2020: 8.51638028736814"
+   },
+   {
+    "year": 2021,
+    "value": 0.08887,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2021: 8.88671830907483"
+   },
+   {
+    "year": 2022,
+    "value": 0.07483,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2022: 7.48342181456453"
+   },
+   {
+    "year": 2023,
+    "value": 0.07662,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2023: 7.66150459272756"
+   },
+   {
+    "year": 2024,
+    "value": 0.08362,
+    "concept": "Unemployment rate, share of labour force, annual (OECD Economic Outlook)",
+    "source_url": "https://sdmx.oecd.org/public/rest/data/OECD.ECO.MAD,DSD_EO@DF_EO,/SWE.UNR.A?format=csvfilewithlabels",
+    "source_title": "OECD Economic Outlook No 120, series UNR, Sweden",
+    "quote": "2024: 8.36151885600536"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1960,
+    "value": 0.0884,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1960: 8.84"
+   },
+   {
+    "year": 1961,
+    "value": 0.0887,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1961: 8.87"
+   },
+   {
+    "year": 1962,
+    "value": 0.087,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1962: 8.7"
+   },
+   {
+    "year": 1963,
+    "value": 0.089,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1963: 8.9"
+   },
+   {
+    "year": 1964,
+    "value": 0.088,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1964: 8.8"
+   },
+   {
+    "year": 1965,
+    "value": 0.086,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1965: 8.6"
+   },
+   {
+    "year": 1966,
+    "value": 0.0881,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1966: 8.81"
+   },
+   {
+    "year": 1967,
+    "value": 0.0883,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1967: 8.83"
+   },
+   {
+    "year": 1968,
+    "value": 0.0854,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1968: 8.54"
+   },
+   {
+    "year": 1969,
+    "value": 0.0896,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1969: 8.96"
+   },
+   {
+    "year": 1970,
+    "value": 0.0832,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1970: 8.32"
+   },
+   {
+    "year": 1971,
+    "value": 0.0832,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1971: 8.32"
+   },
+   {
+    "year": 1972,
+    "value": 0.0782,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1972: 7.82"
+   },
+   {
+    "year": 1973,
+    "value": 0.0841,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1973: 8.41"
+   },
+   {
+    "year": 1974,
+    "value": 0.0819,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1974: 8.19"
+   },
+   {
+    "year": 1975,
+    "value": 0.0775,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1975: 7.75"
+   },
+   {
+    "year": 1976,
+    "value": 0.0798,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1976: 7.98"
+   },
+   {
+    "year": 1977,
+    "value": 0.0769,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1977: 7.69"
+   },
+   {
+    "year": 1978,
+    "value": 0.0746,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1978: 7.46"
+   },
+   {
+    "year": 1979,
+    "value": 0.0729,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1979: 7.29"
+   },
+   {
+    "year": 1980,
+    "value": 0.072,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1980: 7.2"
+   },
+   {
+    "year": 1981,
+    "value": 0.0738,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1981: 7.38"
+   },
+   {
+    "year": 1982,
+    "value": 0.0838,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1982: 8.38"
+   },
+   {
+    "year": 1983,
+    "value": 0.0869,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1983: 8.69"
+   },
+   {
+    "year": 1984,
+    "value": 0.0996,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1984: 9.96"
+   },
+   {
+    "year": 1985,
+    "value": 0.0973,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1985: 9.73"
+   },
+   {
+    "year": 1986,
+    "value": 0.0954,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1986: 9.54"
+   },
+   {
+    "year": 1987,
+    "value": 0.0962,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1987: 9.62"
+   },
+   {
+    "year": 1988,
+    "value": 0.1031,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1988: 10.31"
+   },
+   {
+    "year": 1989,
+    "value": 0.0965,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1989: 9.65"
+   },
+   {
+    "year": 1990,
+    "value": 0.0815,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1990: 8.15"
+   },
+   {
+    "year": 1991,
+    "value": 0.0811,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1991: 8.11"
+   },
+   {
+    "year": 1992,
+    "value": 0.0785,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1992: 7.85"
+   },
+   {
+    "year": 1993,
+    "value": 0.0861,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1993: 8.61"
+   },
+   {
+    "year": 1994,
+    "value": 0.109,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1994: 10.9"
+   },
+   {
+    "year": 1995,
+    "value": 0.1175,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1995: 11.75"
+   },
+   {
+    "year": 1996,
+    "value": 0.107,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1996: 10.7"
+   },
+   {
+    "year": 1997,
+    "value": 0.1156,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1997: 11.56"
+   },
+   {
+    "year": 1998,
+    "value": 0.117,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1998: 11.7"
+   },
+   {
+    "year": 1999,
+    "value": 0.1186,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "1999: 11.86"
+   },
+   {
+    "year": 2000,
+    "value": 0.103,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2000: 10.3"
+   },
+   {
+    "year": 2001,
+    "value": 0.0897,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2001: 8.97"
+   },
+   {
+    "year": 2002,
+    "value": 0.0937,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2002: 9.37"
+   },
+   {
+    "year": 2003,
+    "value": 0.1069,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2003: 10.69"
+   },
+   {
+    "year": 2004,
+    "value": 0.114,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2004: 11.4"
+   },
+   {
+    "year": 2005,
+    "value": 0.1188,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2005: 11.88"
+   },
+   {
+    "year": 2006,
+    "value": 0.1305,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2006: 13.05"
+   },
+   {
+    "year": 2007,
+    "value": 0.1247,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2007: 12.47"
+   },
+   {
+    "year": 2008,
+    "value": 0.1143,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2008: 11.43"
+   },
+   {
+    "year": 2009,
+    "value": 0.0994,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2009: 9.94"
+   },
+   {
+    "year": 2010,
+    "value": 0.1119,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2010: 11.19"
+   },
+   {
+    "year": 2011,
+    "value": 0.1063,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2011: 10.63"
+   },
+   {
+    "year": 2012,
+    "value": 0.0999,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2012: 9.99"
+   },
+   {
+    "year": 2013,
+    "value": 0.0999,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2013: 9.99"
+   },
+   {
+    "year": 2014,
+    "value": 0.1006,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2014: 10.06"
+   },
+   {
+    "year": 2015,
+    "value": 0.1058,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2015: 10.58"
+   },
+   {
+    "year": 2016,
+    "value": 0.092,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2016: 9.2"
+   },
+   {
+    "year": 2017,
+    "value": 0.1002,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2017: 10.02"
+   },
+   {
+    "year": 2018,
+    "value": 0.0963,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2018: 9.63"
+   },
+   {
+    "year": 2019,
+    "value": 0.1039,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2019: 10.39"
+   },
+   {
+    "year": 2020,
+    "value": 0.1039,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2020: 10.39"
+   },
+   {
+    "year": 2021,
+    "value": 0.1012,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2021: 10.12"
+   },
+   {
+    "year": 2022,
+    "value": 0.0974,
+    "concept": "Top 1% share of pre-tax national income (after pensions and social insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database (2026) via Our World in Data, non-extrapolated column",
+    "quote": "2022: 9.74"
+   }
+  ]
+ },
+ "notes": "Gini: OECD IDD, current income definition. Survey years only. Method changes from METH2011 (1975-2011) to METH2012 (2013 on), so compare levels across that point with care. 2012 and the 1960s are missing. Statistics Sweden has a longer annual disposable Gini, not used here to keep one source for both Ginis. Tax: OECD Revenue Statistics starts in 1965. Cash transfers: public SOCX cash benefits only (mandatory private cash benefits left out), 1980-2021. Unemployment: OECD Economic Outlook annual series; early years may rest on older national surveys or linked data, and survey breaks were not checked. Forecast years after 2024 left out. Top 1%: extrapolated years (2023-2024) left out; this is not a tax-return or household-survey share."
+}

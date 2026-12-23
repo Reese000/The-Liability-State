@@ -1,0 +1,1266 @@
+{
+ "country": "India",
+ "series": {
+  "gini_disposable": [],
+  "gini_market": [
+   {
+    "year": 1960,
+    "value": 0.4884,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1960,0.4884"
+   },
+   {
+    "year": 1961,
+    "value": 0.4882,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1961,0.4882"
+   },
+   {
+    "year": 1962,
+    "value": 0.483,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1962,0.483"
+   },
+   {
+    "year": 1965,
+    "value": 0.4705,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1965,0.4705"
+   },
+   {
+    "year": 1966,
+    "value": 0.4742,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1966,0.4742"
+   },
+   {
+    "year": 1967,
+    "value": 0.4729,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1967,0.4729"
+   },
+   {
+    "year": 1968,
+    "value": 0.4674,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1968,0.4674"
+   },
+   {
+    "year": 1977,
+    "value": 0.4604,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1977,0.4604"
+   },
+   {
+    "year": 1983,
+    "value": 0.4722,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1983,0.4722"
+   },
+   {
+    "year": 1984,
+    "value": 0.4576,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1984,0.4576"
+   },
+   {
+    "year": 1985,
+    "value": 0.4695,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1985,0.4695"
+   },
+   {
+    "year": 1986,
+    "value": 0.4722,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1986,0.4722"
+   },
+   {
+    "year": 1987,
+    "value": 0.4678,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1987,0.4678"
+   },
+   {
+    "year": 1988,
+    "value": 0.4754,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1988,0.4754"
+   },
+   {
+    "year": 1989,
+    "value": 0.4755,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1989,0.4755"
+   },
+   {
+    "year": 1990,
+    "value": 0.4607,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1990,0.4607"
+   },
+   {
+    "year": 1991,
+    "value": 0.4648,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1991,0.4648"
+   },
+   {
+    "year": 1992,
+    "value": 0.4717,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1992,0.4717"
+   },
+   {
+    "year": 1993,
+    "value": 0.4853,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1993,0.4853"
+   },
+   {
+    "year": 1994,
+    "value": 0.4964,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1994,0.4964"
+   },
+   {
+    "year": 1995,
+    "value": 0.4967,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1995,0.4967"
+   },
+   {
+    "year": 1996,
+    "value": 0.4938,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1996,0.4938"
+   },
+   {
+    "year": 1997,
+    "value": 0.4999,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1997,0.4999"
+   },
+   {
+    "year": 1998,
+    "value": 0.5038,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1998,0.5038"
+   },
+   {
+    "year": 2017,
+    "value": 0.6528,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2017,0.6528"
+   },
+   {
+    "year": 2018,
+    "value": 0.6445,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2018,0.6445"
+   },
+   {
+    "year": 2019,
+    "value": 0.6399,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2019,0.6399"
+   },
+   {
+    "year": 2020,
+    "value": 0.6302,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2020,0.6302"
+   },
+   {
+    "year": 2021,
+    "value": 0.6437,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://wid.world/bulk_download/WID_data_IN.csv",
+    "source_title": "World Inequality Database, India file",
+    "quote": "IN;gptinc992j;p0p100;2021;0.6437"
+   },
+   {
+    "year": 2022,
+    "value": 0.6392,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2022,0.6392"
+   }
+  ],
+  "tax_gdp": [
+   {
+    "year": 1981,
+    "value": 0.13821,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1981,13.821044"
+   },
+   {
+    "year": 1982,
+    "value": 0.140179,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1982,14.017903"
+   },
+   {
+    "year": 1983,
+    "value": 0.137659,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1983,13.76594"
+   },
+   {
+    "year": 1984,
+    "value": 0.140232,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1984,14.023157"
+   },
+   {
+    "year": 1985,
+    "value": 0.148951,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1985,14.89509"
+   },
+   {
+    "year": 1986,
+    "value": 0.154324,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1986,15.432359"
+   },
+   {
+    "year": 1987,
+    "value": 0.155882,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1987,15.588195"
+   },
+   {
+    "year": 1988,
+    "value": 0.15409,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1988,15.40898"
+   },
+   {
+    "year": 1989,
+    "value": 0.155441,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1989,15.544113"
+   },
+   {
+    "year": 1990,
+    "value": 0.151162,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1990,15.11621"
+   },
+   {
+    "year": 1991,
+    "value": 0.153447,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1991,15.344728"
+   },
+   {
+    "year": 1992,
+    "value": 0.148732,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1992,14.873226"
+   },
+   {
+    "year": 1993,
+    "value": 0.137983,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1993,13.798331"
+   },
+   {
+    "year": 1994,
+    "value": 0.143508,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1994,14.35075"
+   },
+   {
+    "year": 1995,
+    "value": 0.144447,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1995,14.444749"
+   },
+   {
+    "year": 1996,
+    "value": 0.142857,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1996,14.285714"
+   },
+   {
+    "year": 1997,
+    "value": 0.139757,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1997,13.975694"
+   },
+   {
+    "year": 1998,
+    "value": 0.129908,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1998,12.990803"
+   },
+   {
+    "year": 1999,
+    "value": 0.137623,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,1999,13.762335"
+   },
+   {
+    "year": 2000,
+    "value": 0.142275,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2000,14.227507"
+   },
+   {
+    "year": 2001,
+    "value": 0.135817,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2001,13.581659"
+   },
+   {
+    "year": 2002,
+    "value": 0.141278,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2002,14.127842"
+   },
+   {
+    "year": 2003,
+    "value": 0.148768,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2003,14.876832"
+   },
+   {
+    "year": 2004,
+    "value": 0.159454,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2004,15.945367"
+   },
+   {
+    "year": 2005,
+    "value": 0.166482,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2005,16.648165"
+   },
+   {
+    "year": 2006,
+    "value": 0.178217,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2006,17.821667"
+   },
+   {
+    "year": 2007,
+    "value": 0.18813,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2007,18.81298"
+   },
+   {
+    "year": 2008,
+    "value": 0.175875,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2008,17.587515"
+   },
+   {
+    "year": 2009,
+    "value": 0.162326,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2009,16.23257"
+   },
+   {
+    "year": 2010,
+    "value": 0.172266,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2010,17.226618"
+   },
+   {
+    "year": 2011,
+    "value": 0.174193,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2011,17.419283"
+   },
+   {
+    "year": 2012,
+    "value": 0.171011,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2012,17.101084"
+   },
+   {
+    "year": 2013,
+    "value": 0.174608,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2013,17.460844"
+   },
+   {
+    "year": 2014,
+    "value": 0.163407,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2014,16.340727"
+   },
+   {
+    "year": 2015,
+    "value": 0.168261,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2015,16.82615"
+   },
+   {
+    "year": 2016,
+    "value": 0.173678,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2016,17.367844"
+   },
+   {
+    "year": 2017,
+    "value": 0.17552,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2017,17.552008"
+   },
+   {
+    "year": 2018,
+    "value": 0.170217,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2018,17.02165"
+   },
+   {
+    "year": 2019,
+    "value": 0.169788,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2019,16.978771"
+   },
+   {
+    "year": 2020,
+    "value": 0.161599,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2020,16.15993"
+   },
+   {
+    "year": 2021,
+    "value": 0.172054,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2021,17.205437"
+   },
+   {
+    "year": 2022,
+    "value": 0.172845,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2022,17.284452"
+   },
+   {
+    "year": 2023,
+    "value": 0.173213,
+    "concept": "General government tax revenue incl. social contributions, share of GDP",
+    "source_url": "https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider.csv?csvType=full",
+    "source_title": "UNU-WIDER Government Revenue Dataset via Our World in Data",
+    "quote": "India,IND,2023,17.321297"
+   }
+  ],
+  "cash_transfers_gdp": [],
+  "unemployment": [
+   {
+    "year": 1994,
+    "value": 0.02147,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); NSS employment survey",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "1994: 2.147 (source BX:2228)"
+   },
+   {
+    "year": 2000,
+    "value": 0.02731,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); NSS employment survey",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2000: 2.731 (source BX:2228)"
+   },
+   {
+    "year": 2005,
+    "value": 0.03804,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); NSS employment survey",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2005: 3.804 (source BX:2228)"
+   },
+   {
+    "year": 2010,
+    "value": 0.03115,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); NSS employment survey",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2010: 3.115 (source BX:2228)"
+   },
+   {
+    "year": 2012,
+    "value": 0.03222,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); NSS employment survey",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2012: 3.222 (source BX:2228)"
+   },
+   {
+    "year": 2018,
+    "value": 0.07652,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); PLFS; do not assume comparable with the NSS years",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2018: 7.652 (source BA:14121)"
+   },
+   {
+    "year": 2019,
+    "value": 0.0651,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); PLFS; do not assume comparable with the NSS years",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2019: 6.51 (source BA:14121)"
+   },
+   {
+    "year": 2020,
+    "value": 0.07859,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); PLFS; do not assume comparable with the NSS years",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2020: 7.859 (source BA:14121)"
+   },
+   {
+    "year": 2021,
+    "value": 0.0638,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); PLFS; do not assume comparable with the NSS years",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2021: 6.38 (source BA:14121)"
+   },
+   {
+    "year": 2022,
+    "value": 0.04822,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); PLFS; do not assume comparable with the NSS years",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2022: 4.822 (source BA:14121)"
+   },
+   {
+    "year": 2023,
+    "value": 0.04172,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); PLFS; do not assume comparable with the NSS years",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2023: 4.172 (source BA:14121)"
+   },
+   {
+    "year": 2024,
+    "value": 0.04173,
+    "concept": "Unemployment rate, both sexes, age 15+, ILOSTAT survey-based (not modelled); PLFS; do not assume comparable with the NSS years",
+    "source_url": "https://rplumber.ilo.org/data/indicator/?ref_area=IND&format=.csv&id=UNE_DEAP_SEX_AGE_RT_A",
+    "source_title": "ILOSTAT UNE_DEAP_SEX_AGE_RT_A, India",
+    "quote": "2024: 4.173 (source BA:14121)"
+   }
+  ],
+  "top1_income_share": [
+   {
+    "year": 1960,
+    "value": 0.1354,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1960,13.54"
+   },
+   {
+    "year": 1961,
+    "value": 0.1303,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1961,13.03"
+   },
+   {
+    "year": 1962,
+    "value": 0.1291,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1962,12.91"
+   },
+   {
+    "year": 1965,
+    "value": 0.1299,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1965,12.99"
+   },
+   {
+    "year": 1966,
+    "value": 0.1326,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1966,13.26"
+   },
+   {
+    "year": 1967,
+    "value": 0.1294,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1967,12.94"
+   },
+   {
+    "year": 1968,
+    "value": 0.1246,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1968,12.46"
+   },
+   {
+    "year": 1971,
+    "value": 0.1171,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1971,11.71"
+   },
+   {
+    "year": 1974,
+    "value": 0.1042,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1974,10.42"
+   },
+   {
+    "year": 1975,
+    "value": 0.107,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1975,10.7"
+   },
+   {
+    "year": 1976,
+    "value": 0.1056,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1976,10.56"
+   },
+   {
+    "year": 1977,
+    "value": 0.1001,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1977,10.01"
+   },
+   {
+    "year": 1978,
+    "value": 0.0952,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1978,9.52"
+   },
+   {
+    "year": 1979,
+    "value": 0.0824,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1979,8.24"
+   },
+   {
+    "year": 1980,
+    "value": 0.0754,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1980,7.54"
+   },
+   {
+    "year": 1981,
+    "value": 0.0688,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1981,6.88"
+   },
+   {
+    "year": 1982,
+    "value": 0.0628,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1982,6.28"
+   },
+   {
+    "year": 1983,
+    "value": 0.1057,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1983,10.57"
+   },
+   {
+    "year": 1984,
+    "value": 0.0912,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1984,9.12"
+   },
+   {
+    "year": 1985,
+    "value": 0.1072,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1985,10.72"
+   },
+   {
+    "year": 1986,
+    "value": 0.1109,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1986,11.09"
+   },
+   {
+    "year": 1987,
+    "value": 0.1059,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1987,10.59"
+   },
+   {
+    "year": 1988,
+    "value": 0.114,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1988,11.4"
+   },
+   {
+    "year": 1989,
+    "value": 0.1131,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1989,11.31"
+   },
+   {
+    "year": 1990,
+    "value": 0.1074,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1990,10.74"
+   },
+   {
+    "year": 1991,
+    "value": 0.1044,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1991,10.44"
+   },
+   {
+    "year": 1992,
+    "value": 0.1027,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1992,10.27"
+   },
+   {
+    "year": 1993,
+    "value": 0.1279,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1993,12.79"
+   },
+   {
+    "year": 1994,
+    "value": 0.1267,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1994,12.67"
+   },
+   {
+    "year": 1995,
+    "value": 0.1335,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1995,13.35"
+   },
+   {
+    "year": 1996,
+    "value": 0.1356,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1996,13.56"
+   },
+   {
+    "year": 1997,
+    "value": 0.1419,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1997,14.19"
+   },
+   {
+    "year": 1998,
+    "value": 0.1473,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,1998,14.73"
+   },
+   {
+    "year": 2012,
+    "value": 0.217,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2012,21.7"
+   },
+   {
+    "year": 2013,
+    "value": 0.22,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2013,22"
+   },
+   {
+    "year": 2014,
+    "value": 0.2173,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2014,21.73"
+   },
+   {
+    "year": 2015,
+    "value": 0.221,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2015,22.1"
+   },
+   {
+    "year": 2016,
+    "value": 0.2264,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2016,22.64"
+   },
+   {
+    "year": 2017,
+    "value": 0.2265,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2017,22.65"
+   },
+   {
+    "year": 2018,
+    "value": 0.2278,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2018,22.78"
+   },
+   {
+    "year": 2019,
+    "value": 0.2203,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2019,22.03"
+   },
+   {
+    "year": 2020,
+    "value": 0.2199,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2020,21.99"
+   },
+   {
+    "year": 2021,
+    "value": 0.2422,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://wid.world/bulk_download/WID_data_IN.csv",
+    "source_title": "World Inequality Database, India file",
+    "quote": "IN;sptinc992j;p99p100;2021;0.2422"
+   },
+   {
+    "year": 2022,
+    "value": 0.2375,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://wid.world/bulk_download/WID_data_IN.csv",
+    "source_title": "World Inequality Database, India file",
+    "quote": "IN;sptinc992j;p99p100;2022;0.2375"
+   }
+  ]
+ },
+ "notes": "gini_disposable is a CONSUMPTION Gini throughout. The World Bank's survey comparability groups change between several rounds (1977, 1983, 1987, 1993-2009, 2011, 2022-23), so level changes are partly method changes. gini_market and top1_income_share are WID pre-tax income estimates (built from tax data and surveys); they are not comparable with the consumption Gini, and the gap between them must not be read as redistribution. tax_gdp starts in 1981 in this source. cash_transfers_gdp has one point only: central budgetary government, excludes states, so it understates general government; no comparable general-government cash benefit series was opened (IMF GFS shows zeros for 2002, treated as not reported; OECD page returned 403). unemployment: ILOSTAT survey years only; possible break between 2012 (NSS) and 2018 (PLFS). National usual-status (principal plus subsidiary) rates, all ages, rural+urban, from the PLFS 2023-24 annual report (a different concept, not mixed in): 2017-18 6.1, 2018-19 5.8, 2019-20 4.8, 2020-21 4.2, 2021-22 4.1, 2022-23 3.2, 2023-24 3.2 percent. PLFS 2017-18 Statement 31 gives 1972-73 to 2011-12 only by rural/urban and sex. Survey years are as labelled by the source (survey or fiscal years may span two calendar years).\nChange: moved all 9 gini_disposable entries to alternates.gini_consumption. They match the World Bank figures, but they are a consumption Gini, not a disposable income Gini.\nChange: moved the one cash_transfers_gdp entry (2022) to alternates. The figure matches IMF GFS, but it is central budgetary government only and includes employer social benefits; not general government cash benefits.\nChange: gini_market 2021 0.632 -> 0.6437. The publisher (WID) has revised the figure with tax and survey data for that year; the copy at Our World in Data is older.\nChange: top1_income_share 2021 0.2213 -> 0.2422. The publisher (WID) has revised the figure with tax and survey data for that year; the copy at Our World in Data is older.\nChange: top1_income_share 2022 0.2307 -> 0.2375. The publisher (WID) has revised the figure with tax and survey data for that year; the copy at Our World in Data is older.\nChange: moved gini_market 2005 to alternates. The source paper (Bharti et al. 2024) builds the 2005 tax distribution from survey growth rates because no tax tables exist.\nChange: moved top1_income_share 2005 to alternates. The source paper (Bharti et al. 2024) builds the 2005 tax distribution from survey growth rates because no tax tables exist.\nChange: moved gini_market 2012-2016 to alternates. The paper says survey incomes for 2011-2017 are interpolated.\nChange: moved gini_market 1971, 1974-1976 and 1978-1982 to alternates. No consumption survey is listed for these years in the survey database the paper uses before 1983, and the paper interpolates survey incomes in such years.",
+ "alternates": {
+  "gini_consumption": [
+   {
+    "year": 1977,
+    "value": 0.297,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "1977: 29.7"
+   },
+   {
+    "year": 1983,
+    "value": 0.272,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "1983: 27.2"
+   },
+   {
+    "year": 1987,
+    "value": 0.275,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "1987: 27.5"
+   },
+   {
+    "year": 1993,
+    "value": 0.261,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "1993: 26.1"
+   },
+   {
+    "year": 2004,
+    "value": 0.277,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "2004: 27.7"
+   },
+   {
+    "year": 2009,
+    "value": 0.278,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "2009: 27.8"
+   },
+   {
+    "year": 2011,
+    "value": 0.288,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "2011: 28.8"
+   },
+   {
+    "year": 2022,
+    "value": 0.255,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "2022: 25.5"
+   },
+   {
+    "year": 2023,
+    "value": 0.23,
+    "concept": "CONSUMPTION Gini, per person, household survey (not disposable income)",
+    "source_url": "https://api.worldbank.org/v2/country/IND/indicator/SI.POV.GINI?format=json&per_page=100",
+    "source_title": "World Bank SI.POV.GINI (PIP), India",
+    "quote": "2023: 23"
+   }
+  ],
+  "social_benefits_central_gdp": [
+   {
+    "year": 2022,
+    "value": 0.02489,
+    "concept": "Social benefits expense (GFS G27: social security 1.175 + social assistance 0.325 + employer-related 0.988), CENTRAL budgetary government only, share of GDP",
+    "source_url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,GFS_SOO/IND.....A?startPeriod=1960",
+    "source_title": "IMF Government Finance Statistics, Statement of Operations, India",
+    "quote": "S1311B G27_T POGDP_PT 2022: 2.489"
+   }
+  ],
+  "gini_market_estimated": [
+   {
+    "year": 2005,
+    "value": 0.5562,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2005,0.5562"
+   },
+   {
+    "year": 2012,
+    "value": 0.6264,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2012,0.6264"
+   },
+   {
+    "year": 2013,
+    "value": 0.6279,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2013,0.6279"
+   },
+   {
+    "year": 2014,
+    "value": 0.6336,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2014,0.6336"
+   },
+   {
+    "year": 2015,
+    "value": 0.6382,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2015,0.6382"
+   },
+   {
+    "year": 2016,
+    "value": 0.6487,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,2016,0.6487"
+   },
+   {
+    "year": 1971,
+    "value": 0.4617,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1971,0.4617"
+   },
+   {
+    "year": 1974,
+    "value": 0.4592,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1974,0.4592"
+   },
+   {
+    "year": 1975,
+    "value": 0.4604,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1975,0.4604"
+   },
+   {
+    "year": 1976,
+    "value": 0.4621,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1976,0.4621"
+   },
+   {
+    "year": 1978,
+    "value": 0.4568,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1978,0.4568"
+   },
+   {
+    "year": 1979,
+    "value": 0.4459,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1979,0.4459"
+   },
+   {
+    "year": 1980,
+    "value": 0.4405,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1980,0.4405"
+   },
+   {
+    "year": 1981,
+    "value": 0.4348,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1981,0.4348"
+   },
+   {
+    "year": 1982,
+    "value": 0.4302,
+    "concept": "Gini of pre-tax national income, adults (after pensions and unemployment insurance, before other taxes and transfers)",
+    "source_url": "https://ourworldindata.org/grapher/gini-coefficient-wid.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data",
+    "quote": "India,IND,1982,0.4302"
+   }
+  ],
+  "top1_income_share_estimated": [
+   {
+    "year": 2005,
+    "value": 0.1971,
+    "concept": "Share of pre-tax national income going to the top 1% of adults",
+    "source_url": "https://ourworldindata.org/grapher/income-share-top-1-before-tax-wid-extrapolations.csv?csvType=full",
+    "source_title": "World Inequality Database via Our World in Data (non-projected column)",
+    "quote": "India,IND,2005,19.71"
+   }
+  ]
+ }
+}
