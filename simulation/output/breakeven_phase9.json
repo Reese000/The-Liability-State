@@ -1,0 +1,1548 @@
+{
+ "joint": {
+  "against": {
+   "means": {
+    "LS_A": {
+     "bottom_tenth": 10020.0,
+     "consumption_tenth": 10600.0,
+     "gini_net": 0.565,
+     "harm_caused": 290.5,
+     "harm_uncompensated": 0.4081,
+     "hours": 1.245,
+     "median_consumption": 61620.0,
+     "median_less_effort": 57360.0,
+     "median_net_income": 65420.0,
+     "median_wealth": 107300.0,
+     "output": 131700.0,
+     "poverty_absolute": 0.2405,
+     "poverty_consumption": 0.2374,
+     "top1_wealth": 0.4122
+    },
+    "LS_B": {
+     "bottom_tenth": 11920.0,
+     "consumption_tenth": 12470.0,
+     "gini_net": 0.5531,
+     "harm_caused": 290.5,
+     "harm_uncompensated": 0.4081,
+     "hours": 1.242,
+     "median_consumption": 63070.0,
+     "median_less_effort": 59770.0,
+     "median_net_income": 67670.0,
+     "median_wealth": 99010.0,
+     "output": 131700.0,
+     "poverty_absolute": 0.2243,
+     "poverty_consumption": 0.2223,
+     "top1_wealth": 0.4299
+    },
+    "Nordic": {
+     "bottom_tenth": 39070.0,
+     "consumption_tenth": 39100.0,
+     "gini_net": 0.3174,
+     "harm_caused": 233.8,
+     "harm_uncompensated": 0.2,
+     "hours": 0.8292,
+     "median_consumption": 60930.0,
+     "median_less_effort": 66500.0,
+     "median_net_income": 63050.0,
+     "median_wealth": 56980.0,
+     "output": 105700.0,
+     "poverty_absolute": 0.00293,
+     "poverty_consumption": 0.00154,
+     "top1_wealth": 0.4541
+    },
+    "Singapore": {
+     "bottom_tenth": 22710.0,
+     "consumption_tenth": 23350.0,
+     "gini_net": 0.4692,
+     "harm_caused": 244.5,
+     "harm_uncompensated": 0.1813,
+     "hours": 1.195,
+     "median_consumption": 68600.0,
+     "median_less_effort": 71580.0,
+     "median_net_income": 77930.0,
+     "median_wealth": 193000.0,
+     "output": 134100.0,
+     "poverty_absolute": 0.1216,
+     "poverty_consumption": 0.1082,
+     "top1_wealth": 0.3581
+    },
+    "UBI_VAT": {
+     "bottom_tenth": 18670.0,
+     "consumption_tenth": 19000.0,
+     "gini_net": 0.4946,
+     "harm_caused": 288.5,
+     "harm_uncompensated": 0.4076,
+     "hours": 1.176,
+     "median_consumption": 66590.0,
+     "median_less_effort": 65460.0,
+     "median_net_income": 71460.0,
+     "median_wealth": 147400.0,
+     "output": 143300.0,
+     "poverty_absolute": 0.1694,
+     "poverty_consumption": 0.1458,
+     "top1_wealth": 0.3644
+    },
+    "US": {
+     "bottom_tenth": 29540.0,
+     "consumption_tenth": 29590.0,
+     "gini_net": 0.3862,
+     "harm_caused": 284.9,
+     "harm_uncompensated": 0.4069,
+     "hours": 1.0,
+     "median_consumption": 62200.0,
+     "median_less_effort": 64570.0,
+     "median_net_income": 64570.0,
+     "median_wealth": 63880.0,
+     "output": 114900.0,
+     "poverty_absolute": 0.07022,
+     "poverty_consumption": 0.05911,
+     "top1_wealth": 0.4389
+    }
+   },
+   "share_of_seeds_better": {
+    "LS_A vs Nordic": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.0,
+     "median_consumption": 0.8,
+     "median_less_effort": 0.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 1.0
+    },
+    "LS_A vs Singapore": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.0,
+     "median_consumption": 0.0,
+     "median_less_effort": 0.0,
+     "median_net_income": 0.0,
+     "median_wealth": 0.0,
+     "output": 0.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 0.0
+    },
+    "LS_A vs UBI_VAT": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.2,
+     "median_consumption": 0.0,
+     "median_less_effort": 0.0,
+     "median_net_income": 0.0,
+     "median_wealth": 0.0,
+     "output": 0.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 0.0
+    },
+    "LS_A vs US": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.2,
+     "median_consumption": 0.2,
+     "median_less_effort": 0.0,
+     "median_net_income": 0.6,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 1.0
+    },
+    "LS_B vs Nordic": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 0.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 1.0
+    },
+    "LS_B vs Singapore": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.0,
+     "median_consumption": 0.0,
+     "median_less_effort": 0.0,
+     "median_net_income": 0.0,
+     "median_wealth": 0.0,
+     "output": 0.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 0.0
+    },
+    "LS_B vs UBI_VAT": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.2,
+     "median_consumption": 0.0,
+     "median_less_effort": 0.0,
+     "median_net_income": 0.0,
+     "median_wealth": 0.0,
+     "output": 0.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 0.0
+    },
+    "LS_B vs US": {
+     "bottom_tenth": 0.0,
+     "consumption_tenth": 0.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.0,
+     "harm_uncompensated": 0.2,
+     "median_consumption": 0.6,
+     "median_less_effort": 0.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 0.0,
+     "poverty_consumption": 0.0,
+     "top1_wealth": 0.8
+    }
+   },
+   "variants": [
+    "hours_as_measured",
+    "police_paid",
+    "claims_as_us",
+    "open_capital_liability",
+    "rich_return",
+    "land_low",
+    "other_state_full",
+    "cartel"
+   ]
+  },
+  "for": {
+   "means": {
+    "LS_A": {
+     "bottom_tenth": 26260.0,
+     "consumption_tenth": 26060.0,
+     "gini_net": 0.4377,
+     "harm_caused": 218.3,
+     "harm_uncompensated": 0.03497,
+     "hours": 1.448,
+     "median_consumption": 85790.0,
+     "median_less_effort": 77830.0,
+     "median_net_income": 92210.0,
+     "median_wealth": 288900.0,
+     "output": 171300.0,
+     "poverty_absolute": 0.05718,
+     "poverty_consumption": 0.05109,
+     "top1_wealth": 0.1845
+    },
+    "LS_B": {
+     "bottom_tenth": 27740.0,
+     "consumption_tenth": 27600.0,
+     "gini_net": 0.4305,
+     "harm_caused": 218.3,
+     "harm_uncompensated": 0.03497,
+     "hours": 1.448,
+     "median_consumption": 86920.0,
+     "median_less_effort": 79090.0,
+     "median_net_income": 93830.0,
+     "median_wealth": 317400.0,
+     "output": 172900.0,
+     "poverty_absolute": 0.0527,
+     "poverty_consumption": 0.04584,
+     "top1_wealth": 0.1775
+    },
+    "Nordic": {
+     "bottom_tenth": 19150.0,
+     "consumption_tenth": 19210.0,
+     "gini_net": 0.3757,
+     "harm_caused": 230.9,
+     "harm_uncompensated": 0.2,
+     "hours": 0.7182,
+     "median_consumption": 41780.0,
+     "median_less_effort": 49970.0,
+     "median_net_income": 43930.0,
+     "median_wealth": 78810.0,
+     "output": 93410.0,
+     "poverty_absolute": 0.2392,
+     "poverty_consumption": 0.2409,
+     "top1_wealth": 0.2682
+    },
+    "Singapore": {
+     "bottom_tenth": 20380.0,
+     "consumption_tenth": 21460.0,
+     "gini_net": 0.4413,
+     "harm_caused": 245.7,
+     "harm_uncompensated": 0.1806,
+     "hours": 1.382,
+     "median_consumption": 75540.0,
+     "median_less_effort": 73030.0,
+     "median_net_income": 85650.0,
+     "median_wealth": 352200.0,
+     "output": 165400.0,
+     "poverty_absolute": 0.09548,
+     "poverty_consumption": 0.08419,
+     "top1_wealth": 0.1761
+    },
+    "UBI_VAT": {
+     "bottom_tenth": 25220.0,
+     "consumption_tenth": 25770.0,
+     "gini_net": 0.4438,
+     "harm_caused": 290.8,
+     "harm_uncompensated": 0.4083,
+     "hours": 1.324,
+     "median_consumption": 80790.0,
+     "median_less_effort": 75520.0,
+     "median_net_income": 85920.0,
+     "median_wealth": 257800.0,
+     "output": 163400.0,
+     "poverty_absolute": 0.06925,
+     "poverty_consumption": 0.0566,
+     "top1_wealth": 0.1948
+    },
+    "US": {
+     "bottom_tenth": 20930.0,
+     "consumption_tenth": 20990.0,
+     "gini_net": 0.3957,
+     "harm_caused": 284.9,
+     "harm_uncompensated": 0.4069,
+     "hours": 1.0,
+     "median_consumption": 56370.0,
+     "median_less_effort": 58980.0,
+     "median_net_income": 58980.0,
+     "median_wealth": 103100.0,
+     "output": 115100.0,
+     "poverty_absolute": 0.1276,
+     "poverty_consumption": 0.1124,
+     "top1_wealth": 0.2483
+    }
+   },
+   "share_of_seeds_better": {
+    "LS_A vs Nordic": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.8,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 1.0
+    },
+    "LS_A vs Singapore": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 1.0,
+     "harm_caused": 1.0,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 0.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 0.0
+    },
+    "LS_A vs UBI_VAT": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 1.0,
+     "harm_caused": 1.0,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 1.0
+    },
+    "LS_A vs US": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 0.0,
+     "harm_caused": 1.0,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 1.0
+    },
+    "LS_B vs Nordic": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 0.0,
+     "harm_caused": 0.8,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 1.0
+    },
+    "LS_B vs Singapore": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 1.0,
+     "harm_caused": 1.0,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 0.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 0.0
+    },
+    "LS_B vs UBI_VAT": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 1.0,
+     "harm_caused": 1.0,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 1.0
+    },
+    "LS_B vs US": {
+     "bottom_tenth": 1.0,
+     "consumption_tenth": 1.0,
+     "gini_net": 0.0,
+     "harm_caused": 1.0,
+     "harm_uncompensated": 1.0,
+     "median_consumption": 1.0,
+     "median_less_effort": 1.0,
+     "median_net_income": 1.0,
+     "median_wealth": 1.0,
+     "output": 1.0,
+     "poverty_absolute": 1.0,
+     "poverty_consumption": 1.0,
+     "top1_wealth": 1.0
+    }
+   },
+   "variants": [
+    "hours_high",
+    "services_half",
+    "claims_full",
+    "saving_responds",
+    "land_price_fixed",
+    "pensions_honoured"
+   ]
+  }
+ },
+ "scans": {
+  "hours_response": {
+   "better_than_US": {
+    "LS_A": {
+     "bottom_tenth": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "consumption_tenth": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "gini_net": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "median_consumption": [
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_less_effort": [
+      false,
+      false,
+      false,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_net_income": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "output": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "poverty_absolute": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "poverty_consumption": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ]
+    },
+    "LS_B": {
+     "bottom_tenth": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "consumption_tenth": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "gini_net": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "median_consumption": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_less_effort": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_net_income": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "output": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "poverty_absolute": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "poverty_consumption": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ]
+    }
+   },
+   "means": {
+    "LS_A": {
+     "bottom_tenth": [
+      10710.0,
+      11610.0,
+      12500.0,
+      13370.0,
+      14350.0,
+      16310.0,
+      18420.0,
+      20270.0
+     ],
+     "consumption_tenth": [
+      11320.0,
+      12260.0,
+      13190.0,
+      14080.0,
+      15100.0,
+      17130.0,
+      19230.0,
+      20990.0
+     ],
+     "gini_net": [
+      0.4815,
+      0.4787,
+      0.4764,
+      0.4744,
+      0.4721,
+      0.468,
+      0.4647,
+      0.4598
+     ],
+     "hours": [
+      1.0,
+      1.038,
+      1.076,
+      1.116,
+      1.156,
+      1.241,
+      1.327,
+      1.388
+     ],
+     "median_consumption": [
+      62560.0,
+      64380.0,
+      66230.0,
+      68060.0,
+      69990.0,
+      74080.0,
+      78400.0,
+      82160.0
+     ],
+     "median_less_effort": [
+      66330.0,
+      66940.0,
+      67620.0,
+      68340.0,
+      69070.0,
+      70660.0,
+      72320.0,
+      73630.0
+     ],
+     "median_net_income": [
+      66330.0,
+      68310.0,
+      70380.0,
+      72430.0,
+      74590.0,
+      79170.0,
+      83960.0,
+      87920.0
+     ],
+     "output": [
+      128500.0,
+      131900.0,
+      135400.0,
+      139000.0,
+      142700.0,
+      150500.0,
+      158800.0,
+      164400.0
+     ],
+     "poverty_absolute": [
+      0.2447,
+      0.2322,
+      0.2205,
+      0.2095,
+      0.1963,
+      0.1719,
+      0.1513,
+      0.1376
+     ],
+     "poverty_consumption": [
+      0.2384,
+      0.2256,
+      0.2139,
+      0.2017,
+      0.1873,
+      0.1558,
+      0.1339,
+      0.1214
+     ]
+    },
+    "LS_B": {
+     "bottom_tenth": [
+      14710.0,
+      15630.0,
+      16570.0,
+      17490.0,
+      18520.0,
+      20550.0,
+      22600.0,
+      24350.0
+     ],
+     "consumption_tenth": [
+      15050.0,
+      16030.0,
+      17000.0,
+      17940.0,
+      19010.0,
+      21110.0,
+      23170.0,
+      24870.0
+     ],
+     "gini_net": [
+      0.4598,
+      0.457,
+      0.4546,
+      0.4525,
+      0.4501,
+      0.4462,
+      0.4439,
+      0.4392
+     ],
+     "hours": [
+      1.0,
+      1.037,
+      1.075,
+      1.114,
+      1.154,
+      1.237,
+      1.324,
+      1.387
+     ],
+     "median_consumption": [
+      64160.0,
+      66030.0,
+      67930.0,
+      69860.0,
+      71870.0,
+      76050.0,
+      80350.0,
+      84090.0
+     ],
+     "median_less_effort": [
+      68690.0,
+      69500.0,
+      70330.0,
+      71160.0,
+      72020.0,
+      73840.0,
+      75640.0,
+      77070.0
+     ],
+     "median_net_income": [
+      68690.0,
+      70790.0,
+      72970.0,
+      75100.0,
+      77370.0,
+      82150.0,
+      87060.0,
+      91220.0
+     ],
+     "output": [
+      130300.0,
+      133800.0,
+      137400.0,
+      141100.0,
+      144900.0,
+      152900.0,
+      161400.0,
+      167100.0
+     ],
+     "poverty_absolute": [
+      0.2252,
+      0.2121,
+      0.199,
+      0.1863,
+      0.1733,
+      0.1488,
+      0.1283,
+      0.1117
+     ],
+     "poverty_consumption": [
+      0.2153,
+      0.202,
+      0.1889,
+      0.1756,
+      0.1581,
+      0.1269,
+      0.1082,
+      0.0958
+     ]
+    },
+    "US": {
+     "bottom_tenth": [
+      30210.0,
+      30210.0,
+      30210.0,
+      30210.0,
+      30210.0,
+      30210.0,
+      30210.0,
+      30210.0
+     ],
+     "consumption_tenth": [
+      30270.0,
+      30270.0,
+      30270.0,
+      30270.0,
+      30270.0,
+      30270.0,
+      30270.0,
+      30270.0
+     ],
+     "gini_net": [
+      0.3545,
+      0.3545,
+      0.3545,
+      0.3545,
+      0.3545,
+      0.3545,
+      0.3545,
+      0.3545
+     ],
+     "hours": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "median_consumption": [
+      65680.0,
+      65680.0,
+      65680.0,
+      65680.0,
+      65680.0,
+      65680.0,
+      65680.0,
+      65680.0
+     ],
+     "median_less_effort": [
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0
+     ],
+     "median_net_income": [
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0,
+      68300.0
+     ],
+     "output": [
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0
+     ],
+     "poverty_absolute": [
+      0.07961,
+      0.07961,
+      0.07961,
+      0.07961,
+      0.07961,
+      0.07961,
+      0.07961,
+      0.07961
+     ],
+     "poverty_consumption": [
+      0.06642,
+      0.06642,
+      0.06642,
+      0.06642,
+      0.06642,
+      0.06642,
+      0.06642,
+      0.06642
+     ]
+    }
+   },
+   "turns_over_at": {
+    "LS_A": {
+     "bottom_tenth": [],
+     "consumption_tenth": [],
+     "gini_net": [],
+     "median_consumption": [
+      0.17
+     ],
+     "median_less_effort": [
+      0.294
+     ],
+     "median_net_income": [
+      0.099
+     ],
+     "output": [],
+     "poverty_absolute": [],
+     "poverty_consumption": []
+    },
+    "LS_B": {
+     "bottom_tenth": [],
+     "consumption_tenth": [],
+     "gini_net": [],
+     "median_consumption": [
+      0.081
+     ],
+     "median_less_effort": [],
+     "median_net_income": [],
+     "output": [],
+     "poverty_absolute": [],
+     "poverty_consumption": []
+    }
+   },
+   "what": "share of the published response of hours to taxes and other income"
+  },
+  "service_value": {
+   "better_than_US": {
+    "LS_A": {
+     "bottom_tenth": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "consumption_tenth": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "gini_net": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "median_consumption": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_less_effort": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_net_income": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "output": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "poverty_absolute": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "poverty_consumption": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ]
+    },
+    "LS_B": {
+     "bottom_tenth": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "consumption_tenth": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "gini_net": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+     ],
+     "median_consumption": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_less_effort": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "median_net_income": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "output": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "poverty_absolute": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ],
+     "poverty_consumption": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false,
+      false
+     ]
+    }
+   },
+   "means": {
+    "LS_A": {
+     "bottom_tenth": [
+      18620.0,
+      18800.0,
+      18970.0,
+      19140.0,
+      19310.0,
+      19630.0,
+      19950.0,
+      20270.0
+     ],
+     "consumption_tenth": [
+      19720.0,
+      19860.0,
+      20000.0,
+      20130.0,
+      20260.0,
+      20510.0,
+      20750.0,
+      20990.0
+     ],
+     "gini_net": [
+      0.4648,
+      0.4641,
+      0.4634,
+      0.4628,
+      0.4623,
+      0.4614,
+      0.4606,
+      0.4598
+     ],
+     "hours": [
+      1.375,
+      1.378,
+      1.38,
+      1.382,
+      1.384,
+      1.386,
+      1.387,
+      1.388
+     ],
+     "median_consumption": [
+      80750.0,
+      80930.0,
+      81120.0,
+      81300.0,
+      81460.0,
+      81740.0,
+      81970.0,
+      82160.0
+     ],
+     "median_less_effort": [
+      73220.0,
+      73290.0,
+      73350.0,
+      73410.0,
+      73470.0,
+      73540.0,
+      73590.0,
+      73630.0
+     ],
+     "median_net_income": [
+      86580.0,
+      86780.0,
+      86970.0,
+      87170.0,
+      87360.0,
+      87630.0,
+      87790.0,
+      87920.0
+     ],
+     "output": [
+      163100.0,
+      163300.0,
+      163400.0,
+      163600.0,
+      163800.0,
+      164000.0,
+      164200.0,
+      164400.0
+     ],
+     "poverty_absolute": [
+      0.08308,
+      0.08748,
+      0.09228,
+      0.09713,
+      0.1024,
+      0.1134,
+      0.1254,
+      0.1376
+     ],
+     "poverty_consumption": [
+      0.06576,
+      0.07056,
+      0.07544,
+      0.08022,
+      0.08555,
+      0.0966,
+      0.1088,
+      0.1214
+     ]
+    },
+    "LS_B": {
+     "bottom_tenth": [
+      22420.0,
+      22620.0,
+      22820.0,
+      23020.0,
+      23220.0,
+      23600.0,
+      23980.0,
+      24350.0
+     ],
+     "consumption_tenth": [
+      23500.0,
+      23650.0,
+      23790.0,
+      23930.0,
+      24070.0,
+      24350.0,
+      24610.0,
+      24870.0
+     ],
+     "gini_net": [
+      0.4451,
+      0.4444,
+      0.4436,
+      0.4429,
+      0.4423,
+      0.4411,
+      0.4401,
+      0.4392
+     ],
+     "hours": [
+      1.37,
+      1.373,
+      1.376,
+      1.378,
+      1.38,
+      1.384,
+      1.386,
+      1.387
+     ],
+     "median_consumption": [
+      82620.0,
+      82800.0,
+      82990.0,
+      83160.0,
+      83340.0,
+      83640.0,
+      83920.0,
+      84090.0
+     ],
+     "median_less_effort": [
+      76520.0,
+      76590.0,
+      76670.0,
+      76740.0,
+      76810.0,
+      76930.0,
+      77020.0,
+      77070.0
+     ],
+     "median_net_income": [
+      89590.0,
+      89810.0,
+      90020.0,
+      90220.0,
+      90410.0,
+      90770.0,
+      91080.0,
+      91220.0
+     ],
+     "output": [
+      165600.0,
+      165800.0,
+      166000.0,
+      166200.0,
+      166300.0,
+      166700.0,
+      166900.0,
+      167100.0
+     ],
+     "poverty_absolute": [
+      0.06376,
+      0.06846,
+      0.07335,
+      0.07792,
+      0.08235,
+      0.09157,
+      0.1014,
+      0.1117
+     ],
+     "poverty_consumption": [
+      0.04753,
+      0.05158,
+      0.05557,
+      0.05959,
+      0.06394,
+      0.07362,
+      0.08482,
+      0.0958
+     ]
+    },
+    "US": {
+     "bottom_tenth": [
+      11720.0,
+      13560.0,
+      15410.0,
+      17260.0,
+      19110.0,
+      22810.0,
+      26510.0,
+      30210.0
+     ],
+     "consumption_tenth": [
+      11780.0,
+      13620.0,
+      15470.0,
+      17320.0,
+      19170.0,
+      22870.0,
+      26570.0,
+      30270.0
+     ],
+     "gini_net": [
+      0.4471,
+      0.4357,
+      0.4249,
+      0.4146,
+      0.4048,
+      0.3865,
+      0.3698,
+      0.3545
+     ],
+     "hours": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "median_consumption": [
+      47190.0,
+      49040.0,
+      50890.0,
+      52740.0,
+      54590.0,
+      58290.0,
+      61980.0,
+      65680.0
+     ],
+     "median_less_effort": [
+      49810.0,
+      51660.0,
+      53510.0,
+      55350.0,
+      57200.0,
+      60900.0,
+      64600.0,
+      68300.0
+     ],
+     "median_net_income": [
+      49810.0,
+      51660.0,
+      53510.0,
+      55350.0,
+      57200.0,
+      60900.0,
+      64600.0,
+      68300.0
+     ],
+     "output": [
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0,
+      115300.0
+     ],
+     "poverty_absolute": [
+      0.1817,
+      0.1701,
+      0.1589,
+      0.1481,
+      0.1376,
+      0.1175,
+      0.09824,
+      0.07961
+     ],
+     "poverty_consumption": [
+      0.1641,
+      0.1528,
+      0.1424,
+      0.132,
+      0.1222,
+      0.1024,
+      0.08399,
+      0.06642
+     ]
+    }
+   },
+   "turns_over_at": {
+    "LS_A": {
+     "bottom_tenth": [
+      0.412
+     ],
+     "consumption_tenth": [
+      0.463
+     ],
+     "gini_net": [],
+     "median_consumption": [],
+     "median_less_effort": [],
+     "median_net_income": [],
+     "output": [],
+     "poverty_absolute": [
+      0.626
+     ],
+     "poverty_consumption": [
+      0.638
+     ]
+    },
+    "LS_B": {
+     "bottom_tenth": [
+      0.648
+     ],
+     "consumption_tenth": [
+      0.686
+     ],
+     "gini_net": [
+      0.019
+     ],
+     "median_consumption": [],
+     "median_less_effort": [],
+     "median_net_income": [],
+     "output": [],
+     "poverty_absolute": [
+      0.778
+     ],
+     "poverty_consumption": [
+      0.794
+     ]
+    }
+   },
+   "what": "worth of public services as a share of their cost"
+  }
+ },
+ "seeds": 5,
+ "steps": [
+  0.0,
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.6,
+  0.8,
+  1.0
+ ],
+ "years": "31-40"
+}
