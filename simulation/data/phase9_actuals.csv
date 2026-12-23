@@ -1,0 +1,74 @@
+country,measure,value,year,source_url,source_title,note
+US,gini_disposable,0.3961,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+US,gini_disposable_working,0.3891,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+US,gini_disposable_old,0.4082,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+US,gini_market,0.512,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+US,poverty_survey,0.1808,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+US,poverty_survey_old,0.2309,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Sweden,gini_disposable,0.29,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Sweden,gini_disposable_working,0.283,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Sweden,gini_disposable_old,0.299,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Sweden,gini_market,0.439,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Sweden,poverty_survey,0.0835,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Sweden,poverty_survey_old,0.094,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Denmark,gini_disposable,0.2764,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Denmark,gini_disposable_working,0.2766,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Denmark,gini_disposable_old,0.252,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Denmark,gini_market,0.442,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Denmark,poverty_survey,0.0631,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Denmark,poverty_survey_old,0.0501,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Norway,gini_disposable,0.2623,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Norway,gini_disposable_working,0.2733,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Norway,gini_disposable_old,0.225,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Norway,gini_market,0.4335,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Norway,poverty_survey,0.0798,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Norway,poverty_survey_old,0.0406,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+UK,gini_disposable,0.3558,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+UK,gini_disposable_working,0.3575,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+UK,gini_disposable_old,0.3068,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+UK,gini_market,0.5122,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+UK,poverty_survey,0.107,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+UK,poverty_survey_old,0.1173,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Germany,gini_disposable,0.3091,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Germany,gini_disposable_working,0.312,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Germany,gini_disposable_old,0.3012,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Germany,gini_market,0.5047,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Germany,poverty_survey,0.1162,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Germany,poverty_survey_old,0.1314,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+France,gini_disposable,0.297,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+France,gini_disposable_working,0.299,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+France,gini_disposable_old,0.272,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+France,gini_market,0.524,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+France,poverty_survey,0.083,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+France,poverty_survey_old,0.061,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Japan,gini_disposable,0.338,2021,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Japan,gini_disposable_working,0.331,2021,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Japan,gini_disposable_old,0.337,2021,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Japan,gini_market,0.513,2021,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Japan,poverty_survey,0.154,2021,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Japan,poverty_survey_old,0.2,2021,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+South Korea,gini_disposable,0.324,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+South Korea,gini_disposable_working,0.303,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+South Korea,gini_disposable_old,0.383,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+South Korea,gini_market,0.396,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+South Korea,poverty_survey,0.149,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+South Korea,poverty_survey_old,0.397,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Brazil,gini_disposable,0.4512,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Brazil,gini_disposable_working,0.4451,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Brazil,gini_disposable_old,0.4036,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Brazil,gini_market,0.5232,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Brazil,poverty_survey,0.1923,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+Brazil,poverty_survey_old,0.0223,2022,"https://sdmx.oecd.org/public/rest/data/OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,1.0",OECD Income Distribution Database,
+US,hours,1291,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+Sweden,hours,1099,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+Denmark,hours,1059,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+Norway,hours,1070,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+UK,hours,1126,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+Germany,hours,1034,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+France,hours,1046,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+Japan,hours,1284,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+South Korea,hours,1302,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+Brazil,hours,1288,2024,"https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_ANN_HRS_WKD/all?format=csvfile",OECD average annual hours actually worked per worker,annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64
+China,hours,1461,2023,https://ourworldindata.org/grapher/annual-working-hours-per-worker.csv,"Our World in Data, annual working hours per worker","annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64; another series than the OECD one, not strictly comparable"
+India,hours,1345,2023,https://ourworldindata.org/grapher/annual-working-hours-per-worker.csv,"Our World in Data, annual working hours per worker","annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64; another series than the OECD one, not strictly comparable"
+Singapore,hours,1715,2023,https://ourworldindata.org/grapher/annual-working-hours-per-worker.csv,"Our World in Data, annual working hours per worker","annual hours per person aged 15-64 = hours per worker times the ILOSTAT employment rate at 15-64; another series than the OECD one, not strictly comparable"

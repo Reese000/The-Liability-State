@@ -56,6 +56,7 @@ CHECKS: List[Check] = [
     _c('test_money_creation_rates.py'),
     _c('test_money_creation.py', known='wealth effect below its own 1% threshold'),
     _c('test_injury_claims.py'),
+    _c('test_phase9.py'),
     _c('test_loan_repayment.py',
        known='outstanding principal is not lower with repayment on'),
     _c('check_parameter_sources.py'),
@@ -94,6 +95,8 @@ CHECKS: List[Check] = [
        known='AC-2: Phase 8 keeps no draw inside the income Gini band'),
     _t('validate_holdout.py', known='no better than a naive forecast'),
     _t('validate_top1_share.py', known='top-1% wealth share far too low'),
+    _t('validate_phase9.py',
+       known='hours respond twice too strongly, wealth shares drift down'),
 ]
 
 
