@@ -96,7 +96,7 @@ CHECKS: List[Check] = [
     _t('validate_holdout.py', known='no better than a naive forecast'),
     _t('validate_top1_share.py', known='top-1% wealth share far too low'),
     _t('validate_phase9.py',
-       known='hours respond twice too strongly, wealth shares drift down'),
+       known='old people come out too unequal, survey poverty is wrong, wealth shares drift down'),
 ]
 
 

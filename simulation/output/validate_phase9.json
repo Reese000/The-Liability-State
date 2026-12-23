@@ -1,242 +1,242 @@
 {
  "fitted": {
-  "Brazil": 0.8673,
-  "Denmark": 0.3002,
-  "France": 0.5579,
-  "Germany": 0.5833,
-  "Japan": 0.6204,
+  "Brazil": 0.8518,
+  "Denmark": 0.5499,
+  "France": 0.621,
+  "Germany": 0.6068,
+  "Japan": 0.6518,
   "Norway": 0.3002,
-  "South Korea": 0.3002,
-  "Sweden": 0.5766,
-  "UK": 0.7804,
-  "US": 0.7839
+  "South Korea": 0.5487,
+  "Sweden": 0.5893,
+  "UK": 0.8007,
+  "US": 0.815
  },
  "measures": {
   "gini_disposable": {
-   "bias": 0.0076,
-   "correlation": 0.941,
+   "bias": 0.0203,
+   "correlation": 0.871,
    "countries": {
     "Brazil": {
-     "guess": 0.4039,
+     "guess": 0.3972,
      "measured": 0.4512,
-     "model": 0.4178
+     "model": 0.3984
     },
     "Denmark": {
-     "guess": 0.3115,
+     "guess": 0.3122,
      "measured": 0.2764,
-     "model": 0.2904
+     "model": 0.3137
     },
     "France": {
-     "guess": 0.3473,
+     "guess": 0.348,
      "measured": 0.297,
-     "model": 0.2917
+     "model": 0.3145
     },
     "Germany": {
-     "guess": 0.3282,
+     "guess": 0.3288,
      "measured": 0.3091,
-     "model": 0.3405
+     "model": 0.3593
     },
     "Japan": {
-     "guess": 0.3071,
+     "guess": 0.3077,
      "measured": 0.338,
-     "model": 0.3648
+     "model": 0.3782
     },
     "Norway": {
-     "guess": 0.3073,
+     "guess": 0.3079,
      "measured": 0.2623,
-     "model": 0.2648
+     "model": 0.2863
     },
     "South Korea": {
-     "guess": 0.2722,
+     "guess": 0.2728,
      "measured": 0.324,
-     "model": 0.3376
+     "model": 0.338
     },
     "Sweden": {
-     "guess": 0.2907,
+     "guess": 0.2913,
      "measured": 0.29,
-     "model": 0.3142
+     "model": 0.3344
     },
     "UK": {
-     "guess": 0.3613,
+     "guess": 0.3621,
      "measured": 0.3558,
-     "model": 0.3506
+     "model": 0.3636
     },
     "US": {
-     "guess": 0.3653,
+     "guess": 0.3661,
      "measured": 0.3961,
-     "model": 0.4081
+     "model": 0.4191
     }
    },
-   "mean_error": 0.0174,
-   "mean_error_guess": 0.0317,
+   "mean_error": 0.032,
+   "mean_error_guess": 0.0328,
    "predicted": true
   },
   "gini_disposable_old": {
-   "bias": 0.0922,
-   "correlation": 0.711,
+   "bias": 0.0961,
+   "correlation": 0.617,
    "countries": {
     "Brazil": {
-     "guess": 0.3965,
+     "guess": 0.39,
      "measured": 0.4036,
-     "model": 0.4633
+     "model": 0.4559
     },
     "Denmark": {
-     "guess": 0.3047,
+     "guess": 0.3053,
      "measured": 0.252,
      "model": 0.3754
     },
     "France": {
-     "guess": 0.3394,
+     "guess": 0.3401,
      "measured": 0.272,
-     "model": 0.3637
+     "model": 0.3903
     },
     "Germany": {
-     "guess": 0.3189,
+     "guess": 0.3195,
      "measured": 0.3012,
-     "model": 0.3989
+     "model": 0.4015
     },
     "Japan": {
-     "guess": 0.2976,
+     "guess": 0.2982,
      "measured": 0.337,
-     "model": 0.3982
+     "model": 0.4027
     },
     "Norway": {
-     "guess": 0.302,
+     "guess": 0.3026,
      "measured": 0.225,
-     "model": 0.3322
+     "model": 0.3392
     },
     "South Korea": {
-     "guess": 0.2571,
+     "guess": 0.2576,
      "measured": 0.383,
-     "model": 0.4026
+     "model": 0.3953
     },
     "Sweden": {
-     "guess": 0.2807,
+     "guess": 0.2813,
      "measured": 0.299,
-     "model": 0.4588
+     "model": 0.4669
     },
     "UK": {
-     "guess": 0.3556,
+     "guess": 0.3563,
      "measured": 0.3068,
-     "model": 0.4159
+     "model": 0.4174
     },
     "US": {
-     "guess": 0.3526,
+     "guess": 0.3533,
      "measured": 0.4082,
-     "model": 0.4437
+     "model": 0.4455
     }
    },
-   "mean_error": 0.0922,
-   "mean_error_guess": 0.0505,
+   "mean_error": 0.0961,
+   "mean_error_guess": 0.0514,
    "predicted": false
   },
   "gini_disposable_working": {
-   "bias": -0.0263,
-   "correlation": 0.858,
+   "bias": -0.0108,
+   "correlation": 0.747,
    "countries": {
     "Brazil": {
-     "guess": 0.4001,
+     "guess": 0.3934,
      "measured": 0.4451,
-     "model": 0.3743
+     "model": 0.3495
     },
     "Denmark": {
-     "guess": 0.3081,
+     "guess": 0.3087,
      "measured": 0.2766,
-     "model": 0.2562
+     "model": 0.2816
     },
     "France": {
-     "guess": 0.3432,
+     "guess": 0.3439,
      "measured": 0.299,
-     "model": 0.2354
+     "model": 0.2694
     },
     "Germany": {
-     "guess": 0.3242,
+     "guess": 0.3249,
      "measured": 0.312,
-     "model": 0.3121
+     "model": 0.3417
     },
     "Japan": {
-     "guess": 0.3044,
+     "guess": 0.3051,
      "measured": 0.331,
-     "model": 0.3368
+     "model": 0.3486
     },
     "Norway": {
-     "guess": 0.3027,
+     "guess": 0.3033,
      "measured": 0.2733,
-     "model": 0.2421
+     "model": 0.2659
     },
     "South Korea": {
-     "guess": 0.2715,
+     "guess": 0.272,
      "measured": 0.303,
-     "model": 0.3085
+     "model": 0.3049
     },
     "Sweden": {
-     "guess": 0.2883,
+     "guess": 0.2889,
      "measured": 0.283,
-     "model": 0.251
+     "model": 0.2777
     },
     "UK": {
-     "guess": 0.3571,
+     "guess": 0.3579,
      "measured": 0.3575,
-     "model": 0.3273
+     "model": 0.3443
     },
     "US": {
-     "guess": 0.362,
+     "guess": 0.3628,
      "measured": 0.3891,
-     "model": 0.3963
+     "model": 0.4108
     }
    },
-   "mean_error": 0.0288,
-   "mean_error_guess": 0.0251,
-   "predicted": false
+   "mean_error": 0.0228,
+   "mean_error_guess": 0.0261,
+   "predicted": true
   },
   "hours": {
-   "bias": -0.0747,
-   "correlation": 0.851,
+   "bias": -0.0547,
+   "correlation": 0.808,
    "countries": {
     "Brazil": {
      "guess": 0.8874,
      "measured": 0.9976762199845082,
-     "model": 0.8782
+     "model": 0.8339
     },
     "Denmark": {
      "guess": 0.9071,
      "measured": 0.820294345468629,
-     "model": 0.7132
+     "model": 0.748
     },
     "France": {
      "guess": 0.9083,
      "measured": 0.8102246320681642,
-     "model": 0.5448
+     "model": 0.6232
     },
     "Germany": {
      "guess": 0.9093,
      "measured": 0.8009295120061968,
-     "model": 0.7706
+     "model": 0.7991
     },
     "Japan": {
      "guess": 0.8878,
      "measured": 0.994577846630519,
-     "model": 1.019
+     "model": 1.0121
     },
     "Norway": {
      "guess": 0.9062,
      "measured": 0.8288148721920992,
-     "model": 0.6664
+     "model": 0.7511
     },
     "South Korea": {
      "guess": 0.8862,
      "measured": 1.0085205267234703,
-     "model": 1.0658
+     "model": 1.0553
     },
     "Sweden": {
      "guess": 0.9037,
      "measured": 0.8512780790085205,
-     "model": 0.7531
+     "model": 0.7704
     },
     "UK": {
      "guess": 0.9014,
      "measured": 0.8721920991479474,
-     "model": 0.9011
+     "model": 0.8989
     },
     "US": {
      "guess": 0.8872,
@@ -244,86 +244,85 @@
      "model": 1.0
     }
    },
-   "mean_error": 0.0993,
+   "mean_error": 0.0749,
    "mean_error_guess": 0.088,
-   "predicted": false
+   "predicted": true
   },
   "poverty_survey": {
-   "bias": -0.021,
-   "correlation": 0.381,
+   "bias": 0.0189,
+   "correlation": -0.677,
    "countries": {
     "Brazil": {
      "guess": 0.1129,
      "measured": 0.1923,
-     "model": 0.0625
+     "model": 0.011
     },
     "Denmark": {
      "guess": 0.1273,
      "measured": 0.0631,
-     "model": 0.039
+     "model": 0.1424
     },
     "France": {
      "guess": 0.1251,
      "measured": 0.083,
-     "model": 0.0736
+     "model": 0.1248
     },
     "Germany": {
      "guess": 0.1214,
      "measured": 0.1162,
-     "model": 0.0923
+     "model": 0.142
     },
     "Japan": {
      "guess": 0.1172,
      "measured": 0.154,
-     "model": 0.1517
+     "model": 0.1559
     },
     "Norway": {
      "guess": 0.1254,
      "measured": 0.0798,
-     "model": 0.0315
+     "model": 0.1579
     },
     "South Korea": {
      "guess": 0.1177,
      "measured": 0.149,
-     "model": 0.1387
+     "model": 0.1336
     },
     "Sweden": {
      "guess": 0.125,
      "measured": 0.0835,
-     "model": 0.1275
+     "model": 0.1826
     },
     "UK": {
      "guess": 0.1224,
      "measured": 0.107,
-     "model": 0.1219
+     "model": 0.1477
     },
     "US": {
      "guess": 0.1142,
      "measured": 0.1808,
-     "model": 0.1642
+     "model": 0.1903
     }
    },
-   "mean_error": 0.0341,
+   "mean_error": 0.0626,
    "mean_error_guess": 0.0402,
-   "predicted": true
+   "predicted": false
   }
  },
  "missed": [
-  "gini_disposable_working",
   "gini_disposable_old",
-  "hours",
+  "poverty_survey",
   "top10_wealth",
   "top1_wealth"
  ],
  "seeds": 6,
  "us_wealth_shares": {
   "top10_wealth": [
-   0.7428,
-   0.6394
+   0.7447,
+   0.6344
   ],
   "top1_wealth": [
-   0.369,
-   0.2364
+   0.3701,
+   0.2362
   ]
  }
 }

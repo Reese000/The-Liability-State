@@ -59,7 +59,12 @@ OPTIONS = dict(service_value=1.0,       # worth of a dollar of public services i
                full_harm=False,         # do awards also pay for lost quality of life?
                price_pollution=True,    # does the Liability State charge polluters?
                ls_harm=None,            # give LS_A and LS_B another system's liability rules
-               saving_elasticity=0.0)   # response of saving to the net return
+               saving_elasticity=0.0,   # response of saving to the net return
+               cartel=False,            # do insurers collude in the first years?
+               unemployment_cover=True, # the book's compulsory cover against losing a job
+               pensions_honoured=False, # do land-tax systems pay the pensions earned before the start?
+               rich_return=False,       # do large fortunes earn more than small ones?
+               inheritance_tax=0.0)     # share of each estate the book's systems hand out equally
 
 
 # ------------------------------------------------------------------ rules table
@@ -133,7 +138,7 @@ class Panel:
     """
 
     def __init__(self, seed, rules, sigma, old_share=None, n=N_ADULTS, years=YEARS):
-        rs = [np.random.RandomState([seed, k]) for k in range(9)]
+        rs = [np.random.RandomState([seed, k]) for k in range(10)]
         old = rules('old_share', 'US') if old_share is None else old_share
         self.n, self.years, self.seed = n, years, seed
         self.death = (1 - old) / (45 * old)       # keeps the old share steady
@@ -146,6 +151,8 @@ class Panel:
         share, stay = rules('jobless_share'), rules('jobless_persistence')
         self.age, self.eff, self.jobless, self.dies, self.heirs = [], [], [], [], []
         self.shock, self.hurt, self.at_work, self.loss = [], [], [], []
+        self.job, self.spell = [], []             # who moves in or out of work first; years without a job
+        job, spell = rs[9].random_sample(n), np.zeros(n)
         self.skill0 = None
         rho = rules('heir_rank_corr')
         for t in range(years):
@@ -159,6 +166,8 @@ class Panel:
             self.age.append(age.copy())
             self.eff.append(np.exp(z - var / 2 + np.where(working, tr - vt / 2, 0.0)))
             self.jobless.append(jobless & working)
+            spell = np.where(jobless & working, rs[9].geometric(1 - stay, n) if t == 0 else spell + 1, 0)
+            self.job.append(job.copy()); self.spell.append(spell.copy())
             if t == 0:
                 self.skill0 = zs.copy()
             self.shock.append(rs[4].standard_normal(n) * rules('return_shock_sd'))
@@ -177,6 +186,7 @@ class Panel:
             z = np.where(dies, rs[1].standard_normal(n) * np.sqrt(v0),
                          z + np.where(working, rs[1].standard_normal(n) * np.sqrt(vp), 0.0))
             jobless = jobless & ~dies
+            job = np.where(dies, rs[9].random_sample(n), job); spell = np.where(dies, 0, spell)
             age = np.where(dies, 20.0, age + 1)
         self.wealth_rank, self.land_rank = start_ranks(seed, self.skill0, self.age[0], rules)
 
@@ -229,17 +239,18 @@ class Budget:
         self.country = kind if kind not in ('land', 'minimal', 'ubi') else None
         c = self.country
         if c is None:
-            self.wedge = None; self.direct = self.indirect = self.pension = self.family = self.working = 0.0
-            self.services = self.state = self.pension_tax = self.informal = self.forced = 0.0
+            self.wedge = None; self.direct = self.indirect = self.pension = self.family = 0.0
+            self.jobless = self.assist = self.services = self.state = self.pension_tax = self.informal = self.forced = 0.0
             self.environment = 0.0
             return
         k = 1.0 if own_people else rules('old_share', 'US') / rules('old_share', c)
         self.wedge = Wedge(rules, c)
-        pension, care = rules('spend_pension_cash', c), rules('spend_care', c)
-        self.pension, self.family, self.working = pension * k, rules('spend_family_cash', c), rules('spend_working_cash', c)
-        self.services = rules('spend_health', c) + rules('spend_education', c) + care * k
+        pension, care, old_care = (rules(x, c) for x in ('spend_pension_cash', 'spend_care', 'spend_care_old'))
+        self.pension, self.family = pension * k, rules('spend_family_cash', c)
+        self.jobless, self.assist = rules('spend_jobless_cash', c), rules('spend_assistance_cash', c)
+        self.services = rules('spend_health', c) + rules('spend_education', c) + care - old_care * (1 - k)
         self.state = rules('spend_defence', c) + rules('spend_order', c)
-        self.direct = rules('tax_direct', c) - (pension + care) * (1 - k)
+        self.direct = rules('tax_direct', c) - (pension + old_care) * (1 - k)
         self.indirect, self.pension_tax = rules('tax_consumption', c), rules('pension_tax', c)
         self.informal, self.forced = rules('informal_share', c), rules.get('forced_saving', c, 0.0)
         self.environment = rules('environment_tax', c)
@@ -252,13 +263,16 @@ class Harm:
     def __init__(self, rules, name):
         self.first = rules('first_party_work', name), rules('first_party_other', name)
         self.fault = [rules('fault_paid_work', name), rules('fault_paid_other', name)]
-        if name in ('LS', 'Mutualist'):           # every firm must insure; some do not
-            m = rules('mandate_compliance')
+        self.new_market = name in ('LS', 'Mutualist')
+        if self.new_market:                       # every firm must insure; some do not
+            m, ws = rules('mandate_compliance'), rules('injury_work_share')
+            wo = (1 - ws) * rules('injury_other_caused') * rules('injury_by_business')
+            k = m * (ws * self.fault[0] + wo * self.fault[1]) / (ws + wo)     # harm an insurer has to price
             self.fault = [f * (m + (1 - m) * rules('award_paid_in_full')) for f in self.fault]
-        k = rules('deter_insured', name)
+        else:
+            k = rules('deter_insured', name)
         self.s = k * rules('deter_priced', name) + (1 - k) * rules('deter_court', name)
         self.claimant, self.defence = rules('legal_claimant', name), rules('legal_defence', name)
-        self.new_market = name in ('LS', 'Mutualist')
 
 
 # --------------------------------------------------------------------- the economy
@@ -270,6 +284,7 @@ class Economy:
         self.o = dict(OPTIONS, **(opts or {}))
         spec = SYSTEMS[system] if isinstance(system, str) else system
         self.name, self.spec, self.line = system, spec, poverty_line
+        self.book = spec['harm'] in ('LS', 'Mutualist')           # the book's own rules apply
         self.B = Budget(rules, spec['budget'], own_people)
         self.US = Budget(rules, 'US', own_people)
         harm = spec['harm']
@@ -295,7 +310,7 @@ class Economy:
     # ---- start of year 0: every system inherits the same (US) wealth and land
     def _start(self, n):
         R, P = self.R, self.P
-        V, bs = R('land_value_per_adult'), R('land_business_share')
+        V, bs = R('land_value_per_adult'), R('land_business_share'); self.V0 = V
         K = R('capital_output_ratio') * self.gdp0
         old = P.age[0] >= 65
         land = np.zeros(n)
@@ -315,9 +330,17 @@ class Economy:
         for b in (self.B, self.US):               # tax rates are set once, at the common start
             self.rates[id(b)] = self._fix_rates(b, pot, K)
 
+    def _skill_pay(self, t):
+        """Work a person can do in a year at US hours, with or without a job now."""
+        return self.P.eff[t] * np.where(self.P.age[t] < 65, 1.0, self.R('old_hours'))
+
     def _potential(self, t):
+        return np.where(self.P.jobless[t], 0.0, self._skill_pay(t))
+
+    def _covered(self, t):
+        """People without a job whom the book's compulsory cover still pays."""
         P = self.P
-        return P.eff[t] * np.where(P.age[t] < 65, np.where(P.jobless[t], 0.0, 1.0), self.R('old_hours'))
+        return P.jobless[t] & (P.spell[t] <= self.R('cover_years', 'LS')) & (P.age[t] > 20)
 
     def _factor_income(self, Y, K, h_pot):
         """Labour cost, net capital income and land rent of each adult out of output Y."""
@@ -343,13 +366,20 @@ class Economy:
         return w / w.mean()
 
     def _cash(self, b, e, Y, t):
-        """Pensions, family cash and out-of-work cash, and the last one at zero pay."""
+        """Pensions; other cash; assistance at zero pay; cash per adult without a job.
+
+        More adults are out of work than the model's jobless: the others live with someone who
+        earns, so their cash is spread evenly over the people who do.
+        """
         if b.country is None:
-            return np.zeros(len(e)), np.zeros(len(e)), 0.0
+            return np.zeros(len(e)), np.zeros(len(e)), 0.0, 0.0
         w = self.P.age[t] < 65; med = self._pay(e, t)[1]
-        need = np.where(w, np.maximum(0.0, 1 - e / med), 0.0); full = b.working * Y / need.mean()
+        need = np.where(w, np.maximum(0.0, 1 - e / med), 0.0); full = b.assist * Y / need.mean()
+        out, j = 1 - self.R('employment_rate'), self.R('jobless_share')
+        each = b.jobless * Y / (out * w.mean())
+        idle = np.where(w, np.where(e > 0, (out - j) / (1 - j), 1.0), 0.0)
         pension = b.pension * Y * self._pension_weight(b, t)
-        return pension, w * (b.family * Y / w.mean()) + full * need, full
+        return pension, w * (b.family * Y / w.mean()) + full * need + b.jobless * Y * idle / idle.mean(), full, each
 
     def _save_rates(self, disp, old):
         s = self.save_rate[np.searchsorted(self.save_cut, ranks(disp), side='right')]
@@ -369,7 +399,7 @@ class Economy:
             out['levy'] = self.state_cost / np.maximum(e + cap + rent, 0).mean()
         if b.country:
             avg = b.wedge(e / self._pay(e, 0)[0])[0] * self._formal(b, e)
-            pension, other, _ = self._cash(b, e, Y, 0); cash = pension + other
+            pension, other = self._cash(b, e, Y, 0)[:2]; cash = pension + other
             target = b.direct * Y - b.pension_tax * pension.mean(); got = (avg * e).mean()
             out['work'] = min(1.0, max(target, 0) / got)
             base = np.maximum(cap + rent, 0)
@@ -377,8 +407,10 @@ class Economy:
             tax = out['work'] * avg * e + out['capital'] * base + b.pension_tax * pension
             disp = e + cap + rent + cash - tax
             out['buy'] = b.indirect * Y / (disp - self._saving(disp, self.P.age[0] >= 65)).mean()
-            gap = b.pension + b.family + b.working + b.services + b.state - b.direct - b.indirect
+            gap = b.pension + b.family + b.jobless + b.assist + b.services + b.state - b.direct - b.indirect
             out['levy'] = max(0.0, gap * Y / np.maximum(e + cap + rent, 0).mean())
+        if b.land and self.o['pensions_honoured']:
+            out['levy'] = self.US.pension * Y / np.maximum(e + cap + rent, 0).mean()
         return out
 
     # ---- land tax and what it leaves of the land price
@@ -394,40 +426,67 @@ class Economy:
         tax = min(rent, max(0.0, self.state_cost + self.floor - fee))
         return tax, (rent - tax) / self.y if self.o['land_capitalised'] else rent / self.y
 
+    def _dividend(self, mean, t):
+        """The dividend of each adult and, apart, of the children who live with working-age adults."""
+        own = self.R('adults_per_citizen'); w = self.P.age[t] < 65
+        return np.full(len(w), own * mean), (1 - own) * mean * w / w.mean()
+
     # ---- what a rule set leaves people at common pay, holdings and hours
-    def _at_reference(self, b, Y, e, cap, rent, fee, t, coop):
-        """Keep-rates at the margin and for taking a job, and resources after all rules."""
-        n = len(e); r = self.rates[id(b)]; buy = 1 - r['buy']
+    def _at_reference(self, b, Y, e, ep, cap, rent, fee, t, coop):
+        """Keep-rates at the margin and for taking a job, and resources after all rules.
+
+        e is pay as it is, ep what each person earns or would earn with a job.
+        """
+        n = len(e); r = self.rates[id(b)]; buy = 1 - r['buy']; w = self.P.age[t] < 65
         base = np.maximum(cap + rent, 0)
         res = e + cap + rent - r['levy'] * np.maximum(e + cap + rent, 0)
-        m = a = 1 - r['levy']; services = 0.0
+        m = a = np.full(n, 1 - r['levy']); services = 0.0
         if coop:
             pool = coop * np.maximum(cap, 0); part = e > 0
             res = res - pool + pool.mean() * part / part.mean()
         if b.country:
-            avg, mar = b.wedge(e / self._pay(e, t)[0]); f = self._formal(b, e) * r['work']
-            pension, other, full = self._cash(b, e, Y, t); med = self._pay(e, t)[1]
-            w = self.P.age[t] < 65
-            res = res + pension * (1 - b.pension_tax) + other - f * avg * e - r['capital'] * base
-            m = m - f * mar - np.where(w & (e < med), full / med, 0.0)
-            a = a - f * avg - np.where(w, full * np.minimum(1.0, e / med) / np.maximum(e, 1.0), 0.0)
+            nw, med = self._pay(e, t); pension, other, full, each = self._cash(b, e, Y, t)
+            res = res + pension * (1 - b.pension_tax) + other - r['capital'] * base
+            res = res - self._formal(b, e) * r['work'] * b.wedge(e / nw)[0] * e
+            avg, mar = b.wedge(ep / nw); f = self._formal(b, ep) * r['work']
+            m = m - f * mar - np.where(w & (ep < med), full / med, 0.0)
+            a = a - f * avg - np.where(w, (full * np.minimum(1.0, ep / med) + each) / np.maximum(ep, 1.0), 0.0)
             services = b.services * Y
         elif b.land:
             tax, _ = self._land_tax(rent.mean(), fee)
-            res = res - tax * rent / rent.mean() + max(0.0, tax + fee - self.state_cost)
+            res = res - tax * rent / rent.mean() + sum(self._dividend(max(0.0, tax + fee - self.state_cost), t))
+            if self.book and self.o['unemployment_cover']:       # what the cover pays an average person out of work
+                paid = self._covered(t).mean() / ((1 - self.R('employment_rate')) * w.mean())
+                a = a - np.where(w, self.R('cover_replacement', 'LS') * paid, 0.0)
         elif b.kind == 'ubi':
-            g = r['buy'] * (1 - self._saving(res, self.P.age[t] >= 65).mean() / res.mean())
+            g = r['buy'] * (1 - self._saving(res, ~w).mean() / res.mean())
             res = res + max(0.0, g * res.mean() - self.state_cost) / (1 - g)
         return np.maximum(m, 0.05) * buy, np.maximum(a, 0.05) * buy, res * buy + self.o['service_value'] * services
 
     def _hours(self, t, pot, K, fee_share):
-        R = self.R; Y = self.A * K ** self.a * pot.mean() ** self.c
-        e, cap, rent, _ = self._factor_income(Y, K, pot)
-        m, a, q = self._at_reference(self.B, Y * (1 - fee_share), e, cap, rent, fee_share * Y, t, self.coop)
-        m0, a0, q0 = self._at_reference(self.US, Y, e, cap, rent, 0.0, t, 0.0)
-        h = (m / m0) ** R('hours_elasticity_intensive') * (a / a0) ** R('hours_elasticity_extensive')
-        h = h - R('income_effect') * (q - q0) / np.maximum(e, 1.0)
-        return np.where(pot > 0, np.clip(h, 0.0, R('hours_cap')), 1.0), m, m0
+        """Hours next to US hours (1), and who has a job.
+
+        The extensive response is one of people, not of the hours of those at work. The jobless of
+        the model are a part s of all adults out of work and take that part of the change; the rest
+        falls on people who work a part of the year. The old change their hours.
+        """
+        R, P = self.R, self.P; w = P.age[t] < 65; out = pot <= 0; full = self._skill_pay(t)
+        Y = self.A * K ** self.a * pot.mean() ** self.c
+
+        def under(b, y, fee, coop):
+            e, cap, rent, _ = self._factor_income(y, K, pot); ep = self.c * y * full / pot.mean()
+            return self._at_reference(b, y, e, ep, cap, rent, fee, t, coop), ep
+        (m, a, q), _ = under(self.B, Y * (1 - fee_share), fee_share * Y, self.coop)
+        (m0, a0, q0), ep = under(self.US, Y, 0.0, 0.0)
+        g = (a / a0) ** R('hours_elasticity_extensive')
+        s = R('jobless_share') / (1 - R('employment_rate')); idle = out[w].mean()
+        start = out & w & (P.job[t] < s * (g - 1) * (1 - idle) / max(idle, 1e-9))
+        stop = ~out & w & (P.job[t] < s * (1 - g))
+        more = np.where(~w, g, np.where(g > 1, 1 + (1 - s) * (g - 1), g / (1 - s * np.minimum(1 - g, 1))))
+        h = more * (m / m0) ** R('hours_elasticity_intensive') - R('income_effect') * (q - q0) / np.maximum(ep, 1.0)
+        h = np.clip(h, 0.0, R('hours_cap') / np.where(w, 1.0, R('old_hours')))
+        pot = np.where(start, full, np.where(stop, 0.0, pot))
+        return np.where(pot > 0, h, 1.0), pot, m, m0
 
     # ---- accidents caused by business
     def _harm(self, t, working):
@@ -449,7 +508,7 @@ class Economy:
             got += (1 - f) * fp * loss + f * total
             first += (fp * loss - f * back).mean(); fault += f * award.mean(); lawyers += f * (H.claimant * award).mean()
         load = 1 / R('insurance_loss_ratio')
-        if H.new_market and t * 12 < R('cartel_months'):
+        if H.new_market and self.o['cartel'] and t * 12 < R('cartel_months'):
             load *= 1 + R('cartel_markup')
         business = at_work | other
         base = R('injury_rate') * R('loss_median') * np.exp(R('loss_sigma') ** 2 / 2) * promise * (
@@ -471,7 +530,7 @@ class Economy:
             min(1.0, B.environment / d0) if B.country else 0.0)
         damage = d0 * (1 - eta * (priced - priced0)); abate = 0.5 * eta * d0 * (priced ** 2 - priced0 ** 2)
         fee_share = priced * damage if self.polluter_pays else 0.0
-        h, m, m0 = self._hours(t, pot, K, fee_share)
+        h, pot, m, m0 = self._hours(t, pot, K, fee_share)
         H = self._harm(t, (pot > 0) & ~old)
         hp = pot * h; Kd = K
         make = lambda k: self.A * k ** self.a * hp.mean() ** self.c
@@ -493,8 +552,13 @@ class Economy:
             pool = self.coop * np.maximum(cap, 0); part = np.where(old, R('old_hours'), 1.0) * h * (pot > 0)
             cap = cap - pool + pool.mean() * part / part.mean()
         market = e + cap + rent; up = np.maximum(market, 0)
-        first = H['first'] / e.mean()             # the victims' own cover, a levy on pay everywhere
-        pension, other_cash, _ = self._cash(B, e, Y, t); cash = pension + other_cash
+        # people's own cover, a levy on pay: injuries everywhere, lost jobs under the book's rules
+        load = 1 / R('insurance_loss_ratio'); full_pay = self.c * net * self._skill_pay(t) / hp.mean()
+        cover = np.zeros(n)
+        if self.book and o['unemployment_cover']:
+            cover = self._covered(t) * (pot <= 0) * R('cover_replacement', 'LS') * full_pay
+        own_cover = H['first'] + cover.mean(); first = own_cover * load / e.mean()
+        pension, other_cash = self._cash(B, e, Y, t)[:2]; cash = pension + other_cash
         direct = np.zeros(n); services = state = 0.0
         if B.country:
             avg = B.wedge(e / self._pay(e, t)[0])[0] * self._formal(B, e) * r['work']
@@ -504,19 +568,24 @@ class Economy:
             state = self.state_cost
         land_tax, V = self._land_tax(rent.mean(), fee)
         land_paid = land_tax * rent / rent.mean(); dividend = unpaid = 0.0
+        div = kids = legacy = np.zeros(n); levy = 0.0
         if B.land:
             state = min(self.state_cost, land_tax + fee); unpaid = self.state_cost - state
-            dividend = land_tax + fee - state
+            dividend = land_tax + fee - state; div, kids = self._dividend(dividend, t)
+            if o['pensions_honoured']:            # the share of a US pension earned before year 0
+                earned = np.clip((P.age[t] - t - 20) / 45, 0, 1)
+                legacy = np.maximum(self.US.pension * Y * self._pension_weight(self.US, t) * earned - div, 0)
+                levy = r['levy'] = legacy.mean() / up.mean()
         foreign_tax = r['capital'] * max(abroad, 0.0) if B.country else 0.0
         # spending, saving and the taxes that depend on them (solved together)
         life = self.life / self.life[~old].mean()
-        base = market - direct - land_paid - first * e + cash + dividend + H['got']
-        levy = ubi = 0.0; nw = self._pay(e, t)[0]
+        base = market - direct - land_paid - first * e + cash + div + kids + H['got'] + cover + legacy
+        ubi = 0.0; nw = self._pay(e, t)[0]
         for i in range(80):
             disp = base - levy * up + ubi
             if i < 10:                            # then hold them: a change of rank makes them jump
                 rate = self._save_rates(disp, old)
-            S = np.where(disp > 0, rate * disp, disp)
+            S = np.where(disp > 0, rate * np.maximum(disp - H['loss'], 0), disp)
             if o['saving_elasticity']:
                 ru = self.rates[id(self.US)]
                 ratio = max(rho, 1e-3) * (1 - r['capital']) * (1 - self.coop) / (
@@ -529,6 +598,8 @@ class Economy:
             goal = R('drawdown_target') * life * nw * (1 - (direct * ~old).mean() / max((e * ~old).mean(), 1))
             draw = np.where(old, np.minimum(np.maximum(goal - disp, 0), np.maximum(self.k, 0) * P.death), 0.0)
             S = np.where(draw > 0, np.minimum(disp, 0) - draw, S)
+            if self.book:                         # a child's dividend stays in trust until it is grown
+                S = S + np.minimum(kids, np.maximum(disp - np.maximum(S, 0), 0))
             C = disp - S; vat = r['buy'] * C
             taxes = direct.mean() + vat.mean() + foreign_tax
             if B.land:
@@ -542,11 +613,11 @@ class Economy:
             if done:
                 break
         revenue = taxes + levy * up.mean() + land_tax + fee
-        rest = revenue - cash.mean() - services - state - dividend - ubi     # other state spending
-        used = H['used'] + H['care'] + abate * Y
+        rest = revenue - cash.mean() - services - state - dividend - ubi - legacy.mean()   # other state spending
+        used = H['used'] + H['care'] + abate * Y + (load - 1) * own_cover
         self.gap = (Y - self.d * Kd - used - (abroad - foreign_tax)) - (
             (C - vat).mean() + S.mean() + services + state + rest)
-        if abs(self.gap) > 1e-9 * Y or rest < -1e-3:
+        if abs(self.gap) > 1e-9 * Y or rest < -1e-3 or (B.land and rest > 1e-6 * Y):
             raise AssertionError(f'{self.name} year {t}: books off by {self.gap:.6f}, spare {rest:.6f}')
         # incomes, as in household_metrics.py
         post = disp - vat
@@ -566,10 +637,11 @@ class Economy:
         part = share * (v['cap'] + v['rent'])
         smarket = np.maximum(v['e'] + part, 0)
         stax = v['direct'] - self.rates[id(self.B)]['capital'] * np.maximum(v['cap'] + v['rent'], 0) * (1 - share)
-        sdisp = np.maximum(v['e'] + part - stax + v['cash'] + v['dividend'] + v['ubi'], 0)
+        sdisp = np.maximum(v['e'] + part - stax + v['cash'] + v['div'] + v['kids'] + v['ubi'] + v['cover'] + v['legacy'], 0)
         smed = np.median(sdisp)
         keep = 0.5 * (v['m'] + v['m0'])           # value of an hour, half way between the two rule sets
-        effort = np.where(v['pot'] > 0, (v['h'] - 1) / np.maximum(v['h'], 1e-9) * v['e'] * keep, 0.0)
+        before = np.where(P.jobless[t], 0.0, 1.0); now = v['h'] * (v['pot'] > 0)       # hours next to the US
+        effort = (now - before) * v['full_pay'] * keep
         hidden = (H['q'] - 1) * H['loss']
         work = (P.age[t] < 65)
         return dict(
@@ -585,7 +657,7 @@ class Economy:
             harm_uncompensated=float(1 - H['got'].sum() / max(H['loss'].sum(), 1e-9)) if H['promise'] == 1 else
             float(1 - H['got'].sum() / max(H['loss'].sum() * H['q'], 1e-9)),
             harm_borne=float((H['loss'] - np.minimum(H['got'], H['loss'])).mean()), harm_caused=float(H['loss'].mean()),
-            output=float(v['Y']), hours=float(v['h'][work & (v['pot'] > 0)].mean()),
+            output=float(v['Y']), hours=float(now[work].sum() / before[work].sum()),
             capital_output=float(v['K'] / v['Y']), top10_wealth=top_share(np.maximum(v['wealth'], 0), 0.1),
             top1_wealth=top_share(np.maximum(v['wealth'], 0), 0.01), median_wealth=float(np.median(v['wealth'])),
             revenue_share=float(v['revenue'] / v['Y']), services=float(v['services']),
@@ -603,23 +675,33 @@ class Economy:
         P, R = self.P, self.R; n = P.n
         k = self.k + S
         pos = np.maximum(k, 0); luck = P.shock[t] * pos
+        if self.o['rich_return']:                 # set so that US wealth shares stay where they are
+            r = ranks(k + V * self.land); luck = luck + pos * np.where(r > .99, .054, np.where(r > .9, .027, 0.0))
         k = k + luck - luck.mean() * pos / pos.mean()
         k = k / (1 + self.g)
+        share = self.o['inheritance_tax'] if self.book else 0.0; pot_k = pot_land = 0.0
         for i, x, y in P.heirs[t]:
             owed = max(0.0, -(k[i] + V * self.land[i]))
             if owed:                              # an estate in debt: its lenders lose
                 k[i] += owed; self._lenders_lose(k, owed)
+            if share:                             # paid in kind, so nothing has to be sold
+                pot_k += share * max(k[i], 0.0); pot_land += share * self.land[i]
+                k[i] -= share * max(k[i], 0.0); self.land[i] -= share * self.land[i]
             for j in (x, y):
                 k[j] += k[i] / 2; self.land[j] += self.land[i] / 2
             k[i] = self.land[i] = 0.0
-        # nobody may owe more than half the value of their land
-        under = k < -0.5 * V * self.land - 1e-9
+        k = k + pot_k / n; self.land = self.land + pot_land / n
+        # nobody may owe more than half the value of their land; a new tax does not make old loans due,
+        # so the value is at least the one of year 0, and land is sold only where a sale still helps
+        Vm = max(V, self.V0); under = k < -0.5 * Vm * self.land - 1e-9; room = V - 0.5 * Vm
         if under.any():
-            sell = np.where(under, np.clip((-k - 0.5 * V * self.land) / max(0.5 * V, 1e-9), 0, self.land), 0.0) if V > 1 else np.zeros(n)
+            sell = np.zeros(n)
+            if room > 0.05 * Vm:
+                sell = np.where(under, np.clip((-k - 0.5 * Vm * self.land) / room, 0, self.land), 0.0)
             k = k + V * sell; self.land = self.land - sell
             share = np.maximum(k, 0) * ~under; share = share / share.sum()
             k = k - V * sell.sum() * share; self.land = self.land + sell.sum() * share
-            lost = np.where(under & (k < -0.5 * V * self.land - 1e-6), -k, 0.0)
+            lost = np.where(under & (k < -0.5 * Vm * self.land - 1e-6), -k, 0.0)
             if lost.any():
                 k = k + lost; self._lenders_lose(k, lost.sum())
         self.k = k

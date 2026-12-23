@@ -12,7 +12,7 @@ import sys
 import comparison_phase9 as M
 import numpy as np
 
-CAL = dict(sigma=0.784, saving_scale=0.6)      # close to the fit; the checks hold for any value
+CAL = dict(sigma=0.815, saving_scale=0.676)      # close to the fit; the checks hold for any value
 YEARS = 6
 SHOW = ('median_net_income', 'gini_net', 'output', 'consumption_tenth', 'harm_uncompensated')
 
@@ -30,7 +30,9 @@ def check_books():
     R = M.Rules()
     for s in M.SYSTEMS:
         run(s, R)
-    for opts in (dict(open_capital=True), dict(full_harm=True), dict(land_capitalised=False), dict(saving_elasticity=0.5)):
+    for opts in (dict(open_capital=True), dict(full_harm=True), dict(land_capitalised=False), dict(saving_elasticity=0.5),
+                 dict(cartel=True), dict(unemployment_cover=False), dict(pensions_honoured=True), dict(rich_return=True),
+                 dict(inheritance_tax=0.5)):
         for s in ('LS_A', 'LS_B', 'US'):
             run(s, R, opts=opts)
     return 'the books of all %d systems balance in every year' % len(M.SYSTEMS)
@@ -111,6 +113,32 @@ def check_harm_adds_up():
         assert last is None or now <= last + 1e-9, (share, last, now)
         last = now
     return 'more paid claims leave less harm unpaid'
+
+
+def check_switches_do_something():
+    """Each mechanism that a switch turns on or off must move the result, in the direction it is meant to."""
+    R = M.Rules()
+    r = {k: run('LS_B', R, opts=o, years=8) for k, o in dict(
+        main={}, no_cover=dict(unemployment_cover=False), pensions=dict(pensions_honoured=True),
+        cartel=dict(cartel=True), rich=dict(rich_return=True), estate=dict(inheritance_tax=0.5)).items()}
+
+    def last(k, m):
+        return float(np.mean(r[k][m][-3:]))
+    assert last('pensions', 'poverty_old') < last('main', 'poverty_old'), 'honoured pensions leave as many old people poor'
+    assert last('rich', 'top1_wealth') > last('main', 'top1_wealth'), 'higher returns of the rich do not raise their share'
+    assert last('estate', 'top1_wealth') < last('main', 'top1_wealth'), 'a tax on estates does not lower the top share'
+    for k in ('no_cover', 'cartel'):
+        assert not close(r[k], r['main']), k + ' changes nothing'
+    return 'unemployment cover, pensions, cartel, returns of the rich and estate tax all move the result'
+
+
+def check_dividend_adds_up():
+    """Every citizen gets one dividend; what adults and their children get must equal the budget."""
+    R = M.Rules()
+    e = M.Economy(R, M.Panel(1, R, CAL['sigma'], years=2), 'LS_B', CAL)
+    own, kids = e._dividend(10_000.0, 1)
+    assert kids.sum() > 0 and np.isclose((own + kids).mean(), 10_000.0), (own.mean(), kids.mean())
+    return 'the dividend of adults and children adds up to the budget'
 
 
 CHECKS = [v for k, v in sorted(globals().items()) if k.startswith('check_')]
